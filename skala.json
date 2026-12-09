@@ -30,13 +30,13 @@
   ]
  },
  "charybdis": {
-  "elemen": 410,
-  "skala_model": 0.3973,
-  "skala_entity": 2.517,
+  "elemen": 1024,
+  "skala_model": 0.2681,
+  "skala_entity": 3.7302,
   "ukuran_unit": [
-   94.0,
-   94.5,
-   100.7
+   149.2,
+   54.0,
+   144.5
   ]
  },
  "cyclops": {
@@ -70,23 +70,23 @@
   ]
  },
  "harpi": {
-  "elemen": 352,
-  "skala_model": 0.3163,
-  "skala_entity": 3.162,
+  "elemen": 474,
+  "skala_model": 0.4623,
+  "skala_entity": 2.1629,
   "ukuran_unit": [
-   126.5,
-   83.4,
-   35.9
+   84.4,
+   95.2,
+   39.5
   ]
  },
  "hippocampus": {
-  "elemen": 191,
-  "skala_model": 0.4288,
-  "skala_entity": 2.3322,
+  "elemen": 339,
+  "skala_model": 0.3413,
+  "skala_entity": 2.9302,
   "ukuran_unit": [
-   21.3,
-   76.8,
-   93.3
+   35.4,
+   76.6,
+   117.2
   ]
  },
  "hydra": {
@@ -130,13 +130,13 @@
   ]
  },
  "ladon": {
-  "elemen": 284,
-  "skala_model": 0.4647,
-  "skala_entity": 2.1521,
+  "elemen": 574,
+  "skala_model": 0.4605,
+  "skala_entity": 2.1716,
   "ukuran_unit": [
-   77.0,
-   74.7,
-   86.1
+   68.5,
+   95.5,
+   67.6
   ]
  },
  "lamia": {
@@ -180,13 +180,13 @@
   ]
  },
  "python": {
-  "elemen": 141,
-  "skala_model": 0.4017,
-  "skala_entity": 2.4897,
+  "elemen": 333,
+  "skala_model": 0.3926,
+  "skala_entity": 2.547,
   "ukuran_unit": [
-   71.8,
-   109.5,
-   89.7
+   71.5,
+   112.1,
+   73.2
   ]
  },
  "rusa_kerynea": {
@@ -247,6 +247,36 @@
    103.4,
    154.2,
    67.5
+  ]
+ },
+ "python_kepala": {
+  "elemen": 44,
+  "skala_model": 0.9686,
+  "skala_entity": 1.0324,
+  "ukuran_unit": [
+   18.8,
+   18.9,
+   41.3
+  ]
+ },
+ "python_ruas": {
+  "elemen": 9,
+  "skala_model": 1.0,
+  "skala_entity": 1.0,
+  "ukuran_unit": [
+   14.0,
+   12.0,
+   12.0
+  ]
+ },
+ "python_ekor": {
+  "elemen": 12,
+  "skala_model": 1.0,
+  "skala_entity": 1.0,
+  "ukuran_unit": [
+   14.0,
+   12.0,
+   12.0
   ]
  }
 }
