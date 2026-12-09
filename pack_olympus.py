@@ -2,7 +2,7 @@
 Java hanya mengizinkan rotasi 1 sumbu per elemen, jadi kubus yang berputar bebas dipotong menjadi irisan balok sejajar sumbu
 yang mengikuti garis kubus (pendekatan). Model diskalakan agar muat di rentang -16..32 dan dikembalikan lewat skala display entity.
 Pemakaian: python scripts/pack_olympus.py [nama ...]   (tulis ke <REPO>/pack, REPO default /tmp/olympus-resourcepack)"""
-import json, math, os, shutil, sys
+import json, math, os, re, shutil, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from render_mc import _rot
@@ -38,7 +38,7 @@ def kubus_dunia(geo):
             for rot, pv in ch:
                 if np.any(rot):
                     Rb = _rot(*rot); p = pv + Rb @ (p - pv); R = Rb @ R
-            out.append((p, s, R, tuple(c.get("uv", [0, 0]))))
+            out.append((p, s, R, tuple(c.get("uv", [0, 0])), b["name"]))
     return out
 
 
@@ -103,6 +103,66 @@ def rect_sisi(fl, u, v, w, h, d, a, i, n):
             r[1], r[3] = y0 + lo * fh, y0 + hi * fh
     return [int(round(q)) for q in r]
 
+RE_TIPE = [
+    ("rahang", re.compile(r"rahang|^rah\d|_rahang$")),
+    ("paha", re.compile(r"_paha$")), ("betis", re.compile(r"_betis$")), ("telapak", re.compile(r"_kaki$")),
+    ("sayap", re.compile(r"sayap|^kipas\d|^sirip")),
+    ("lengan", re.compile(r"^(lk|lt)_|^lengan_[kt]\d?$|^lengan_[kt]2$")),
+    ("ekor", re.compile(r"^ekor|^badan\d")),
+    ("kepala", re.compile(r"^kepala|^k\d+$|^h\d+_k$")),
+    ("leher", re.compile(r"^leher|^l\d+[abc]$|^n\d+_\d+$")),
+    ("putar", re.compile(r"^(sek|msek|gb|gigi|tb)\d")),
+    ("ujung", re.compile(r"^(t\d+_\d+|te\d+_\d+|tp\d+_\d+|tr\d+|anj\d+_\d+|kr\d+|ak\d+|u\d+[abc]|rambut\d+[abc]?|fos\d+|fis\d+)$")),
+    ("dada", re.compile(r"^dada$")),
+]
+PRIORITAS_BUANG = ["ujung", "putar", "sayap", "lengan"]
+
+
+def tipe_tulang(n):
+    for t, rx in RE_TIPE:
+        if rx.search(n):
+            return t
+    return None
+
+
+def gabung_tulang(per_tulang, meta, maks=40):
+    """Tulang yang tak dianimasikan digabung ke leluhur teranimasi terdekat (atau root), supaya jumlah display sedikit."""
+    tipe = {b: tipe_tulang(b) for b in meta}
+    aktif = [b for b in meta if tipe[b]]
+    for t in PRIORITAS_BUANG:
+        while len(aktif) > maks:
+            kand = sorted(b for b in aktif if tipe[b] == t)
+            if not kand:
+                break
+            if len(kand) <= 2 or t == "putar":
+                buang = kand
+            else:
+                buang = kand[1::2]                        # tipiskan: buang tiap bone kedua dari jenis ini
+            for b in buang:
+                tipe[b] = None
+                aktif.remove(b)
+    def leluhur(b):
+        p = meta[b]["induk"]
+        while p and not tipe.get(p):
+            p = meta[p]["induk"]
+        return p or "root"
+    hasil = {}
+    for b, els in per_tulang.items():
+        tujuan = b if tipe.get(b) else leluhur(b)
+        hasil.setdefault(tujuan, []).extend(els)
+    keluar = {}
+    for b in set(list(hasil.keys()) + aktif + ["root"]):
+        if b not in hasil and not tipe.get(b):
+            continue
+        ind = leluhur(b) if b != "root" else None
+        if ind == b:
+            ind = None
+        pv = meta[b]["pivot"] if b in meta else [8.0, 0.0, 8.0]
+        faseb = (sum(ord(ch) * (i + 1) for i, ch in enumerate(b)) % 628) / 100.0
+        keluar[b] = {"induk": ind, "pivot": pv, "tipe": tipe.get(b), "fase": round(faseb, 2), "model": b in hasil}
+    return hasil, keluar
+
+
 
 def bangun(nama):
     dr = os.path.join(SUMBER, nama)
@@ -110,19 +170,20 @@ def bangun(nama):
     TEX = geo["description"]["texture_width"]
     kb = kubus_dunia(geo)
     balok = []
-    for p, s, R, (u, v) in kb:
+    for p, s, R, (u, v), bn in kb:
         sl = irisan(p, s, R)
         # sumbu panjang kubus dalam tekstur: pakai wajah 'n' (u+d, v+d, w, h)
         w, h, dd = s
         for c, ext, i, n, a in sl:
-            balok.append((c, ext, (u, v, w, h, dd), i, n, R, a))
+            balok.append((c, ext, (u, v, w, h, dd), i, n, R, a, bn))
     pts = np.array([[c[0] - e[0] / 2, c[1] - e[1] / 2, c[2] - e[2] / 2] for c, e, *_r in balok] + [[c[0] + e[0] / 2, c[1] + e[1] / 2, c[2] + e[2] / 2] for c, e, *_r in balok])
     lo, hi = pts.min(0), pts.max(0)
     tinggi = hi[1] - lo[1]; lebar = hi[0] - lo[0]; dalam = hi[2] - lo[2]
     f = min(1.0, 44.0 / tinggi, 40.0 / lebar, 40.0 / dalam)
     cx, cz = (lo[0] + hi[0]) / 2, (lo[2] + hi[2]) / 2
     elems = []
-    for c, e, (u, v, w, h, dd), i, n, R, a in balok:
+    per_tulang = {}
+    for c, e, (u, v, w, h, dd), i, n, R, a, bn in balok:
         x0 = 8 - ((c[0] - cx) + e[0] / 2) * f; x1 = 8 - ((c[0] - cx) - e[0] / 2) * f     # cermin sumbu x (Bedrock -> Java)
         y0 = -12 + (c[1] - lo[1] - e[1] / 2) * f; y1 = -12 + (c[1] - lo[1] + e[1] / 2) * f
         z0 = 8 + ((c[2] - cz) - e[2] / 2) * f; z1 = 8 + ((c[2] - cz) + e[2] / 2) * f
@@ -137,13 +198,25 @@ def bangun(nama):
             if fj in ("up", "down"):
                 r = [r[2], r[1], r[0], r[3]]                  # cermin sumbu x
             faces[fj] = {"uv": uvj(r, TEX), "texture": "#0"}
-        elems.append({"from": [round(x0, 3), round(y0, 3), round(z0, 3)], "to": [round(x1, 3), round(y1, 3), round(z1, 3)],
-                      "faces": faces})
-    return elems, f, (lebar, tinggi, dalam), TEX
+        el = {"from": [round(x0, 3), round(y0, 3), round(z0, 3)], "to": [round(x1, 3), round(y1, 3), round(z1, 3)], "faces": faces}
+        elems.append(el)
+        per_tulang.setdefault(bn, []).append(el)
+    # metadata tulang: induk + pivot (unit model Java) pada pose istirahat
+    by = {b["name"]: b for b in geo["bones"]}
+    meta = {}
+    for b in geo["bones"]:
+        pv = np.array(b.get("pivot", [0, 0, 0]), float)
+        par = b.get("parent")
+        for rot, pp in rantai(by, par) if par else []:
+            if np.any(rot):
+                pv = pp + _rot(*rot) @ (pv - pp)
+        pj = [round(8 - (pv[0] - cx) * f, 3), round(-12 + (pv[1] - lo[1]) * f, 3), round(8 + (pv[2] - cz) * f, 3)]
+        meta[b["name"]] = {"induk": par, "pivot": pj, "model": b["name"] in per_tulang}
+    return elems, f, (lebar, tinggi, dalam), TEX, per_tulang, meta
 
 
 def tulis(nama, tujuan):
-    elems, f, dim, TEX = bangun(nama)
+    elems, f, dim, TEX, per_tulang, meta = bangun(nama)
     A = os.path.join(tujuan, "assets", NS)
     for sub in ("models/item", "items", "textures/item"):
         os.makedirs(os.path.join(A, sub), exist_ok=True)
@@ -151,7 +224,15 @@ def tulis(nama, tujuan):
               open(os.path.join(A, "models/item", f"{nama}.json"), "w"), separators=(",", ":"))
     json.dump({"model": {"type": "minecraft:model", "model": f"{NS}:item/{nama}"}}, open(os.path.join(A, "items", f"{nama}.json"), "w"))
     shutil.copy(os.path.join(SUMBER, nama, f"{nama}.png"), os.path.join(A, "textures/item", f"{nama}.png"))
-    return {"elemen": len(elems), "skala_model": round(f, 4), "skala_entity": round(1 / f, 4), "ukuran_unit": [round(x, 1) for x in dim]}
+    gab, kel = gabung_tulang(per_tulang, meta)
+    for bn, els in gab.items():
+        kode = re.sub(r"[^a-z0-9._-]", "_", f"{nama}__{bn}".lower())
+        kel[bn]["kode"] = kode
+        json.dump({"textures": {"0": f"{NS}:item/{nama}", "particle": f"{NS}:item/{nama}"}, "elements": els},
+                  open(os.path.join(A, "models/item", f"{kode}.json"), "w"), separators=(",", ":"))
+        json.dump({"model": {"type": "minecraft:model", "model": f"{NS}:item/{kode}"}}, open(os.path.join(A, "items", f"{kode}.json"), "w"))
+    meta = kel
+    return {"tulang": meta, "elemen": len(elems), "skala_model": round(f, 4), "skala_entity": round(1 / f, 4), "ukuran_unit": [round(x, 1) for x in dim]}
 
 
 if __name__ == "__main__":
