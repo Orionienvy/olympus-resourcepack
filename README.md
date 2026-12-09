@@ -2,7 +2,7 @@
 
 Resource pack Java untuk Season 2 "Olympus" (server Cesttles Exsplore): model 3D makhluk mitologi Yunani.
 
-**Status:** kerangka. Konversi model ke format Java belum selesai, jadi belum ada rilis (Release) yang bisa dipasang.
+**Status:** 25 makhluk sudah dikonversi dan dirilis (lihat Releases; versi terbaru v0.5). Model dibangun bergaya "kubus besar + tulang berengsel".
 
 ## Isi repo
 - `pack/` — isi resource pack (di-zip lalu dipublikasikan lewat GitHub Releases). Target Minecraft 26.2 (resource pack versi 88).
@@ -16,6 +16,6 @@ Sphinx, Scylla, Talos, Burung Stymphalia, Banteng Kreta, Python, Satir, Ladon, L
 Semua model dan tekstur dibuat dari nol untuk proyek ini.
 
 ## Konversi & pemasangan
-- `pack_olympus.py` mengonversi `sumber-bedrock/*` ke model item Java (`pack/assets/olympus/...`). Java hanya mengizinkan rotasi satu sumbu per elemen, jadi kubus berputar bebas dipotong menjadi irisan balok (pendekatan; tepi organik tampak agak bertangga). Model diskalakan agar muat di rentang -16..32; `skala.json` menyimpan faktor skala display entity.
+- `makhluk_blok*.py` — pembangkit model (alat bantu di komputer pembuat; tidak dijalankan oleh server maupun game). `pack_olympus.py` mengonversi `sumber-bedrock/*` ke model item Java (`pack/assets/olympus/...`). Java hanya mengizinkan rotasi satu sumbu per elemen, jadi kubus berputar bebas dipotong menjadi irisan balok (pendekatan; tepi organik tampak agak bertangga). Model diskalakan agar muat di rentang -16..32; `skala.json` menyimpan faktor skala display entity.
 - Model dipakai lewat komponen `minecraft:item_model` = `olympus:<nama>` pada `item_display`.
 - Rilis: unduh `olympus-pack.zip` dari halaman Releases. Server mengirim pack hanya saat pemain masuk dunia Olympus (plugin Olympus).
