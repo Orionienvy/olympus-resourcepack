@@ -10,7 +10,7 @@ from render_mc import _rot
 REPO = os.environ.get("REPO", "/tmp/olympus-resourcepack")
 SUMBER = os.path.join(REPO, "sumber-bedrock")
 NS = "olympus"
-IRIS = 2.5          # tebal irisan minimum (unit 1/16 blok)
+IRIS = 2.0          # tebal irisan minimum (unit 1/16 blok)
 
 
 def rantai(by, nama):
@@ -47,7 +47,7 @@ def irisan(p, s, R):
     sumbu = [R[:, i] for i in range(3)]
     if all(max(abs(a)) > 0.9995 for a in sumbu):          # sudah sejajar sumbu (permutasi): satu balok
         ext = sum(np.abs(R[:, i]) * s[i] for i in range(3))
-        return [(p, ext, 0, 1)]
+        return [(p, ext, 0, 1, -1)]
     a = int(np.argmax(s)); L = s[a]
     d = sumbu[a]; k = int(np.argmax(np.abs(d)))
     lain = [i for i in range(3) if i != a]
@@ -60,8 +60,48 @@ def irisan(p, s, R):
         ext = sum(np.abs(R[:, j]) * s[j] for j in lain)          # penampang di dunia (AABB)
         ext = ext.copy(); ext[k] = L * abs(d[k]) / n * 1.12 + 0.05   # tebal irisan menurut sumbu dominan
         # penampang miring: tebal irisan lateral ditambah sedikit agar bersambung
-        hasil.append((c, ext, i, n))
+        hasil.append((c, ext, i, n, a))
     return hasil
+
+
+def uvj(r, TEX):
+    T = 16.0 / TEX
+    a0, b0, a1, b1 = r
+    lo_u, hi_u = min(a0, a1), max(a0, a1)
+    lo_v, hi_v = min(b0, b1), max(b0, b1)
+    if hi_u - lo_u < 1: hi_u = lo_u + 1
+    if hi_v - lo_v < 1: hi_v = lo_v + 1
+    res = [a0, b0, a1, b1]
+    if a0 <= a1: res[0], res[2] = lo_u, hi_u
+    else: res[0], res[2] = hi_u, lo_u
+    res[1], res[3] = lo_v, hi_v
+    return [round(max(0, min(TEX, q)) * T, 4) for q in res]
+
+
+def rect_sisi(fl, u, v, w, h, d, a, i, n):
+    """Persegi tekstur [u1,v1,u2,v2] (piksel) sisi lokal fl ('n','s','e','w','u','d') kubus Bedrock; irisan ke-i dari n sepanjang sumbu lokal a."""
+    iw, ih, idp = max(1, int(round(w))), max(1, int(round(h))), max(1, int(round(d)))
+    if fl == "n": x0, y0, fw, fh, hz, vt = u + idp, v + idp, iw, ih, 0, 1
+    elif fl == "s": x0, y0, fw, fh, hz, vt = u + 2 * idp + iw, v + idp, iw, ih, 0, 1
+    elif fl == "w": x0, y0, fw, fh, hz, vt = u, v + idp, idp, ih, 2, 1
+    elif fl == "e": x0, y0, fw, fh, hz, vt = u + idp + iw, v + idp, idp, ih, 2, 1
+    elif fl == "u": x0, y0, fw, fh, hz, vt = u + idp, v, iw, idp, 0, 2
+    else: x0, y0, fw, fh, hz, vt = u + idp + iw, v, iw, idp, 0, 2
+    r = [x0, y0, x0 + fw, y0 + fh]
+    if n > 1 and a in (hz, vt):
+        k0, k1 = i / n, (i + 1) / n                           # bagian sepanjang sumbu +a
+        if a == hz:
+            # arah u tiap sisi terhadap +sumbu: n:+x, s:-x, w:-z, e:+z, u:+x, d:+x
+            plus = fl in ("n", "e", "u", "d")
+            lo, hi = (k0, k1) if plus else (1 - k1, 1 - k0)
+            r[0], r[2] = x0 + lo * fw, x0 + hi * fw
+        else:
+            # arah v turun: sisi samping v naik ke -y; atas (u): -z; bawah (d): +z
+            plus = fl in ("d",) if a == 2 else False
+            if a == 1: lo, hi = 1 - k1, 1 - k0
+            else: lo, hi = ((k0, k1) if plus else (1 - k1, 1 - k0))
+            r[1], r[3] = y0 + lo * fh, y0 + hi * fh
+    return [int(round(q)) for q in r]
 
 
 def bangun(nama):
@@ -74,34 +114,31 @@ def bangun(nama):
         sl = irisan(p, s, R)
         # sumbu panjang kubus dalam tekstur: pakai wajah 'n' (u+d, v+d, w, h)
         w, h, dd = s
-        for c, ext, i, n in sl:
-            balok.append((c, ext, (u, v, w, h, dd), i, n))
-    pts = np.array([[c[0] - e[0] / 2, c[1] - e[1] / 2, c[2] - e[2] / 2] for c, e, *_ in balok] + [[c[0] + e[0] / 2, c[1] + e[1] / 2, c[2] + e[2] / 2] for c, e, *_ in balok])
+        for c, ext, i, n, a in sl:
+            balok.append((c, ext, (u, v, w, h, dd), i, n, R, a))
+    pts = np.array([[c[0] - e[0] / 2, c[1] - e[1] / 2, c[2] - e[2] / 2] for c, e, *_r in balok] + [[c[0] + e[0] / 2, c[1] + e[1] / 2, c[2] + e[2] / 2] for c, e, *_r in balok])
     lo, hi = pts.min(0), pts.max(0)
     tinggi = hi[1] - lo[1]; lebar = hi[0] - lo[0]; dalam = hi[2] - lo[2]
     f = min(1.0, 44.0 / tinggi, 40.0 / lebar, 40.0 / dalam)
     cx, cz = (lo[0] + hi[0]) / 2, (lo[2] + hi[2]) / 2
     elems = []
-    for c, e, (u, v, w, h, dd), i, n in balok:
+    for c, e, (u, v, w, h, dd), i, n, R, a in balok:
         x0 = 8 - ((c[0] - cx) + e[0] / 2) * f; x1 = 8 - ((c[0] - cx) - e[0] / 2) * f     # cermin sumbu x (Bedrock -> Java)
         y0 = -12 + (c[1] - lo[1] - e[1] / 2) * f; y1 = -12 + (c[1] - lo[1] + e[1] / 2) * f
         z0 = 8 + ((c[2] - cz) - e[2] / 2) * f; z1 = 8 + ((c[2] - cz) + e[2] / 2) * f
         if min(x1 - x0, y1 - y0, z1 - z0) < 0.01:
             continue
-        iw, ih, idp = max(1, int(round(w))), max(1, int(round(h))), max(1, int(round(dd)))
-        # wilayah sisi 'n' dipotong sesuai nomor irisan; tutup memakai wilayah 'u'
-        sv = v + idp + int(i * ih / n); sh = max(1, int(round(ih / n)))
-        sisi = [u + idp, sv, u + idp + iw, min(sv + sh, v + idp + ih)]
-        atas = [u + idp, v, u + idp + iw, v + idp]
-        T = 16.0 / TEX
-        def uv(r):
-            r = [max(0, min(TEX, q)) for q in r]
-            if r[2] <= r[0]: r[2] = r[0] + 1
-            if r[3] <= r[1]: r[3] = r[1] + 1
-            return [round(r[0] * T, 4), round(r[1] * T, 4), round(r[2] * T, 4), round(r[3] * T, 4)]
-        fs, fa = uv(sisi), uv(atas)
+        faces = {}
+        for fj, dvec in (("east", (-1, 0, 0)), ("west", (1, 0, 0)), ("north", (0, 0, -1)), ("south", (0, 0, 1)), ("up", (0, 1, 0)), ("down", (0, -1, 0))):
+            loc = R.T @ np.array(dvec, float)                 # arah sisi dunia di kerangka lokal kubus
+            j = int(np.argmax(np.abs(loc))); t = 1 if loc[j] > 0 else -1
+            fl = {(0, 1): "e", (0, -1): "w", (1, 1): "u", (1, -1): "d", (2, -1): "n", (2, 1): "s"}[(j, t)]
+            r = rect_sisi(fl, u, v, w, h, dd, a, i, n)
+            if fj in ("up", "down"):
+                r = [r[2], r[1], r[0], r[3]]                  # cermin sumbu x
+            faces[fj] = {"uv": uvj(r, TEX), "texture": "#0"}
         elems.append({"from": [round(x0, 3), round(y0, 3), round(z0, 3)], "to": [round(x1, 3), round(y1, 3), round(z1, 3)],
-                      "faces": {k: {"uv": fs if k in ("north", "south", "east", "west") else fa, "texture": "#0"} for k in ("north", "south", "east", "west", "up", "down")}})
+                      "faces": faces})
     return elems, f, (lebar, tinggi, dalam), TEX
 
 
