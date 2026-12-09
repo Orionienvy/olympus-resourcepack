@@ -108,12 +108,12 @@ def bangun(nama):
 def tulis(nama, tujuan):
     elems, f, dim, TEX = bangun(nama)
     A = os.path.join(tujuan, "assets", NS)
-    for sub in ("models/item", "items", "textures/entity"):
+    for sub in ("models/item", "items", "textures/item"):
         os.makedirs(os.path.join(A, sub), exist_ok=True)
-    json.dump({"textures": {"0": f"{NS}:entity/{nama}", "particle": f"{NS}:entity/{nama}"}, "elements": elems},
+    json.dump({"textures": {"0": f"{NS}:item/{nama}", "particle": f"{NS}:item/{nama}"}, "elements": elems},
               open(os.path.join(A, "models/item", f"{nama}.json"), "w"), separators=(",", ":"))
     json.dump({"model": {"type": "minecraft:model", "model": f"{NS}:item/{nama}"}}, open(os.path.join(A, "items", f"{nama}.json"), "w"))
-    shutil.copy(os.path.join(SUMBER, nama, f"{nama}.png"), os.path.join(A, "textures/entity", f"{nama}.png"))
+    shutil.copy(os.path.join(SUMBER, nama, f"{nama}.png"), os.path.join(A, "textures/item", f"{nama}.png"))
     return {"elemen": len(elems), "skala_model": round(f, 4), "skala_entity": round(1 / f, 4), "ukuran_unit": [round(x, 1) for x in dim]}
 
 
