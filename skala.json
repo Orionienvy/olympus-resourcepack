@@ -1,0 +1,252 @@
+{
+ "banteng_kreta": {
+  "elemen": 245,
+  "skala_model": 0.4515,
+  "skala_entity": 2.215,
+  "ukuran_unit": [
+   36.9,
+   60.2,
+   88.6
+  ]
+ },
+ "burung_stymphalia": {
+  "elemen": 482,
+  "skala_model": 0.4147,
+  "skala_entity": 2.4114,
+  "ukuran_unit": [
+   96.5,
+   56.9,
+   65.4
+  ]
+ },
+ "cerberus": {
+  "elemen": 272,
+  "skala_model": 0.4444,
+  "skala_entity": 2.25,
+  "ukuran_unit": [
+   41.8,
+   56.9,
+   90.0
+  ]
+ },
+ "charybdis": {
+  "elemen": 1688,
+  "skala_model": 0.3504,
+  "skala_entity": 2.854,
+  "ukuran_unit": [
+   114.2,
+   46.7,
+   112.8
+  ]
+ },
+ "cyclops": {
+  "elemen": 396,
+  "skala_model": 0.3887,
+  "skala_entity": 2.5725,
+  "ukuran_unit": [
+   70.6,
+   113.2,
+   44.7
+  ]
+ },
+ "feniks": {
+  "elemen": 790,
+  "skala_model": 0.3443,
+  "skala_entity": 2.9042,
+  "ukuran_unit": [
+   116.2,
+   88.4,
+   75.2
+  ]
+ },
+ "griffin": {
+  "elemen": 518,
+  "skala_model": 0.3933,
+  "skala_entity": 2.5428,
+  "ukuran_unit": [
+   101.7,
+   69.7,
+   82.3
+  ]
+ },
+ "harpi": {
+  "elemen": 623,
+  "skala_model": 0.3382,
+  "skala_entity": 2.9572,
+  "ukuran_unit": [
+   118.3,
+   78.7,
+   49.9
+  ]
+ },
+ "hippocampus": {
+  "elemen": 410,
+  "skala_model": 0.3288,
+  "skala_entity": 3.0412,
+  "ukuran_unit": [
+   53.8,
+   56.3,
+   121.6
+  ]
+ },
+ "hydra": {
+  "elemen": 468,
+  "skala_model": 0.3568,
+  "skala_entity": 2.8023,
+  "ukuran_unit": [
+   79.7,
+   95.2,
+   112.1
+  ]
+ },
+ "kentaur": {
+  "elemen": 391,
+  "skala_model": 0.4496,
+  "skala_entity": 2.2242,
+  "ukuran_unit": [
+   34.6,
+   83.5,
+   89.0
+  ]
+ },
+ "kimera": {
+  "elemen": 335,
+  "skala_model": 0.4296,
+  "skala_entity": 2.3275,
+  "ukuran_unit": [
+   63.4,
+   79.2,
+   93.1
+  ]
+ },
+ "kraken": {
+  "elemen": 622,
+  "skala_model": 0.3589,
+  "skala_entity": 2.7864,
+  "ukuran_unit": [
+   80.8,
+   81.1,
+   111.5
+  ]
+ },
+ "ladon": {
+  "elemen": 832,
+  "skala_model": 0.3346,
+  "skala_entity": 2.9885,
+  "ukuran_unit": [
+   84.4,
+   106.6,
+   119.5
+  ]
+ },
+ "lamia": {
+  "elemen": 336,
+  "skala_model": 0.5347,
+  "skala_entity": 1.8703,
+  "ukuran_unit": [
+   62.1,
+   82.3,
+   70.2
+  ]
+ },
+ "medusa": {
+  "elemen": 654,
+  "skala_model": 0.4352,
+  "skala_entity": 2.2978,
+  "ukuran_unit": [
+   37.2,
+   101.1,
+   71.8
+  ]
+ },
+ "minotaur": {
+  "elemen": 223,
+  "skala_model": 0.6576,
+  "skala_entity": 1.5207,
+  "ukuran_unit": [
+   49.6,
+   66.9,
+   37.8
+  ]
+ },
+ "pegasus": {
+  "elemen": 608,
+  "skala_model": 0.3834,
+  "skala_entity": 2.6081,
+  "ukuran_unit": [
+   104.3,
+   69.3,
+   76.8
+  ]
+ },
+ "python": {
+  "elemen": 313,
+  "skala_model": 0.3395,
+  "skala_entity": 2.9451,
+  "ukuran_unit": [
+   57.9,
+   84.4,
+   117.8
+  ]
+ },
+ "rusa_kerynea": {
+  "elemen": 266,
+  "skala_model": 0.4874,
+  "skala_entity": 2.0516,
+  "ukuran_unit": [
+   41.8,
+   90.3,
+   54.8
+  ]
+ },
+ "satir": {
+  "elemen": 157,
+  "skala_model": 0.5163,
+  "skala_entity": 1.9368,
+  "ukuran_unit": [
+   32.9,
+   85.2,
+   22.0
+  ]
+ },
+ "scylla": {
+  "elemen": 560,
+  "skala_model": 0.4499,
+  "skala_entity": 2.2227,
+  "ukuran_unit": [
+   75.5,
+   82.8,
+   88.9
+  ]
+ },
+ "singa_nemea": {
+  "elemen": 983,
+  "skala_model": 0.361,
+  "skala_entity": 2.77,
+  "ukuran_unit": [
+   41.9,
+   67.1,
+   110.8
+  ]
+ },
+ "sphinx": {
+  "elemen": 400,
+  "skala_model": 0.5632,
+  "skala_entity": 1.7754,
+  "ukuran_unit": [
+   44.5,
+   75.3,
+   71.0
+  ]
+ },
+ "talos": {
+  "elemen": 306,
+  "skala_model": 0.2917,
+  "skala_entity": 3.4277,
+  "ukuran_unit": [
+   69.2,
+   150.8,
+   27.9
+  ]
+ }
+}

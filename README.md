@@ -14,3 +14,8 @@ Minotaur, Pegasus, Cerberus, Hydra Lerna, Kentaur, Cyclops, Medusa, Feniks, Krak
 Sphinx, Scylla, Talos, Burung Stymphalia, Banteng Kreta, Python, Satir, Ladon, Lamia, Hippocampus, Charybdis, Rusa Kerynea.
 
 Semua model dan tekstur dibuat dari nol untuk proyek ini.
+
+## Konversi & pemasangan
+- `pack_olympus.py` mengonversi `sumber-bedrock/*` ke model item Java (`pack/assets/olympus/...`). Java hanya mengizinkan rotasi satu sumbu per elemen, jadi kubus berputar bebas dipotong menjadi irisan balok (pendekatan; tepi organik tampak agak bertangga). Model diskalakan agar muat di rentang -16..32; `skala.json` menyimpan faktor skala display entity.
+- Model dipakai lewat komponen `minecraft:item_model` = `olympus:<nama>` pada `item_display`.
+- Rilis: unduh `olympus-pack.zip` dari halaman Releases. Server mengirim pack hanya saat pemain masuk dunia Olympus (plugin Olympus).
