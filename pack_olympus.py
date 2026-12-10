@@ -103,6 +103,36 @@ def rect_sisi(fl, u, v, w, h, d, a, i, n):
             r[1], r[3] = y0 + lo * fh, y0 + hi * fh
     return [int(round(q)) for q in r]
 
+# Profil animasi per makhluk: mult = pengali amplitudo per tipe tulang; fiK = radian langkah per blok (makin besar makhluk makin kecil); lajuRef = laju (blok/tick) saat amplitudo penuh
+PROFIL_ANIM = {
+    "banteng_kreta": {"mult": {"paha": 1.2, "betis": 1.1, "ekor": 1.2}, "fiK": 1.8},
+    "burung_stymphalia": {"mult": {"paha": 1.4, "betis": 1.2, "sayap": 1.1}, "fiK": 2.4},
+    "cerberus": {"mult": {"kepala": 1.3, "ekor": 1.5, "rahang": 1.1}, "fiK": 1.8},
+    "charybdis": {"mult": {"ujung": 1.5}, "fiK": 1.0},
+    "cyclops": {"mult": {"paha": 0.75, "betis": 0.7, "lengan": 0.8, "dada": 0.7}, "fiK": 1.0, "lajuRef": 0.07},
+    "feniks": {"mult": {"sayap": 1.25, "ekor": 1.5, "paha": 0.7}, "fiK": 2.2},
+    "griffin": {"mult": {"sayap": 1.1, "ekor": 1.3}, "fiK": 1.8},
+    "harpi": {"mult": {"sayap": 1.25, "ujung": 1.5, "paha": 0.8}, "fiK": 2.0},
+    "hippocampus": {"mult": {"ekor": 2.4, "sayap": 1.6, "paha": 0.6}, "fiK": 1.5},
+    "hydra": {"mult": {"leher": 2.4, "kepala": 1.9, "paha": 0.7, "betis": 0.7}, "fiK": 1.2, "lajuRef": 0.07},
+    "kentaur": {"mult": {"lengan": 0.5, "paha": 1.0}, "fiK": 1.7},
+    "kimera": {"mult": {"ekor": 1.9, "rahang": 1.0, "sayap": 1.2}, "fiK": 1.8},
+    "kraken": {"mult": {"ujung": 2.6}, "fiK": 1.2},
+    "ladon": {"mult": {"leher": 2.6, "kepala": 1.7, "rahang": 1.3}, "fiK": 1.0},
+    "lamia": {"mult": {"ekor": 2.6, "lengan": 0.6, "dada": 1.6}, "fiK": 1.4},
+    "medusa": {"mult": {"ekor": 2.3, "ujung": 2.0, "lengan": 0.6, "dada": 1.4}, "fiK": 1.4},
+    "minotaur": {"mult": {"paha": 0.8, "betis": 0.8, "lengan": 0.7}, "fiK": 1.3, "lajuRef": 0.08},
+    "pegasus": {"mult": {}, "fiK": 1.9},
+    "python": {"mult": {"leher": 2.6, "kepala": 1.6, "rahang": 1.2}, "fiK": 1.0},
+    "rusa_kerynea": {"mult": {"paha": 1.15, "kepala": 1.2}, "fiK": 2.0},
+    "satir": {"mult": {"paha": 0.9, "lengan": 0.8}, "fiK": 1.6},
+    "scylla": {"mult": {"ujung": 1.5, "ekor": 1.5, "rahang": 1.5}, "fiK": 1.3},
+    "singa_nemea": {"mult": {"ekor": 1.3, "kepala": 1.1}, "fiK": 1.8},
+    "sphinx": {"mult": {"ekor": 1.2, "sayap": 0.5}, "fiK": 1.5},
+    "talos": {"mult": {"paha": 0.7, "betis": 0.6, "lengan": 0.6, "dada": 0.6}, "fiK": 0.9, "lajuRef": 0.07},
+}
+
+
 RE_TIPE = [
     ("rahang", re.compile(r"rahang|^rah\d|_rahang$")),
     ("paha", re.compile(r"_paha$")), ("betis", re.compile(r"_betis$")), ("telapak", re.compile(r"_kaki$")),
@@ -114,6 +144,7 @@ RE_TIPE = [
     ("putar", re.compile(r"^(sek|msek|gb|gigi|tb)\d")),
     ("ujung", re.compile(r"^(t\d+_\d+|te\d+_\d+|tp\d+_\d+|tr\d+|anj\d+_\d+|kr\d+|ak\d+|u\d+[abc]|rambut\d+[abc]?|fos\d+|fis\d+)$")),
     ("dada", re.compile(r"^dada$")),
+    ("putar_a", re.compile(r"^putar_a$")), ("putar_b", re.compile(r"^putar_b$")),
 ]
 PRIORITAS_BUANG = ["ujung", "putar", "sayap", "lengan"]
 
@@ -224,6 +255,17 @@ def tulis(nama, tujuan):
               open(os.path.join(A, "models/item", f"{nama}.json"), "w"), separators=(",", ":"))
     json.dump({"model": {"type": "minecraft:model", "model": f"{NS}:item/{nama}"}}, open(os.path.join(A, "items", f"{nama}.json"), "w"))
     shutil.copy(os.path.join(SUMBER, nama, f"{nama}.png"), os.path.join(A, "textures/item", f"{nama}.png"))
+    if nama == "charybdis":                                       # cincin ombak berputar: gabungkan sek*/msek* jadi 2 tulang berpusat
+        ga, gb_ = [], []
+        pusat = list(meta["sek0"]["pivot"]) if "sek0" in meta else [8.0, 8.0, 8.0]
+        for bn in list(per_tulang):
+            if re.match(r"^sek\d", bn): ga += per_tulang.pop(bn)
+            elif re.match(r"^msek\d", bn): gb_ += per_tulang.pop(bn)
+            else: continue
+            meta.pop(bn, None)
+        for nm_, els in (("putar_a", ga), ("putar_b", gb_)):
+            per_tulang[nm_] = els
+            meta[nm_] = {"induk": "root", "pivot": [float(pusat[0]), float(pusat[1]), float(pusat[2])], "model": True}
     gab, kel = gabung_tulang(per_tulang, meta)
     for bn, els in gab.items():
         kode = re.sub(r"[^a-z0-9._-]", "_", f"{nama}__{bn}".lower())
@@ -232,7 +274,7 @@ def tulis(nama, tujuan):
                   open(os.path.join(A, "models/item", f"{kode}.json"), "w"), separators=(",", ":"))
         json.dump({"model": {"type": "minecraft:model", "model": f"{NS}:item/{kode}"}}, open(os.path.join(A, "items", f"{kode}.json"), "w"))
     meta = kel
-    return {"tulang": meta, "elemen": len(elems), "skala_model": round(f, 4), "skala_entity": round(1 / f, 4), "ukuran_unit": [round(x, 1) for x in dim]}
+    return {"anim": PROFIL_ANIM.get(nama, {"mult": {}, "fiK": 1.7}), "tulang": meta, "elemen": len(elems), "skala_model": round(f, 4), "skala_entity": round(1 / f, 4), "ukuran_unit": [round(x, 1) for x in dim]}
 
 
 if __name__ == "__main__":
