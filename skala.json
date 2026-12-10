@@ -9,31 +9,18 @@
    "fiK": 1.8
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
-    "pivot": [
-     11.047,
-     -2.031,
-     18.021
-    ],
-    "tipe": "paha",
-    "fase": 3.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
      4.787,
-     -9.318,
-     19.931
+     -11.037,
+     7.787
     ],
     "tipe": "telapak",
-    "fase": 3.96,
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "banteng_kreta__kb1_kaki"
+    "kode": "banteng_kreta__kd1_kaki"
    },
    "root": {
     "induk": null,
@@ -48,31 +35,44 @@
     "lim": 1.0,
     "kode": "banteng_kreta__root"
    },
-   "ekor1": {
+   "kb1_kaki": {
+    "induk": "kb1_betis",
+    "pivot": [
+     4.787,
+     -9.318,
+     19.931
+    ],
+    "tipe": "telapak",
+    "fase": 3.96,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kb1_kaki"
+   },
+   "dada": {
     "induk": "root",
     "pivot": [
      8.0,
-     2.722,
-     22.164
+     2.654,
+     8.863
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__dada"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     8.0,
+     -0.677,
+     23.259
     ],
     "tipe": "ekor",
-    "fase": 0.93,
+    "fase": 0.98,
     "model": true,
     "lim": 1.0,
-    "kode": "banteng_kreta__ekor1"
-   },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
-    "pivot": [
-     4.787,
-     -11.037,
-     7.787
-    ],
-    "tipe": "telapak",
-    "fase": 4.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kd1_kaki"
+    "kode": "banteng_kreta__ekor2"
    },
    "leher": {
     "induk": "dada",
@@ -86,6 +86,71 @@
     "model": true,
     "lim": 1.0,
     "kode": "banteng_kreta__leher"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     4.787,
+     -3.218,
+     7.943
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kd1_paha"
+   },
+   "kepala": {
+    "induk": "leher",
+    "pivot": [
+     8.0,
+     3.823,
+     -2.304
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kepala"
+   },
+   "rahang": {
+    "induk": "kepala",
+    "pivot": [
+     8.0,
+     0.284,
+     -9.278
+    ],
+    "tipe": "rahang",
+    "fase": 2.92,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__rahang"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     11.213,
+     -9.318,
+     19.931
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kb-1_kaki"
+   },
+   "kb1_betis": {
+    "induk": "kb1_paha",
+    "pivot": [
+     4.788,
+     -5.369,
+     17.019
+    ],
+    "tipe": "betis",
+    "fase": 2.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kb1_betis"
    },
    "kd-1_betis": {
     "induk": "kd-1_paha",
@@ -113,84 +178,6 @@
     "lim": 1.0,
     "kode": "banteng_kreta__kd-1_paha"
    },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
-    "pivot": [
-     11.213,
-     -9.318,
-     19.931
-    ],
-    "tipe": "telapak",
-    "fase": 4.63,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kb-1_kaki"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     2.654,
-     8.863
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__dada"
-   },
-   "kb1_betis": {
-    "induk": "kb1_paha",
-    "pivot": [
-     4.788,
-     -5.369,
-     17.019
-    ],
-    "tipe": "betis",
-    "fase": 2.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kb1_betis"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     11.212,
-     -5.369,
-     17.019
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kb-1_betis"
-   },
-   "rahang": {
-    "induk": "kepala",
-    "pivot": [
-     8.0,
-     0.284,
-     -9.278
-    ],
-    "tipe": "rahang",
-    "fase": 2.92,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__rahang"
-   },
-   "kepala": {
-    "induk": "leher",
-    "pivot": [
-     8.0,
-     3.823,
-     -2.304
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kepala"
-   },
    "kd1_betis": {
     "induk": "kd1_paha",
     "pivot": [
@@ -203,19 +190,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "banteng_kreta__kd1_betis"
-   },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
-    "pivot": [
-     11.213,
-     -11.037,
-     7.787
-    ],
-    "tipe": "telapak",
-    "fase": 4.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__kd-1_kaki"
    },
    "kb1_paha": {
     "induk": "root",
@@ -230,31 +204,57 @@
     "lim": 1.0,
     "kode": "banteng_kreta__kb1_paha"
    },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     8.0,
-     -0.677,
-     23.259
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "banteng_kreta__ekor2"
-   },
-   "kd1_paha": {
+   "ekor1": {
     "induk": "root",
     "pivot": [
-     4.787,
-     -3.218,
-     7.943
+     8.0,
+     2.722,
+     22.164
     ],
-    "tipe": "paha",
-    "fase": 3.4,
+    "tipe": "ekor",
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "banteng_kreta__kd1_paha"
+    "kode": "banteng_kreta__ekor1"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     11.047,
+     -2.031,
+     18.021
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     11.212,
+     -10.073,
+     6.074
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kd-1_kaki"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     11.212,
+     -5.369,
+     17.019
+    ],
+    "tipe": "betis",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "banteng_kreta__kb-1_betis"
    }
   },
   "elemen": 192,
@@ -276,83 +276,18 @@
    "fiK": 2.4
   },
   "tulang": {
-   "kk-1_betis": {
-    "induk": "kk-1_paha",
+   "kk-1_kaki": {
+    "induk": "kk-1_betis",
     "pivot": [
      9.831,
-     -7.768,
-     10.892
+     -11.947,
+     9.534
     ],
-    "tipe": "betis",
-    "fase": 4.21,
+    "tipe": "telapak",
+    "fase": 4.81,
     "model": true,
     "lim": 1.0,
-    "kode": "burung_stymphalia__kk-1_betis"
-   },
-   "ekor0": {
-    "induk": "root",
-    "pivot": [
-     8.46,
-     -4.527,
-     15.498
-    ],
-    "tipe": "ekor",
-    "fase": 0.88,
-    "model": true,
-    "lim": 1.0,
-    "kode": "burung_stymphalia__ekor0"
-   },
-   "leher3": {
-    "induk": "leher2",
-    "pivot": [
-     8.0,
-     6.998,
-     4.67
-    ],
-    "tipe": "leher",
-    "fase": 0.18,
-    "model": true,
-    "lim": 1.0,
-    "kode": "burung_stymphalia__leher3"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     8.0,
-     -12.339,
-     9.523
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "burung_stymphalia__root"
-   },
-   "kk1_paha": {
-    "induk": "root",
-    "pivot": [
-     6.169,
-     -5.015,
-     9.89
-    ],
-    "tipe": "paha",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "burung_stymphalia__kk1_paha"
-   },
-   "leher2": {
-    "induk": "leher1",
-    "pivot": [
-     8.0,
-     3.659,
-     5.171
-    ],
-    "tipe": "leher",
-    "fase": 0.12,
-    "model": true,
-    "lim": 1.0,
-    "kode": "burung_stymphalia__leher2"
+    "kode": "burung_stymphalia__kk-1_kaki"
    },
    "kk1_betis": {
     "induk": "kk1_paha",
@@ -367,18 +302,57 @@
     "lim": 1.0,
     "kode": "burung_stymphalia__kk1_betis"
    },
-   "kk1_kaki": {
-    "induk": "kk1_betis",
+   "root": {
+    "induk": null,
     "pivot": [
-     6.169,
-     -11.947,
-     9.534
+     8.0,
+     -12.339,
+     9.523
     ],
-    "tipe": "telapak",
-    "fase": 4.14,
+    "tipe": null,
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "burung_stymphalia__kk1_kaki"
+    "kode": "burung_stymphalia__root"
+   },
+   "leher3": {
+    "induk": "leher2",
+    "pivot": [
+     8.0,
+     6.998,
+     4.67
+    ],
+    "tipe": "leher",
+    "fase": 0.18,
+    "model": true,
+    "lim": 1.0,
+    "kode": "burung_stymphalia__leher3"
+   },
+   "ekor0": {
+    "induk": "root",
+    "pivot": [
+     8.46,
+     -4.527,
+     15.498
+    ],
+    "tipe": "ekor",
+    "fase": 0.88,
+    "model": true,
+    "lim": 1.0,
+    "kode": "burung_stymphalia__ekor0"
+   },
+   "ekor1": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     -4.536,
+     15.562
+    ],
+    "tipe": "ekor",
+    "fase": 0.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "burung_stymphalia__ekor1"
    },
    "sayap_s-1": {
     "induk": "root",
@@ -406,18 +380,18 @@
     "lim": 1.0,
     "kode": "burung_stymphalia__ekor2"
    },
-   "kk-1_kaki": {
-    "induk": "kk-1_betis",
+   "sayap2_s-1": {
+    "induk": "sayap_s-1",
     "pivot": [
-     9.831,
-     -11.947,
-     9.534
+     21.279,
+     5.228,
+     13.927
     ],
-    "tipe": "telapak",
-    "fase": 4.81,
+    "tipe": "sayap",
+    "fase": 0.04,
     "model": true,
     "lim": 1.0,
-    "kode": "burung_stymphalia__kk-1_kaki"
+    "kode": "burung_stymphalia__sayap2_s-1"
    },
    "sayap_s1": {
     "induk": "root",
@@ -432,44 +406,31 @@
     "lim": 1.0,
     "kode": "burung_stymphalia__sayap_s1"
    },
-   "kepala": {
-    "induk": "leher3",
+   "kk-1_betis": {
+    "induk": "kk-1_paha",
     "pivot": [
-     8.0,
-     9.762,
-     3.909
+     9.831,
+     -7.768,
+     10.892
     ],
-    "tipe": "kepala",
-    "fase": 2.71,
+    "tipe": "betis",
+    "fase": 4.21,
     "model": true,
     "lim": 1.0,
-    "kode": "burung_stymphalia__kepala"
+    "kode": "burung_stymphalia__kk-1_betis"
    },
-   "sayap2_s-1": {
-    "induk": "sayap_s-1",
+   "kk1_kaki": {
+    "induk": "kk1_betis",
     "pivot": [
-     21.279,
-     5.228,
-     13.927
+     6.169,
+     -11.947,
+     9.534
     ],
-    "tipe": "sayap",
-    "fase": 0.04,
+    "tipe": "telapak",
+    "fase": 4.14,
     "model": true,
     "lim": 1.0,
-    "kode": "burung_stymphalia__sayap2_s-1"
-   },
-   "sayap2_s1": {
-    "induk": "sayap_s1",
-    "pivot": [
-     -5.279,
-     5.228,
-     13.927
-    ],
-    "tipe": "sayap",
-    "fase": 1.78,
-    "model": true,
-    "lim": 1.0,
-    "kode": "burung_stymphalia__sayap2_s1"
+    "kode": "burung_stymphalia__kk1_kaki"
    },
    "kk-1_paha": {
     "induk": "root",
@@ -484,6 +445,19 @@
     "lim": 1.0,
     "kode": "burung_stymphalia__kk-1_paha"
    },
+   "sayap2_s1": {
+    "induk": "sayap_s1",
+    "pivot": [
+     -5.279,
+     5.228,
+     13.927
+    ],
+    "tipe": "sayap",
+    "fase": 1.78,
+    "model": true,
+    "lim": 1.0,
+    "kode": "burung_stymphalia__sayap2_s1"
+   },
    "leher1": {
     "induk": "root",
     "pivot": [
@@ -497,18 +471,44 @@
     "lim": 1.0,
     "kode": "burung_stymphalia__leher1"
    },
-   "ekor1": {
-    "induk": "root",
+   "leher2": {
+    "induk": "leher1",
     "pivot": [
      8.0,
-     -4.536,
-     15.562
+     3.659,
+     5.171
     ],
-    "tipe": "ekor",
-    "fase": 0.93,
+    "tipe": "leher",
+    "fase": 0.12,
     "model": true,
     "lim": 1.0,
-    "kode": "burung_stymphalia__ekor1"
+    "kode": "burung_stymphalia__leher2"
+   },
+   "kk1_paha": {
+    "induk": "root",
+    "pivot": [
+     6.169,
+     -5.015,
+     9.89
+    ],
+    "tipe": "paha",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "burung_stymphalia__kk1_paha"
+   },
+   "kepala": {
+    "induk": "leher3",
+    "pivot": [
+     8.0,
+     10.338,
+     4.004
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "burung_stymphalia__kepala"
    }
   },
   "elemen": 310,
@@ -523,39 +523,13 @@
  "cerberus": {
   "anim": {
    "mult": {
-    "kepala": 1.3,
-    "ekor": 1.5,
+    "kepala": 1.2,
+    "ekor": 1.3,
     "rahang": 1.1
    },
    "fiK": 1.8
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
-    "pivot": [
-     10.432,
-     -1.218,
-     16.749
-    ],
-    "tipe": "paha",
-    "fase": 3.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
-    "pivot": [
-     4.197,
-     -10.065,
-     16.267
-    ],
-    "tipe": "telapak",
-    "fase": 3.96,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kb1_kaki"
-   },
    "ekor_kepala": {
     "induk": "ekor3",
     "pivot": [
@@ -568,58 +542,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "cerberus__ekor_kepala"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     8.0,
-     -12.081,
-     11.247
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__root"
-   },
-   "rahang0": {
-    "induk": "kepala0",
-    "pivot": [
-     8.0,
-     9.631,
-     -8.948
-    ],
-    "tipe": "rahang",
-    "fase": 0.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__rahang0"
-   },
-   "rahang2": {
-    "induk": "kepala2",
-    "pivot": [
-     0.394,
-     6.679,
-     -9.684
-    ],
-    "tipe": "rahang",
-    "fase": 0.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__rahang2"
-   },
-   "ekor3": {
-    "induk": "ekor2",
-    "pivot": [
-     8.0,
-     -4.717,
-     26.343
-    ],
-    "tipe": "ekor",
-    "fase": 1.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__ekor3"
    },
    "kd1_kaki": {
     "induk": "kd1_betis",
@@ -634,70 +556,31 @@
     "lim": 1.0,
     "kode": "cerberus__kd1_kaki"
    },
-   "ekor1": {
-    "induk": "root",
+   "root": {
+    "induk": null,
     "pivot": [
      8.0,
-     3.132,
-     22.402
+     -12.081,
+     11.247
     ],
-    "tipe": "ekor",
-    "fase": 0.93,
+    "tipe": null,
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "cerberus__ekor1"
+    "kode": "cerberus__root"
    },
-   "kd-1_betis": {
-    "induk": "kd-1_paha",
+   "kb1_kaki": {
+    "induk": "kb1_betis",
     "pivot": [
-     11.803,
-     -5.434,
-     3.371
-    ],
-    "tipe": "betis",
-    "fase": 4.07,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kd-1_betis"
-   },
-   "leher2": {
-    "induk": "dada",
-    "pivot": [
-     5.211,
-     6.333,
-     1.412
-    ],
-    "tipe": "leher",
-    "fase": 0.12,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__leher2"
-   },
-   "kd-1_paha": {
-    "induk": "root",
-    "pivot": [
-     11.803,
-     -2.135,
-     6.086
-    ],
-    "tipe": "paha",
-    "fase": 4.01,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kd-1_paha"
-   },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
-    "pivot": [
-     11.803,
+     4.197,
      -10.065,
      16.267
     ],
     "tipe": "telapak",
-    "fase": 4.63,
+    "fase": 3.96,
     "model": true,
     "lim": 1.0,
-    "kode": "cerberus__kb-1_kaki"
+    "kode": "cerberus__kb1_kaki"
    },
    "dada": {
     "induk": "root",
@@ -712,122 +595,83 @@
     "lim": 1.0,
     "kode": "cerberus__dada"
    },
-   "leher0": {
-    "induk": "dada",
+   "ekor2": {
+    "induk": "ekor1",
     "pivot": [
-     8.127,
-     6.506,
-     1.339
+     8.0,
+     -0.19,
+     25.572
     ],
-    "tipe": "leher",
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__ekor2"
+   },
+   "rahang0": {
+    "induk": "kepala0",
+    "pivot": [
+     8.0,
+     9.631,
+     -8.948
+    ],
+    "tipe": "rahang",
     "fase": 0.0,
     "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__leher0"
+    "lim": 0.5,
+    "kode": "cerberus__rahang0"
    },
-   "kb1_betis": {
-    "induk": "kb1_paha",
+   "ekor3": {
+    "induk": "ekor2",
     "pivot": [
-     4.197,
-     -4.366,
-     15.678
+     8.0,
+     -4.717,
+     26.343
     ],
-    "tipe": "betis",
-    "fase": 2.17,
+    "tipe": "ekor",
+    "fase": 1.03,
     "model": true,
     "lim": 1.0,
-    "kode": "cerberus__kb1_betis"
+    "kode": "cerberus__ekor3"
    },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
+   "rahang2": {
+    "induk": "kepala2",
     "pivot": [
-     11.803,
-     -4.366,
-     15.678
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kb-1_betis"
-   },
-   "kd1_betis": {
-    "induk": "kd1_paha",
-    "pivot": [
-     4.197,
-     -5.434,
-     3.371
-    ],
-    "tipe": "betis",
-    "fase": 2.21,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kd1_betis"
-   },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
-    "pivot": [
-     11.803,
-     -11.113,
-     5.903
-    ],
-    "tipe": "telapak",
-    "fase": 4.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kd-1_kaki"
-   },
-   "rahang1": {
-    "induk": "kepala1",
-    "pivot": [
-     15.606,
+     0.394,
      6.679,
      -9.684
     ],
     "tipe": "rahang",
-    "fase": 0.07,
+    "fase": 0.14,
     "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__rahang1"
+    "lim": 0.5,
+    "kode": "cerberus__rahang2"
    },
-   "kepala1": {
-    "induk": "leher1",
-    "pivot": [
-     14.809,
-     6.795,
-     -1.344
-    ],
-    "tipe": "kepala",
-    "fase": 6.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kepala1"
-   },
-   "kepala0": {
-    "induk": "leher0",
-    "pivot": [
-     8.0,
-     9.747,
-     -0.608
-    ],
-    "tipe": "kepala",
-    "fase": 6.07,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__kepala0"
-   },
-   "kb1_paha": {
+   "kd1_paha": {
     "induk": "root",
     "pivot": [
-     5.568,
-     -1.218,
-     16.749
+     4.197,
+     -2.135,
+     6.086
     ],
     "tipe": "paha",
-    "fase": 3.36,
+    "fase": 3.4,
     "model": true,
     "lim": 1.0,
-    "kode": "cerberus__kb1_paha"
+    "kode": "cerberus__kd1_paha"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     11.803,
+     -10.065,
+     16.267
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kb-1_kaki"
    },
    "kepala2": {
     "induk": "leher2",
@@ -842,18 +686,18 @@
     "lim": 1.0,
     "kode": "cerberus__kepala2"
    },
-   "ekor2": {
-    "induk": "ekor1",
+   "rahang1": {
+    "induk": "kepala1",
     "pivot": [
-     8.0,
-     -0.19,
-     25.572
+     15.606,
+     6.679,
+     -9.684
     ],
-    "tipe": "ekor",
-    "fase": 0.98,
+    "tipe": "rahang",
+    "fase": 0.07,
     "model": true,
-    "lim": 1.0,
-    "kode": "cerberus__ekor2"
+    "lim": 0.5,
+    "kode": "cerberus__rahang1"
    },
    "leher1": {
     "induk": "dada",
@@ -868,18 +712,174 @@
     "lim": 1.0,
     "kode": "cerberus__leher1"
    },
-   "kd1_paha": {
-    "induk": "root",
+   "kepala1": {
+    "induk": "leher1",
+    "pivot": [
+     14.809,
+     6.795,
+     -1.344
+    ],
+    "tipe": "kepala",
+    "fase": 6.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kepala1"
+   },
+   "leher2": {
+    "induk": "dada",
+    "pivot": [
+     5.211,
+     6.333,
+     1.412
+    ],
+    "tipe": "leher",
+    "fase": 0.12,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__leher2"
+   },
+   "kb1_betis": {
+    "induk": "kb1_paha",
     "pivot": [
      4.197,
+     -4.366,
+     15.678
+    ],
+    "tipe": "betis",
+    "fase": 2.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kb1_betis"
+   },
+   "kd-1_betis": {
+    "induk": "kd-1_paha",
+    "pivot": [
+     11.803,
+     -5.434,
+     3.371
+    ],
+    "tipe": "betis",
+    "fase": 4.07,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kd-1_betis"
+   },
+   "kd-1_paha": {
+    "induk": "root",
+    "pivot": [
+     11.803,
      -2.135,
      6.086
     ],
     "tipe": "paha",
-    "fase": 3.4,
+    "fase": 4.01,
     "model": true,
     "lim": 1.0,
-    "kode": "cerberus__kd1_paha"
+    "kode": "cerberus__kd-1_paha"
+   },
+   "kd1_betis": {
+    "induk": "kd1_paha",
+    "pivot": [
+     4.197,
+     -5.434,
+     3.371
+    ],
+    "tipe": "betis",
+    "fase": 2.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kd1_betis"
+   },
+   "kb1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.568,
+     -1.218,
+     16.749
+    ],
+    "tipe": "paha",
+    "fase": 3.36,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kb1_paha"
+   },
+   "ekor1": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     3.132,
+     22.402
+    ],
+    "tipe": "ekor",
+    "fase": 0.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__ekor1"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.432,
+     -1.218,
+     16.749
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     11.803,
+     -11.113,
+     5.903
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kd-1_kaki"
+   },
+   "leher0": {
+    "induk": "dada",
+    "pivot": [
+     8.127,
+     6.506,
+     1.339
+    ],
+    "tipe": "leher",
+    "fase": 0.0,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__leher0"
+   },
+   "kepala0": {
+    "induk": "leher0",
+    "pivot": [
+     8.0,
+     9.747,
+     -0.608
+    ],
+    "tipe": "kepala",
+    "fase": 6.07,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kepala0"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     11.804,
+     -5.435,
+     15.971
+    ],
+    "tipe": "betis",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cerberus__kb-1_betis"
    }
   },
   "elemen": 278,
@@ -899,18 +899,56 @@
    "fiK": 1.0
   },
   "tulang": {
-   "gigi8": {
-    "induk": "gb8",
+   "root": {
+    "induk": null,
     "pivot": [
      6.174,
-     -6.621,
-     11.356
+     -10.815,
+     7.653
     ],
-    "tipe": "putar",
-    "fase": 0.66,
+    "tipe": null,
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "charybdis__gigi8"
+    "kode": "charybdis__root"
+   },
+   "gigi15": {
+    "induk": "gb15",
+    "pivot": [
+     4.583,
+     -9.092,
+     3.753
+    ],
+    "tipe": "putar",
+    "fase": 3.49,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi15"
+   },
+   "gigi6": {
+    "induk": "gb6",
+    "pivot": [
+     9.112,
+     -6.997,
+     10.198
+    ],
+    "tipe": "putar",
+    "fase": 0.56,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi6"
+   },
+   "gb7": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.64,
+    "model": false,
+    "lim": 1.0
    },
    "gb8": {
     "induk": "root",
@@ -921,6 +959,69 @@
     ],
     "tipe": "putar",
     "fase": 4.67,
+    "model": false,
+    "lim": 1.0
+   },
+   "gigi5": {
+    "induk": "gb5",
+    "pivot": [
+     10.013,
+     -7.414,
+     8.916
+    ],
+    "tipe": "putar",
+    "fase": 0.51,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi5"
+   },
+   "putar_b": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -10.815,
+     7.653
+    ],
+    "tipe": "putar_b",
+    "fase": 3.96,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__putar_b"
+   },
+   "gigi11": {
+    "induk": "gb11",
+    "pivot": [
+     2.335,
+     -7.414,
+     8.916
+    ],
+    "tipe": "putar",
+    "fase": 3.25,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi11"
+   },
+   "gb4": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.55,
+    "model": false,
+    "lim": 1.0
+   },
+   "gb6": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.61,
     "model": false,
     "lim": 1.0
    },
@@ -937,31 +1038,156 @@
     "lim": 1.0,
     "kode": "charybdis__gigi0"
    },
-   "root": {
-    "induk": null,
+   "tb1": {
+    "induk": "root",
     "pivot": [
      6.174,
      -10.815,
      7.653
     ],
-    "tipe": null,
-    "fase": 5.05,
+    "tipe": "putar",
+    "fase": 4.59,
     "model": true,
     "lim": 1.0,
-    "kode": "charybdis__root"
+    "kode": "charybdis__tb1"
    },
-   "gigi1": {
-    "induk": "gb1",
+   "putar_a": {
+    "induk": "root",
     "pivot": [
-     7.764,
-     -9.092,
-     3.753
+     6.174,
+     -10.815,
+     7.653
+    ],
+    "tipe": "putar_a",
+    "fase": 3.89,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__putar_a"
+   },
+   "gb15": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
     ],
     "tipe": "putar",
-    "fase": 0.31,
+    "fase": 0.3,
+    "model": false,
+    "lim": 1.0
+   },
+   "tb3": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -10.815,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.65,
     "model": true,
     "lim": 1.0,
-    "kode": "charybdis__gigi1"
+    "kode": "charybdis__tb3"
+   },
+   "tb4": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -10.815,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.68,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__tb4"
+   },
+   "tb0": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -10.815,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.56,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__tb0"
+   },
+   "gigi14": {
+    "induk": "gb14",
+    "pivot": [
+     3.235,
+     -8.813,
+     4.61
+    ],
+    "tipe": "putar",
+    "fase": 3.43,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi14"
+   },
+   "gb12": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 0.18,
+    "model": false,
+    "lim": 1.0
+   },
+   "gb14": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 0.26,
+    "model": false,
+    "lim": 1.0
+   },
+   "gigi13": {
+    "induk": "gb13",
+    "pivot": [
+     2.335,
+     -8.397,
+     5.892
+    ],
+    "tipe": "putar",
+    "fase": 3.37,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi13"
+   },
+   "gb13": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 0.22,
+    "model": false,
+    "lim": 1.0
+   },
+   "gb11": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 0.14,
+    "model": false,
+    "lim": 1.0
    },
    "gb2": {
     "induk": "root",
@@ -988,6 +1214,56 @@
     "lim": 1.0,
     "kode": "charybdis__gigi12"
    },
+   "gigi9": {
+    "induk": "gb9",
+    "pivot": [
+     4.583,
+     -6.719,
+     11.055
+    ],
+    "tipe": "putar",
+    "fase": 0.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi9"
+   },
+   "gigi1": {
+    "induk": "gb1",
+    "pivot": [
+     7.764,
+     -9.092,
+     3.753
+    ],
+    "tipe": "putar",
+    "fase": 0.31,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi1"
+   },
+   "gb1": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.46,
+    "model": false,
+    "lim": 1.0
+   },
+   "gb0": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.43,
+    "model": false,
+    "lim": 1.0
+   },
    "gb9": {
     "induk": "root",
     "pivot": [
@@ -997,81 +1273,6 @@
     ],
     "tipe": "putar",
     "fase": 4.7,
-    "model": false,
-    "lim": 1.0
-   },
-   "gb10": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 0.1,
-    "model": false,
-    "lim": 1.0
-   },
-   "gigi15": {
-    "induk": "gb15",
-    "pivot": [
-     4.583,
-     -9.092,
-     3.753
-    ],
-    "tipe": "putar",
-    "fase": 3.49,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi15"
-   },
-   "tb4": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -10.815,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.68,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__tb4"
-   },
-   "putar_a": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -10.815,
-     7.653
-    ],
-    "tipe": "putar_a",
-    "fase": 3.89,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__putar_a"
-   },
-   "gb7": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.64,
-    "model": false,
-    "lim": 1.0
-   },
-   "gb12": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 0.18,
     "model": false,
     "lim": 1.0
    },
@@ -1088,31 +1289,6 @@
     "lim": 1.0,
     "kode": "charybdis__gigi10"
    },
-   "tb3": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -10.815,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.65,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__tb3"
-   },
-   "gb1": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.46,
-    "model": false,
-    "lim": 1.0
-   },
    "gb5": {
     "induk": "root",
     "pivot": [
@@ -1122,271 +1298,6 @@
     ],
     "tipe": "putar",
     "fase": 4.58,
-    "model": false,
-    "lim": 1.0
-   },
-   "gigi9": {
-    "induk": "gb9",
-    "pivot": [
-     4.583,
-     -6.719,
-     11.055
-    ],
-    "tipe": "putar",
-    "fase": 0.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi9"
-   },
-   "gb4": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.55,
-    "model": false,
-    "lim": 1.0
-   },
-   "putar_b": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -10.815,
-     7.653
-    ],
-    "tipe": "putar_b",
-    "fase": 3.96,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__putar_b"
-   },
-   "gb3": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.52,
-    "model": false,
-    "lim": 1.0
-   },
-   "gb11": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 0.14,
-    "model": false,
-    "lim": 1.0
-   },
-   "gb15": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 0.3,
-    "model": false,
-    "lim": 1.0
-   },
-   "gigi4": {
-    "induk": "gb4",
-    "pivot": [
-     10.329,
-     -7.905,
-     7.404
-    ],
-    "tipe": "putar",
-    "fase": 0.46,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi4"
-   },
-   "gigi7": {
-    "induk": "gb7",
-    "pivot": [
-     7.764,
-     -6.719,
-     11.055
-    ],
-    "tipe": "putar",
-    "fase": 0.61,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi7"
-   },
-   "tb1": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -10.815,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.59,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__tb1"
-   },
-   "gigi6": {
-    "induk": "gb6",
-    "pivot": [
-     9.112,
-     -6.997,
-     10.198
-    ],
-    "tipe": "putar",
-    "fase": 0.56,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi6"
-   },
-   "tb0": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -10.815,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.56,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__tb0"
-   },
-   "gb6": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.61,
-    "model": false,
-    "lim": 1.0
-   },
-   "gigi11": {
-    "induk": "gb11",
-    "pivot": [
-     2.335,
-     -7.414,
-     8.916
-    ],
-    "tipe": "putar",
-    "fase": 3.25,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi11"
-   },
-   "gb0": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 4.43,
-    "model": false,
-    "lim": 1.0
-   },
-   "gigi5": {
-    "induk": "gb5",
-    "pivot": [
-     10.013,
-     -7.414,
-     8.916
-    ],
-    "tipe": "putar",
-    "fase": 0.51,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi5"
-   },
-   "gigi13": {
-    "induk": "gb13",
-    "pivot": [
-     2.335,
-     -8.397,
-     5.892
-    ],
-    "tipe": "putar",
-    "fase": 3.37,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi13"
-   },
-   "gigi2": {
-    "induk": "gb2",
-    "pivot": [
-     9.112,
-     -8.813,
-     4.61
-    ],
-    "tipe": "putar",
-    "fase": 0.36,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi2"
-   },
-   "gigi3": {
-    "induk": "gb3",
-    "pivot": [
-     10.013,
-     -8.397,
-     5.892
-    ],
-    "tipe": "putar",
-    "fase": 0.41,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi3"
-   },
-   "gb13": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 0.22,
-    "model": false,
-    "lim": 1.0
-   },
-   "gigi14": {
-    "induk": "gb14",
-    "pivot": [
-     3.235,
-     -8.813,
-     4.61
-    ],
-    "tipe": "putar",
-    "fase": 3.43,
-    "model": true,
-    "lim": 1.0,
-    "kode": "charybdis__gigi14"
-   },
-   "gb14": {
-    "induk": "root",
-    "pivot": [
-     6.174,
-     -8.67,
-     7.653
-    ],
-    "tipe": "putar",
-    "fase": 0.26,
     "model": false,
     "lim": 1.0
    },
@@ -1402,6 +1313,95 @@
     "model": true,
     "lim": 1.0,
     "kode": "charybdis__tb2"
+   },
+   "gigi3": {
+    "induk": "gb3",
+    "pivot": [
+     10.013,
+     -8.397,
+     5.892
+    ],
+    "tipe": "putar",
+    "fase": 0.41,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi3"
+   },
+   "gigi4": {
+    "induk": "gb4",
+    "pivot": [
+     10.329,
+     -7.905,
+     7.404
+    ],
+    "tipe": "putar",
+    "fase": 0.46,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi4"
+   },
+   "gb10": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 0.1,
+    "model": false,
+    "lim": 1.0
+   },
+   "gigi2": {
+    "induk": "gb2",
+    "pivot": [
+     9.112,
+     -8.813,
+     4.61
+    ],
+    "tipe": "putar",
+    "fase": 0.36,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi2"
+   },
+   "gigi7": {
+    "induk": "gb7",
+    "pivot": [
+     7.764,
+     -6.719,
+     11.055
+    ],
+    "tipe": "putar",
+    "fase": 0.61,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi7"
+   },
+   "gigi8": {
+    "induk": "gb8",
+    "pivot": [
+     6.174,
+     -6.621,
+     11.356
+    ],
+    "tipe": "putar",
+    "fase": 0.66,
+    "model": true,
+    "lim": 1.0,
+    "kode": "charybdis__gigi8"
+   },
+   "gb3": {
+    "induk": "root",
+    "pivot": [
+     6.174,
+     -8.67,
+     7.653
+    ],
+    "tipe": "putar",
+    "fase": 4.52,
+    "model": false,
+    "lim": 1.0
    }
   },
   "elemen": 1024,
@@ -1425,6 +1425,45 @@
    "lajuRef": 0.07
   },
   "tulang": {
+   "rahang": {
+    "induk": "kepala",
+    "pivot": [
+     8.904,
+     23.035,
+     12.613
+    ],
+    "tipe": "rahang",
+    "fase": 2.92,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__rahang"
+   },
+   "root": {
+    "induk": null,
+    "pivot": [
+     8.904,
+     -12.04,
+     20.163
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__root"
+   },
+   "lk_a": {
+    "induk": "dada",
+    "pivot": [
+     18.01,
+     15.795,
+     16.926
+    ],
+    "tipe": "lengan",
+    "fase": 3.67,
+    "model": true,
+    "lim": 0.3,
+    "kode": "cyclops__lk_a"
+   },
    "dada": {
     "induk": "root",
     "pivot": [
@@ -1451,110 +1490,6 @@
     "lim": 1.0,
     "kode": "cyclops__lt_b"
    },
-   "k1_betis": {
-    "induk": "k1_paha",
-    "pivot": [
-     4.814,
-     -1.793,
-     19.563
-    ],
-    "tipe": "betis",
-    "fase": 5.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__k1_betis"
-   },
-   "lk_a": {
-    "induk": "dada",
-    "pivot": [
-     18.01,
-     15.795,
-     16.926
-    ],
-    "tipe": "lengan",
-    "fase": 3.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__lk_a"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     8.904,
-     -12.04,
-     20.163
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__root"
-   },
-   "k1_paha": {
-    "induk": "root",
-    "pivot": [
-     6.155,
-     3.153,
-     19.854
-    ],
-    "tipe": "paha",
-    "fase": 2.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__k1_paha"
-   },
-   "rahang": {
-    "induk": "kepala",
-    "pivot": [
-     8.904,
-     23.035,
-     12.613
-    ],
-    "tipe": "rahang",
-    "fase": 2.92,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__rahang"
-   },
-   "lt_a": {
-    "induk": "dada",
-    "pivot": [
-     -0.434,
-     16.503,
-     16.274
-    ],
-    "tipe": "lengan",
-    "fase": 3.85,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__lt_a"
-   },
-   "k-1_kaki": {
-    "induk": "k-1_betis",
-    "pivot": [
-     12.995,
-     -9.75,
-     23.188
-    ],
-    "tipe": "telapak",
-    "fase": 2.9,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__k-1_kaki"
-   },
-   "kepala": {
-    "induk": "dada",
-    "pivot": [
-     8.904,
-     21.946,
-     20.666
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__kepala"
-   },
    "k-1_paha": {
     "induk": "root",
     "pivot": [
@@ -1567,19 +1502,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "cyclops__k-1_paha"
-   },
-   "k1_kaki": {
-    "induk": "k1_betis",
-    "pivot": [
-     4.814,
-     -9.75,
-     23.188
-    ],
-    "tipe": "telapak",
-    "fase": 2.68,
-    "model": true,
-    "lim": 1.0,
-    "kode": "cyclops__k1_kaki"
    },
    "lk_b": {
     "induk": "lk_a",
@@ -1594,6 +1516,19 @@
     "lim": 1.0,
     "kode": "cyclops__lk_b"
    },
+   "lt_a": {
+    "induk": "dada",
+    "pivot": [
+     -0.434,
+     16.503,
+     16.274
+    ],
+    "tipe": "lengan",
+    "fase": 3.85,
+    "model": true,
+    "lim": 0.3,
+    "kode": "cyclops__lt_a"
+   },
    "k-1_betis": {
     "induk": "k-1_paha",
     "pivot": [
@@ -1606,6 +1541,71 @@
     "model": true,
     "lim": 1.0,
     "kode": "cyclops__k-1_betis"
+   },
+   "k1_kaki": {
+    "induk": "k1_betis",
+    "pivot": [
+     4.814,
+     -9.75,
+     23.188
+    ],
+    "tipe": "telapak",
+    "fase": 2.68,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__k1_kaki"
+   },
+   "k1_betis": {
+    "induk": "k1_paha",
+    "pivot": [
+     4.814,
+     -1.793,
+     19.563
+    ],
+    "tipe": "betis",
+    "fase": 5.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__k1_betis"
+   },
+   "k1_paha": {
+    "induk": "root",
+    "pivot": [
+     6.155,
+     3.153,
+     19.854
+    ],
+    "tipe": "paha",
+    "fase": 2.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__k1_paha"
+   },
+   "kepala": {
+    "induk": "dada",
+    "pivot": [
+     8.904,
+     21.946,
+     20.666
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__kepala"
+   },
+   "k-1_kaki": {
+    "induk": "k-1_betis",
+    "pivot": [
+     12.995,
+     -9.75,
+     23.188
+    ],
+    "tipe": "telapak",
+    "fase": 2.9,
+    "model": true,
+    "lim": 1.0,
+    "kode": "cyclops__k-1_kaki"
    }
   },
   "elemen": 356,
@@ -1627,18 +1627,18 @@
    "fiK": 2.2
   },
   "tulang": {
-   "kk-1_betis": {
-    "induk": "kk-1_paha",
+   "kk-1_kaki": {
+    "induk": "kk-1_betis",
     "pivot": [
      9.99,
-     -5.696,
-     8.301
+     -9.103,
+     7.194
     ],
-    "tipe": "betis",
-    "fase": 4.21,
+    "tipe": "telapak",
+    "fase": 4.81,
     "model": true,
     "lim": 1.0,
-    "kode": "feniks__kk-1_betis"
+    "kode": "feniks__kk-1_kaki"
    },
    "root": {
     "induk": null,
@@ -1653,31 +1653,18 @@
     "lim": 1.0,
     "kode": "feniks__root"
    },
-   "sayap_s-1": {
-    "induk": "root",
+   "ekorr2": {
+    "induk": "ekorr1",
     "pivot": [
-     10.786,
-     3.18,
-     5.82
+     8.214,
+     -7.648,
+     17.026
     ],
-    "tipe": "sayap",
-    "fase": 0.28,
+    "tipe": "ekor",
+    "fase": 0.9,
     "model": true,
     "lim": 1.0,
-    "kode": "feniks__sayap_s-1"
-   },
-   "sayap_s1": {
-    "induk": "root",
-    "pivot": [
-     5.214,
-     3.18,
-     5.82
-    ],
-    "tipe": "sayap",
-    "fase": 2.47,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__sayap_s1"
+    "kode": "feniks__ekorr2"
    },
    "kk-1_paha": {
     "induk": "root",
@@ -1691,32 +1678,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "feniks__kk-1_paha"
-   },
-   "leher": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     3.677,
-     3.484
-    ],
-    "tipe": "leher",
-    "fase": 3.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__leher"
-   },
-   "ekorr2": {
-    "induk": "ekorr1",
-    "pivot": [
-     8.214,
-     -7.648,
-     17.026
-    ],
-    "tipe": "ekor",
-    "fase": 0.9,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__ekorr2"
    },
    "sayap2_s1": {
     "induk": "sayap_s1",
@@ -1744,32 +1705,6 @@
     "lim": 1.0,
     "kode": "feniks__ekorl1"
    },
-   "ekort2": {
-    "induk": "ekort1",
-    "pivot": [
-     8.0,
-     -7.229,
-     17.761
-    ],
-    "tipe": "ekor",
-    "fase": 1.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__ekort2"
-   },
-   "ekort0": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     -0.859,
-     12.123
-    ],
-    "tipe": "ekor",
-    "fase": 0.88,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__ekort0"
-   },
    "ekorl2": {
     "induk": "ekorl1",
     "pivot": [
@@ -1783,70 +1718,18 @@
     "lim": 1.0,
     "kode": "feniks__ekorl2"
    },
-   "ekorr0": {
+   "leher": {
     "induk": "root",
     "pivot": [
-     6.714,
-     -0.969,
-     12.218
+     8.0,
+     3.677,
+     3.484
     ],
-    "tipe": "ekor",
-    "fase": 0.78,
+    "tipe": "leher",
+    "fase": 3.4,
     "model": true,
     "lim": 1.0,
-    "kode": "feniks__ekorr0"
-   },
-   "kk1_paha": {
-    "induk": "root",
-    "pivot": [
-     6.01,
-     -2.705,
-     7.212
-    ],
-    "tipe": "paha",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__kk1_paha"
-   },
-   "kk1_betis": {
-    "induk": "kk1_paha",
-    "pivot": [
-     6.01,
-     -5.696,
-     8.301
-    ],
-    "tipe": "betis",
-    "fase": 2.35,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__kk1_betis"
-   },
-   "ekorl0": {
-    "induk": "root",
-    "pivot": [
-     9.286,
-     -0.969,
-     12.218
-    ],
-    "tipe": "ekor",
-    "fase": 0.48,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__ekorl0"
-   },
-   "kk-1_kaki": {
-    "induk": "kk-1_betis",
-    "pivot": [
-     9.99,
-     -9.103,
-     7.194
-    ],
-    "tipe": "telapak",
-    "fase": 4.81,
-    "model": true,
-    "lim": 1.0,
-    "kode": "feniks__kk-1_kaki"
+    "kode": "feniks__leher"
    },
    "ekorr1": {
     "induk": "ekorr0",
@@ -1874,18 +1757,109 @@
     "lim": 1.0,
     "kode": "feniks__kepala"
    },
-   "ekort1": {
-    "induk": "ekort0",
+   "ekorr0": {
+    "induk": "root",
     "pivot": [
-     8.0,
-     -3.466,
-     14.821
+     6.714,
+     -0.969,
+     12.218
     ],
     "tipe": "ekor",
-    "fase": 0.94,
+    "fase": 0.78,
     "model": true,
     "lim": 1.0,
-    "kode": "feniks__ekort1"
+    "kode": "feniks__ekorr0"
+   },
+   "ekorl0": {
+    "induk": "root",
+    "pivot": [
+     9.286,
+     -0.969,
+     12.218
+    ],
+    "tipe": "ekor",
+    "fase": 0.48,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__ekorl0"
+   },
+   "kk1_betis": {
+    "induk": "kk1_paha",
+    "pivot": [
+     6.01,
+     -5.696,
+     8.301
+    ],
+    "tipe": "betis",
+    "fase": 2.35,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__kk1_betis"
+   },
+   "sayap2_s-1": {
+    "induk": "sayap_s-1",
+    "pivot": [
+     21.299,
+     10.078,
+     11.461
+    ],
+    "tipe": "sayap",
+    "fase": 0.04,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__sayap2_s-1"
+   },
+   "ekort2": {
+    "induk": "ekort1",
+    "pivot": [
+     8.0,
+     -7.229,
+     17.761
+    ],
+    "tipe": "ekor",
+    "fase": 1.0,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__ekort2"
+   },
+   "sayap_s1": {
+    "induk": "root",
+    "pivot": [
+     5.214,
+     3.18,
+     5.82
+    ],
+    "tipe": "sayap",
+    "fase": 2.47,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__sayap_s1"
+   },
+   "sayap_s-1": {
+    "induk": "root",
+    "pivot": [
+     10.786,
+     3.18,
+     5.82
+    ],
+    "tipe": "sayap",
+    "fase": 0.28,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__sayap_s-1"
+   },
+   "kk-1_betis": {
+    "induk": "kk-1_paha",
+    "pivot": [
+     9.99,
+     -5.696,
+     8.301
+    ],
+    "tipe": "betis",
+    "fase": 4.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__kk-1_betis"
    },
    "kk1_kaki": {
     "induk": "kk1_betis",
@@ -1900,18 +1874,44 @@
     "lim": 1.0,
     "kode": "feniks__kk1_kaki"
    },
-   "sayap2_s-1": {
-    "induk": "sayap_s-1",
+   "ekort0": {
+    "induk": "root",
     "pivot": [
-     21.299,
-     10.078,
-     11.461
+     8.0,
+     -0.859,
+     12.123
     ],
-    "tipe": "sayap",
-    "fase": 0.04,
+    "tipe": "ekor",
+    "fase": 0.88,
     "model": true,
     "lim": 1.0,
-    "kode": "feniks__sayap2_s-1"
+    "kode": "feniks__ekort0"
+   },
+   "ekort1": {
+    "induk": "ekort0",
+    "pivot": [
+     8.0,
+     -3.466,
+     14.821
+    ],
+    "tipe": "ekor",
+    "fase": 0.94,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__ekort1"
+   },
+   "kk1_paha": {
+    "induk": "root",
+    "pivot": [
+     6.01,
+     -2.705,
+     7.212
+    ],
+    "tipe": "paha",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "feniks__kk1_paha"
    }
   },
   "elemen": 325,
@@ -1932,31 +1932,18 @@
    "fiK": 1.8
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
-     10.391,
-     -3.199,
-     12.965
-    ],
-    "tipe": "paha",
-    "fase": 3.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
-    "pivot": [
-     5.609,
-     -10.753,
-     11.532
+     5.793,
+     -10.712,
+     3.234
     ],
     "tipe": "telapak",
-    "fase": 3.96,
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "griffin__kb1_kaki"
+    "kode": "griffin__kd1_kaki"
    },
    "root": {
     "induk": null,
@@ -1971,18 +1958,122 @@
     "lim": 1.0,
     "kode": "griffin__root"
    },
-   "sayap_s-1": {
-    "induk": "dada",
+   "kb1_kaki": {
+    "induk": "kb1_betis",
     "pivot": [
-     10.575,
-     2.047,
-     4.345
+     5.609,
+     -10.753,
+     11.532
     ],
-    "tipe": "sayap",
-    "fase": 0.28,
+    "tipe": "telapak",
+    "fase": 3.96,
     "model": true,
     "lim": 1.0,
-    "kode": "griffin__sayap_s-1"
+    "kode": "griffin__kb1_kaki"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     -0.991,
+     5.608
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__dada"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     8.0,
+     -2.517,
+     17.73
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__ekor2"
+   },
+   "sayap2_s1": {
+    "induk": "sayap_s1",
+    "pivot": [
+     -4.122,
+     6.363,
+     8.333
+    ],
+    "tipe": "sayap",
+    "fase": 1.78,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__sayap2_s1"
+   },
+   "leher": {
+    "induk": "dada",
+    "pivot": [
+     8.0,
+     3.089,
+     1.935
+    ],
+    "tipe": "leher",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__leher"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.793,
+     -4.73,
+     4.589
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__kd1_paha"
+   },
+   "kepala": {
+    "induk": "leher",
+    "pivot": [
+     8.0,
+     6.083,
+     -0.359
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__kepala"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     10.391,
+     -10.753,
+     11.532
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__kb-1_kaki"
+   },
+   "sayap2_s-1": {
+    "induk": "sayap_s-1",
+    "pivot": [
+     20.122,
+     6.363,
+     8.333
+    ],
+    "tipe": "sayap",
+    "fase": 0.04,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__sayap2_s-1"
    },
    "sayap_s1": {
     "induk": "dada",
@@ -1997,44 +2088,18 @@
     "lim": 1.0,
     "kode": "griffin__sayap_s1"
    },
-   "ekor1": {
-    "induk": "root",
+   "kb1_betis": {
+    "induk": "kb1_paha",
     "pivot": [
-     8.0,
-     -0.256,
-     14.805
+     5.609,
+     -6.951,
+     11.45
     ],
-    "tipe": "ekor",
-    "fase": 0.93,
+    "tipe": "betis",
+    "fase": 2.17,
     "model": true,
     "lim": 1.0,
-    "kode": "griffin__ekor1"
-   },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
-    "pivot": [
-     5.793,
-     -10.712,
-     3.234
-    ],
-    "tipe": "telapak",
-    "fase": 4.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kd1_kaki"
-   },
-   "leher": {
-    "induk": "dada",
-    "pivot": [
-     8.0,
-     3.089,
-     1.935
-    ],
-    "tipe": "leher",
-    "fase": 3.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__leher"
+    "kode": "griffin__kb1_betis"
    },
    "kd-1_betis": {
     "induk": "kd-1_paha",
@@ -2062,83 +2127,18 @@
     "lim": 1.0,
     "kode": "griffin__kd-1_paha"
    },
-   "sayap2_s1": {
-    "induk": "sayap_s1",
+   "sayap_s-1": {
+    "induk": "dada",
     "pivot": [
-     -4.122,
-     6.363,
-     8.333
+     10.575,
+     2.047,
+     4.345
     ],
     "tipe": "sayap",
-    "fase": 1.78,
+    "fase": 0.28,
     "model": true,
     "lim": 1.0,
-    "kode": "griffin__sayap2_s1"
-   },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
-    "pivot": [
-     10.391,
-     -10.753,
-     11.532
-    ],
-    "tipe": "telapak",
-    "fase": 4.63,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kb-1_kaki"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     -0.991,
-     5.608
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__dada"
-   },
-   "kb1_betis": {
-    "induk": "kb1_paha",
-    "pivot": [
-     5.609,
-     -6.951,
-     11.45
-    ],
-    "tipe": "betis",
-    "fase": 2.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kb1_betis"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     10.391,
-     -6.951,
-     11.45
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kb-1_betis"
-   },
-   "kepala": {
-    "induk": "leher",
-    "pivot": [
-     8.0,
-     4.821,
-     0.94
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kepala"
+    "kode": "griffin__sayap_s-1"
    },
    "kd1_betis": {
     "induk": "kd1_paha",
@@ -2153,19 +2153,6 @@
     "lim": 1.0,
     "kode": "griffin__kd1_betis"
    },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
-    "pivot": [
-     10.207,
-     -10.712,
-     3.234
-    ],
-    "tipe": "telapak",
-    "fase": 4.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__kd-1_kaki"
-   },
    "kb1_paha": {
     "induk": "root",
     "pivot": [
@@ -2179,44 +2166,57 @@
     "lim": 1.0,
     "kode": "griffin__kb1_paha"
    },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     8.0,
-     -2.517,
-     17.73
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__ekor2"
-   },
-   "sayap2_s-1": {
-    "induk": "sayap_s-1",
-    "pivot": [
-     20.122,
-     6.363,
-     8.333
-    ],
-    "tipe": "sayap",
-    "fase": 0.04,
-    "model": true,
-    "lim": 1.0,
-    "kode": "griffin__sayap2_s-1"
-   },
-   "kd1_paha": {
+   "ekor1": {
     "induk": "root",
     "pivot": [
-     5.793,
-     -4.73,
-     4.589
+     8.0,
+     -0.256,
+     14.805
     ],
-    "tipe": "paha",
-    "fase": 3.4,
+    "tipe": "ekor",
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "griffin__kd1_paha"
+    "kode": "griffin__ekor1"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.391,
+     -3.199,
+     12.965
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     10.207,
+     -10.712,
+     3.234
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__kd-1_kaki"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     10.391,
+     -6.951,
+     11.45
+    ],
+    "tipe": "betis",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "griffin__kb-1_betis"
    }
   },
   "elemen": 306,
@@ -2238,44 +2238,44 @@
    "fiK": 2.0
   },
   "tulang": {
-   "kk-1_betis": {
-    "induk": "kk-1_paha",
+   "fis10": {
+    "induk": "sayap_s1",
     "pivot": [
-     10.543,
-     -2.504,
-     9.655
-    ],
-    "tipe": "betis",
-    "fase": 4.21,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__kk-1_betis"
-   },
-   "rambut3c": {
-    "induk": "rambut3",
-    "pivot": [
-     5.719,
-     30.541,
-     10.006
+     0.827,
+     13.62,
+     9.275
     ],
     "tipe": "ujung",
-    "fase": 3.17,
+    "fase": 4.65,
     "model": true,
-    "lim": 1.0,
-    "kode": "harpi__rambut3c"
+    "lim": 0.65,
+    "kode": "harpi__fis10"
    },
-   "ekor0": {
-    "induk": "root",
+   "rambut1": {
+    "induk": "kepala",
     "pivot": [
-     8.0,
-     2.829,
-     10.437
+     10.671,
+     26.24,
+     7.581
     ],
-    "tipe": "ekor",
-    "fase": 0.88,
+    "tipe": "ujung",
+    "fase": 1.39,
     "model": true,
     "lim": 1.0,
-    "kode": "harpi__ekor0"
+    "kode": "harpi__rambut1"
+   },
+   "kk-1_kaki": {
+    "induk": "kk-1_betis",
+    "pivot": [
+     10.543,
+     -7.393,
+     8.253
+    ],
+    "tipe": "telapak",
+    "fase": 4.81,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__kk-1_kaki"
    },
    "root": {
     "induk": null,
@@ -2290,18 +2290,31 @@
     "lim": 1.0,
     "kode": "harpi__root"
    },
-   "sayap_s-1": {
-    "induk": "dada",
+   "ekor0": {
+    "induk": "root",
     "pivot": [
-     13.042,
-     15.369,
-     9.137
+     8.0,
+     2.829,
+     10.437
     ],
-    "tipe": "sayap",
-    "fase": 0.28,
+    "tipe": "ekor",
+    "fase": 0.88,
     "model": true,
     "lim": 1.0,
-    "kode": "harpi__sayap_s-1"
+    "kode": "harpi__ekor0"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     10.227,
+     8.126
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__dada"
    },
    "rambut6b": {
     "induk": "kepala",
@@ -2316,18 +2329,18 @@
     "lim": 1.0,
     "kode": "harpi__rambut6b"
    },
-   "sayap_s1": {
-    "induk": "dada",
+   "ekor2": {
+    "induk": "root",
     "pivot": [
-     3.839,
-     15.89,
-     8.925
+     8.0,
+     2.829,
+     10.437
     ],
-    "tipe": "sayap",
-    "fase": 2.47,
+    "tipe": "ekor",
+    "fase": 0.98,
     "model": true,
     "lim": 1.0,
-    "kode": "harpi__sayap_s1"
+    "kode": "harpi__ekor2"
    },
    "kk-1_paha": {
     "induk": "root",
@@ -2341,6 +2354,227 @@
     "model": true,
     "lim": 1.0,
     "kode": "harpi__kk-1_paha"
+   },
+   "sayap2_s1": {
+    "induk": "sayap_s1",
+    "pivot": [
+     -2.167,
+     19.338,
+     8.563
+    ],
+    "tipe": "sayap",
+    "fase": 1.78,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__sayap2_s1"
+   },
+   "kepala": {
+    "induk": "dada",
+    "pivot": [
+     8.0,
+     17.562,
+     6.775
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__kepala"
+   },
+   "fos13": {
+    "induk": "sayap2_s1",
+    "pivot": [
+     -8.779,
+     20.368,
+     7.606
+    ],
+    "tipe": "ujung",
+    "fase": 4.92,
+    "model": true,
+    "lim": 0.5,
+    "kode": "harpi__fos13"
+   },
+   "fos11": {
+    "induk": "sayap2_s1",
+    "pivot": [
+     -7.235,
+     17.218,
+     8.331
+    ],
+    "tipe": "ujung",
+    "fase": 4.82,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__fos11"
+   },
+   "kk1_betis": {
+    "induk": "kk1_paha",
+    "pivot": [
+     5.457,
+     -2.504,
+     9.655
+    ],
+    "tipe": "betis",
+    "fase": 2.35,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__kk1_betis"
+   },
+   "rambut1c": {
+    "induk": "rambut1",
+    "pivot": [
+     13.467,
+     29.672,
+     9.362
+    ],
+    "tipe": "ujung",
+    "fase": 3.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__rambut1c"
+   },
+   "sayap2_s-1": {
+    "induk": "sayap_s-1",
+    "pivot": [
+     19.456,
+     18.3,
+     8.83
+    ],
+    "tipe": "sayap",
+    "fase": 0.04,
+    "model": true,
+    "lim": 0.8,
+    "kode": "harpi__sayap2_s-1"
+   },
+   "sayap_s1": {
+    "induk": "dada",
+    "pivot": [
+     3.839,
+     15.89,
+     8.925
+    ],
+    "tipe": "sayap",
+    "fase": 2.47,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__sayap_s1"
+   },
+   "rambut5c": {
+    "induk": "rambut5",
+    "pivot": [
+     -0.741,
+     27.019,
+     8.755
+    ],
+    "tipe": "ujung",
+    "fase": 3.31,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__rambut5c"
+   },
+   "rambut3c": {
+    "induk": "rambut3",
+    "pivot": [
+     5.719,
+     30.541,
+     10.006
+    ],
+    "tipe": "ujung",
+    "fase": 3.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__rambut3c"
+   },
+   "rambut3": {
+    "induk": "kepala",
+    "pivot": [
+     6.873,
+     26.516,
+     7.794
+    ],
+    "tipe": "ujung",
+    "fase": 1.53,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__rambut3"
+   },
+   "fis12": {
+    "induk": "sayap_s1",
+    "pivot": [
+     -1.904,
+     15.891,
+     8.549
+    ],
+    "tipe": "ujung",
+    "fase": 4.75,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__fis12"
+   },
+   "sayap_s-1": {
+    "induk": "dada",
+    "pivot": [
+     13.042,
+     15.369,
+     9.137
+    ],
+    "tipe": "sayap",
+    "fase": 0.28,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__sayap_s-1"
+   },
+   "rambut0b": {
+    "induk": "kepala",
+    "pivot": [
+     13.787,
+     26.641,
+     7.488
+    ],
+    "tipe": "ujung",
+    "fase": 2.88,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__rambut0b"
+   },
+   "ekor1": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     2.829,
+     10.437
+    ],
+    "tipe": "ekor",
+    "fase": 0.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__ekor1"
+   },
+   "kk-1_betis": {
+    "induk": "kk-1_paha",
+    "pivot": [
+     10.543,
+     -2.504,
+     9.655
+    ],
+    "tipe": "betis",
+    "fase": 4.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__kk-1_betis"
+   },
+   "kk1_kaki": {
+    "induk": "kk1_betis",
+    "pivot": [
+     5.457,
+     -7.393,
+     8.253
+    ],
+    "tipe": "telapak",
+    "fase": 4.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "harpi__kk1_kaki"
    },
    "rambut2b": {
     "induk": "kepala",
@@ -2368,19 +2602,6 @@
     "lim": 1.0,
     "kode": "harpi__rambut5"
    },
-   "ekor1": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     2.829,
-     10.437
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__ekor1"
-   },
    "rambut4b": {
     "induk": "kepala",
     "pivot": [
@@ -2394,71 +2615,6 @@
     "lim": 1.0,
     "kode": "harpi__rambut4b"
    },
-   "sayap2_s1": {
-    "induk": "sayap_s1",
-    "pivot": [
-     -2.167,
-     19.338,
-     8.563
-    ],
-    "tipe": "sayap",
-    "fase": 1.78,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__sayap2_s1"
-   },
-   "rambut1": {
-    "induk": "kepala",
-    "pivot": [
-     10.671,
-     26.24,
-     7.581
-    ],
-    "tipe": "ujung",
-    "fase": 1.39,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__rambut1"
-   },
-   "rambut1c": {
-    "induk": "rambut1",
-    "pivot": [
-     13.467,
-     29.672,
-     9.362
-    ],
-    "tipe": "ujung",
-    "fase": 3.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__rambut1c"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     10.227,
-     8.126
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__dada"
-   },
-   "rambut3": {
-    "induk": "kepala",
-    "pivot": [
-     6.873,
-     26.516,
-     7.794
-    ],
-    "tipe": "ujung",
-    "fase": 1.53,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__rambut3"
-   },
    "kk1_paha": {
     "induk": "root",
     "pivot": [
@@ -2471,162 +2627,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "harpi__kk1_paha"
-   },
-   "fis10": {
-    "induk": "sayap_s1",
-    "pivot": [
-     0.827,
-     13.62,
-     9.275
-    ],
-    "tipe": "ujung",
-    "fase": 4.65,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__fis10"
-   },
-   "rambut0b": {
-    "induk": "kepala",
-    "pivot": [
-     13.787,
-     26.641,
-     7.488
-    ],
-    "tipe": "ujung",
-    "fase": 2.88,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__rambut0b"
-   },
-   "kk1_betis": {
-    "induk": "kk1_paha",
-    "pivot": [
-     5.457,
-     -2.504,
-     9.655
-    ],
-    "tipe": "betis",
-    "fase": 2.35,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__kk1_betis"
-   },
-   "kk-1_kaki": {
-    "induk": "kk-1_betis",
-    "pivot": [
-     10.543,
-     -7.393,
-     8.253
-    ],
-    "tipe": "telapak",
-    "fase": 4.81,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__kk-1_kaki"
-   },
-   "kepala": {
-    "induk": "dada",
-    "pivot": [
-     8.0,
-     17.562,
-     6.775
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__kepala"
-   },
-   "fis12": {
-    "induk": "sayap_s1",
-    "pivot": [
-     -1.904,
-     15.891,
-     8.549
-    ],
-    "tipe": "ujung",
-    "fase": 4.75,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__fis12"
-   },
-   "fos11": {
-    "induk": "sayap2_s1",
-    "pivot": [
-     -7.235,
-     17.218,
-     8.331
-    ],
-    "tipe": "ujung",
-    "fase": 4.82,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__fos11"
-   },
-   "fos13": {
-    "induk": "sayap2_s1",
-    "pivot": [
-     -8.779,
-     20.368,
-     7.606
-    ],
-    "tipe": "ujung",
-    "fase": 4.92,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__fos13"
-   },
-   "kk1_kaki": {
-    "induk": "kk1_betis",
-    "pivot": [
-     5.457,
-     -7.393,
-     8.253
-    ],
-    "tipe": "telapak",
-    "fase": 4.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__kk1_kaki"
-   },
-   "rambut5c": {
-    "induk": "rambut5",
-    "pivot": [
-     -0.741,
-     27.019,
-     8.755
-    ],
-    "tipe": "ujung",
-    "fase": 3.31,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__rambut5c"
-   },
-   "ekor2": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     2.829,
-     10.437
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__ekor2"
-   },
-   "sayap2_s-1": {
-    "induk": "sayap_s-1",
-    "pivot": [
-     19.456,
-     18.3,
-     8.83
-    ],
-    "tipe": "sayap",
-    "fase": 0.04,
-    "model": true,
-    "lim": 1.0,
-    "kode": "harpi__sayap2_s-1"
    }
   },
   "elemen": 474,
@@ -2641,25 +2641,25 @@
  "hippocampus": {
   "anim": {
    "mult": {
-    "ekor": 2.4,
-    "sayap": 1.6,
+    "ekor": 1.6,
+    "sayap": 1.3,
     "paha": 0.6
    },
    "fiK": 1.5
   },
   "tulang": {
-   "root": {
-    "induk": null,
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
-     8.0,
-     -15.895,
-     7.217
+     5.782,
+     -10.525,
+     3.933
     ],
-    "tipe": null,
-    "fase": 5.05,
+    "tipe": "telapak",
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "hippocampus__root"
+    "kode": "hippocampus__kd1_kaki"
    },
    "badan3": {
     "induk": "badan2",
@@ -2674,6 +2674,19 @@
     "lim": 1.0,
     "kode": "hippocampus__badan3"
    },
+   "root": {
+    "induk": null,
+    "pivot": [
+     8.0,
+     -15.895,
+     7.217
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__root"
+   },
    "badan7": {
     "induk": "badan6",
     "pivot": [
@@ -2686,45 +2699,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "hippocampus__badan7"
-   },
-   "badan2": {
-    "induk": "badan1",
-    "pivot": [
-     8.0,
-     -3.702,
-     13.246
-    ],
-    "tipe": "ekor",
-    "fase": 5.74,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__badan2"
-   },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
-    "pivot": [
-     5.782,
-     -10.525,
-     3.933
-    ],
-    "tipe": "telapak",
-    "fase": 4.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kd1_kaki"
-   },
-   "badan1": {
-    "induk": "badan0",
-    "pivot": [
-     8.0,
-     -2.959,
-     10.266
-    ],
-    "tipe": "ekor",
-    "fase": 5.68,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__badan1"
    },
    "badan0": {
     "induk": "root",
@@ -2739,18 +2713,31 @@
     "lim": 1.0,
     "kode": "hippocampus__badan0"
    },
-   "kd-1_betis": {
-    "induk": "kd-1_paha",
+   "badan5": {
+    "induk": "badan4",
     "pivot": [
-     10.218,
-     -8.009,
-     2.171
+     8.0,
+     -3.112,
+     22.27
     ],
-    "tipe": "betis",
-    "fase": 4.07,
+    "tipe": "ekor",
+    "fase": 5.92,
     "model": true,
     "lim": 1.0,
-    "kode": "hippocampus__kd-1_betis"
+    "kode": "hippocampus__badan5"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.782,
+     -5.656,
+     4.146
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kd1_paha"
    },
    "sirip_dada1": {
     "induk": "root",
@@ -2765,109 +2752,18 @@
     "lim": 1.0,
     "kode": "hippocampus__sirip_dada1"
    },
-   "leher2": {
-    "induk": "leher1",
+   "kepala": {
+    "induk": "leher3",
     "pivot": [
      8.0,
-     5.316,
-     1.003
+     9.29,
+     -4.21
     ],
-    "tipe": "leher",
-    "fase": 0.12,
+    "tipe": "kepala",
+    "fase": 2.71,
     "model": true,
     "lim": 1.0,
-    "kode": "hippocampus__leher2"
-   },
-   "kd-1_paha": {
-    "induk": "root",
-    "pivot": [
-     10.218,
-     -5.656,
-     4.146
-    ],
-    "tipe": "paha",
-    "fase": 4.01,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kd-1_paha"
-   },
-   "kipas1": {
-    "induk": "badan8",
-    "pivot": [
-     8.0,
-     5.39,
-     24.285
-    ],
-    "tipe": "sayap",
-    "fase": 0.26,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kipas1"
-   },
-   "kipas3": {
-    "induk": "badan8",
-    "pivot": [
-     8.0,
-     5.39,
-     24.285
-    ],
-    "tipe": "sayap",
-    "fase": 0.38,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kipas3"
-   },
-   "leher0": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     0.487,
-     3.463
-    ],
-    "tipe": "leher",
-    "fase": 0.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__leher0"
-   },
-   "sirip_dada-1": {
-    "induk": "root",
-    "pivot": [
-     11.326,
-     -2.691,
-     6.751
-    ],
-    "tipe": "sayap",
-    "fase": 3.66,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__sirip_dada-1"
-   },
-   "kipas2": {
-    "induk": "badan8",
-    "pivot": [
-     8.0,
-     5.39,
-     24.285
-    ],
-    "tipe": "sayap",
-    "fase": 0.32,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kipas2"
-   },
-   "badan8": {
-    "induk": "badan7",
-    "pivot": [
-     8.0,
-     2.785,
-     25.912
-    ],
-    "tipe": "ekor",
-    "fase": 6.1,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__badan8"
+    "kode": "hippocampus__kepala"
    },
    "leher3": {
     "induk": "leher2",
@@ -2882,25 +2778,207 @@
     "lim": 1.0,
     "kode": "hippocampus__leher3"
    },
-   "kepala": {
-    "induk": "leher3",
+   "kipas3": {
+    "induk": "badan8",
     "pivot": [
      8.0,
-     9.29,
-     -4.21
+     5.39,
+     24.285
     ],
-    "tipe": "kepala",
-    "fase": 2.71,
+    "tipe": "sayap",
+    "fase": 0.38,
     "model": true,
     "lim": 1.0,
-    "kode": "hippocampus__kepala"
+    "kode": "hippocampus__kipas3"
+   },
+   "badan2": {
+    "induk": "badan1",
+    "pivot": [
+     8.0,
+     -3.702,
+     13.246
+    ],
+    "tipe": "ekor",
+    "fase": 5.74,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__badan2"
+   },
+   "sirip_telinga-1": {
+    "induk": "kepala",
+    "pivot": [
+     9.365,
+     10.692,
+     -5.264
+    ],
+    "tipe": "sayap",
+    "fase": 2.55,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__sirip_telinga-1"
+   },
+   "kipas5": {
+    "induk": "badan8",
+    "pivot": [
+     8.0,
+     5.39,
+     24.285
+    ],
+    "tipe": "sayap",
+    "fase": 0.5,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kipas5"
+   },
+   "badan1": {
+    "induk": "badan0",
+    "pivot": [
+     8.0,
+     -1.925,
+     10.587
+    ],
+    "tipe": "ekor",
+    "fase": 5.68,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__badan1"
+   },
+   "kipas0": {
+    "induk": "badan8",
+    "pivot": [
+     8.0,
+     5.39,
+     24.285
+    ],
+    "tipe": "sayap",
+    "fase": 0.2,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kipas0"
+   },
+   "badan8": {
+    "induk": "badan7",
+    "pivot": [
+     8.0,
+     3.428,
+     24.745
+    ],
+    "tipe": "ekor",
+    "fase": 6.1,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__badan8"
+   },
+   "sirip_dada-1": {
+    "induk": "root",
+    "pivot": [
+     11.326,
+     -2.691,
+     6.751
+    ],
+    "tipe": "sayap",
+    "fase": 3.66,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__sirip_dada-1"
+   },
+   "badan6": {
+    "induk": "badan5",
+    "pivot": [
+     8.0,
+     -1.478,
+     24.363
+    ],
+    "tipe": "ekor",
+    "fase": 5.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__badan6"
+   },
+   "leher1": {
+    "induk": "leher0",
+    "pivot": [
+     8.0,
+     3.052,
+     2.529
+    ],
+    "tipe": "leher",
+    "fase": 0.06,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__leher1"
+   },
+   "kipas1": {
+    "induk": "badan8",
+    "pivot": [
+     8.0,
+     5.39,
+     24.285
+    ],
+    "tipe": "sayap",
+    "fase": 0.26,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kipas1"
+   },
+   "leher2": {
+    "induk": "leher1",
+    "pivot": [
+     8.0,
+     6.735,
+     1.036
+    ],
+    "tipe": "leher",
+    "fase": 0.12,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__leher2"
+   },
+   "kipas4": {
+    "induk": "badan8",
+    "pivot": [
+     8.0,
+     5.39,
+     24.285
+    ],
+    "tipe": "sayap",
+    "fase": 0.44,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kipas4"
+   },
+   "kd-1_betis": {
+    "induk": "kd-1_paha",
+    "pivot": [
+     10.218,
+     -8.009,
+     2.171
+    ],
+    "tipe": "betis",
+    "fase": 4.07,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kd-1_betis"
+   },
+   "kd-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.218,
+     -5.656,
+     4.146
+    ],
+    "tipe": "paha",
+    "fase": 4.01,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kd-1_paha"
    },
    "badan4": {
     "induk": "badan3",
     "pivot": [
      8.0,
-     -3.447,
-     19.643
+     -3.768,
+     20.308
     ],
     "tipe": "ekor",
     "fase": 5.86,
@@ -2921,25 +2999,12 @@
     "lim": 1.0,
     "kode": "hippocampus__sirip_telinga1"
    },
-   "kipas5": {
-    "induk": "badan8",
-    "pivot": [
-     8.0,
-     5.39,
-     24.285
-    ],
-    "tipe": "sayap",
-    "fase": 0.5,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kipas5"
-   },
    "kd1_betis": {
     "induk": "kd1_paha",
     "pivot": [
      5.782,
-     -8.009,
-     2.171
+     -9.091,
+     2.957
     ],
     "tipe": "betis",
     "fase": 2.21,
@@ -2950,9 +3015,9 @@
    "kd-1_kaki": {
     "induk": "kd-1_betis",
     "pivot": [
-     10.218,
-     -10.525,
-     3.933
+     10.224,
+     -11.256,
+     3.009
     ],
     "tipe": "telapak",
     "fase": 4.67,
@@ -2960,96 +3025,31 @@
     "lim": 1.0,
     "kode": "hippocampus__kd-1_kaki"
    },
-   "sirip_telinga-1": {
-    "induk": "kepala",
-    "pivot": [
-     9.365,
-     10.692,
-     -5.264
-    ],
-    "tipe": "sayap",
-    "fase": 2.55,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__sirip_telinga-1"
-   },
-   "kipas0": {
-    "induk": "badan8",
-    "pivot": [
-     8.0,
-     5.39,
-     24.285
-    ],
-    "tipe": "sayap",
-    "fase": 0.2,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kipas0"
-   },
-   "badan5": {
-    "induk": "badan4",
-    "pivot": [
-     8.0,
-     -3.112,
-     22.27
-    ],
-    "tipe": "ekor",
-    "fase": 5.92,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__badan5"
-   },
-   "badan6": {
-    "induk": "badan5",
-    "pivot": [
-     8.0,
-     -1.624,
-     23.932
-    ],
-    "tipe": "ekor",
-    "fase": 5.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__badan6"
-   },
-   "kipas4": {
-    "induk": "badan8",
-    "pivot": [
-     8.0,
-     5.39,
-     24.285
-    ],
-    "tipe": "sayap",
-    "fase": 0.44,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__kipas4"
-   },
-   "leher1": {
-    "induk": "leher0",
-    "pivot": [
-     8.0,
-     3.052,
-     2.529
-    ],
-    "tipe": "leher",
-    "fase": 0.06,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hippocampus__leher1"
-   },
-   "kd1_paha": {
+   "leher0": {
     "induk": "root",
     "pivot": [
-     5.782,
-     -5.656,
-     4.146
+     8.0,
+     0.487,
+     3.463
     ],
-    "tipe": "paha",
-    "fase": 3.4,
+    "tipe": "leher",
+    "fase": 0.0,
     "model": true,
     "lim": 1.0,
-    "kode": "hippocampus__kd1_paha"
+    "kode": "hippocampus__leher0"
+   },
+   "kipas2": {
+    "induk": "badan8",
+    "pivot": [
+     8.0,
+     5.39,
+     24.285
+    ],
+    "tipe": "sayap",
+    "fase": 0.32,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hippocampus__kipas2"
    }
   },
   "elemen": 339,
@@ -3064,8 +3064,8 @@
  "hydra": {
   "anim": {
    "mult": {
-    "leher": 2.4,
-    "kepala": 1.9,
+    "leher": 1.5,
+    "kepala": 1.4,
     "paha": 0.7,
     "betis": 0.7
    },
@@ -3073,44 +3073,18 @@
    "lajuRef": 0.07
   },
   "tulang": {
-   "l3c": {
-    "induk": "l3b",
+   "l4b": {
+    "induk": "l4a",
     "pivot": [
-     1.171,
-     6.967,
-     -5.042
+     -1.956,
+     1.028,
+     -4.423
     ],
     "tipe": "leher",
-    "fase": 5.07,
+    "fase": 5.06,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__l3c"
-   },
-   "kaki-14-1_kaki": {
-    "induk": "kaki-14-1_betis",
-    "pivot": [
-     13.437,
-     -11.213,
-     -0.589
-    ],
-    "tipe": "telapak",
-    "fase": 0.86,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__kaki-14-1_kaki"
-   },
-   "l4c": {
-    "induk": "l4b",
-    "pivot": [
-     -5.592,
-     3.384,
-     -6.047
-    ],
-    "tipe": "leher",
-    "fase": 5.09,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l4c"
+    "kode": "hydra__l4b"
    },
    "root": {
     "induk": null,
@@ -3125,6 +3099,58 @@
     "lim": 1.0,
     "kode": "hydra__root"
    },
+   "kaki14-1_kaki": {
+    "induk": "kaki14-1_betis",
+    "pivot": [
+     13.437,
+     -11.213,
+     9.561
+    ],
+    "tipe": "telapak",
+    "fase": 4.11,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__kaki14-1_kaki"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     7.683,
+     -7.521,
+     17.547
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__ekor2"
+   },
+   "l2b": {
+    "induk": "l2a",
+    "pivot": [
+     8.0,
+     3.648,
+     -3.812
+    ],
+    "tipe": "leher",
+    "fase": 5.02,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l2b"
+   },
+   "l4c": {
+    "induk": "l4b",
+    "pivot": [
+     -4.784,
+     4.121,
+     -5.59
+    ],
+    "tipe": "leher",
+    "fase": 5.09,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l4c"
+   },
    "rahang0": {
     "induk": "k0",
     "pivot": [
@@ -3137,19 +3163,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "hydra__rahang0"
-   },
-   "rahang2": {
-    "induk": "k2",
-    "pivot": [
-     7.993,
-     9.777,
-     -7.421
-    ],
-    "tipe": "rahang",
-    "fase": 0.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__rahang2"
    },
    "ekor3": {
     "induk": "ekor2",
@@ -3164,18 +3177,96 @@
     "lim": 1.0,
     "kode": "hydra__ekor3"
    },
-   "kaki-141_kaki": {
-    "induk": "kaki-141_betis",
+   "l0c": {
+    "induk": "l0b",
+    "pivot": [
+     21.592,
+     3.384,
+     -6.047
+    ],
+    "tipe": "leher",
+    "fase": 5.01,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l0c"
+   },
+   "l2c": {
+    "induk": "l2b",
+    "pivot": [
+     8.0,
+     9.806,
+     -3.597
+    ],
+    "tipe": "leher",
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l2c"
+   },
+   "rahang2": {
+    "induk": "k2",
+    "pivot": [
+     7.993,
+     9.777,
+     -7.421
+    ],
+    "tipe": "rahang",
+    "fase": 0.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__rahang2"
+   },
+   "kaki141_kaki": {
+    "induk": "kaki141_betis",
     "pivot": [
      2.563,
      -11.213,
-     -0.589
+     9.561
     ],
     "tipe": "telapak",
-    "fase": 4.22,
+    "fase": 1.64,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__kaki-141_kaki"
+    "kode": "hydra__kaki141_kaki"
+   },
+   "kaki-14-1_betis": {
+    "induk": "kaki-14-1_paha",
+    "pivot": [
+     13.437,
+     -9.606,
+     -0.872
+    ],
+    "tipe": "betis",
+    "fase": 6.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__kaki-14-1_betis"
+   },
+   "k2": {
+    "induk": "l2c",
+    "pivot": [
+     8.0,
+     13.623,
+     -6.432
+    ],
+    "tipe": "kepala",
+    "fase": 2.07,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__k2"
+   },
+   "l3c": {
+    "induk": "l3b",
+    "pivot": [
+     1.171,
+     6.967,
+     -5.042
+    ],
+    "tipe": "leher",
+    "fase": 5.07,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l3c"
    },
    "kaki-141_betis": {
     "induk": "kaki-141_paha",
@@ -3190,57 +3281,18 @@
     "lim": 1.0,
     "kode": "hydra__kaki-141_betis"
    },
-   "kaki141_betis": {
-    "induk": "kaki141_paha",
+   "rahang4": {
+    "induk": "k4",
     "pivot": [
-     2.563,
-     -9.606,
-     9.277
+     -3.436,
+     2.462,
+     -8.7
     ],
-    "tipe": "betis",
-    "fase": 4.61,
+    "tipe": "rahang",
+    "fase": 0.28,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__kaki141_betis"
-   },
-   "kaki-14-1_paha": {
-    "induk": "root",
-    "pivot": [
-     13.437,
-     -7.479,
-     -0.42
-    ],
-    "tipe": "paha",
-    "fase": 6.18,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__kaki-14-1_paha"
-   },
-   "ekor1": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     -6.029,
-     11.904
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__ekor1"
-   },
-   "kaki14-1_kaki": {
-    "induk": "kaki14-1_betis",
-    "pivot": [
-     13.437,
-     -11.213,
-     9.561
-    ],
-    "tipe": "telapak",
-    "fase": 4.11,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__kaki14-1_kaki"
+    "kode": "hydra__rahang4"
    },
    "l4a": {
     "induk": "root",
@@ -3255,18 +3307,96 @@
     "lim": 1.0,
     "kode": "hydra__l4a"
    },
+   "k4": {
+    "induk": "l4c",
+    "pivot": [
+     -5.564,
+     4.396,
+     -7.605
+    ],
+    "tipe": "kepala",
+    "fase": 2.11,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__k4"
+   },
+   "kaki141_paha": {
+    "induk": "root",
+    "pivot": [
+     2.563,
+     -7.479,
+     9.729
+    ],
+    "tipe": "paha",
+    "fase": 0.8,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__kaki141_paha"
+   },
+   "kaki14-1_betis": {
+    "induk": "kaki14-1_paha",
+    "pivot": [
+     13.437,
+     -9.606,
+     9.277
+    ],
+    "tipe": "betis",
+    "fase": 1.99,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__kaki14-1_betis"
+   },
+   "l1a": {
+    "induk": "root",
+    "pivot": [
+     10.695,
+     -0.849,
+     -3.257
+    ],
+    "tipe": "leher",
+    "fase": 4.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l1a"
+   },
    "k3": {
     "induk": "l3c",
     "pivot": [
-     0.118,
-     9.164,
-     -7.266
+     0.387,
+     8.984,
+     -7.187
     ],
     "tipe": "kepala",
     "fase": 2.09,
     "model": true,
     "lim": 1.0,
     "kode": "hydra__k3"
+   },
+   "k0": {
+    "induk": "l0c",
+    "pivot": [
+     21.502,
+     4.389,
+     -7.604
+    ],
+    "tipe": "kepala",
+    "fase": 2.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__k0"
+   },
+   "rahang3": {
+    "induk": "k3",
+    "pivot": [
+     1.53,
+     5.785,
+     -8.494
+    ],
+    "tipe": "rahang",
+    "fase": 0.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__rahang3"
    },
    "l1b": {
     "induk": "l1a",
@@ -3281,18 +3411,135 @@
     "lim": 1.0,
     "kode": "hydra__l1b"
    },
-   "kaki14-1_paha": {
+   "l1c": {
+    "induk": "l1b",
+    "pivot": [
+     14.829,
+     6.967,
+     -5.042
+    ],
+    "tipe": "leher",
+    "fase": 5.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l1c"
+   },
+   "rahang1": {
+    "induk": "k1",
+    "pivot": [
+     14.457,
+     5.79,
+     -8.495
+    ],
+    "tipe": "rahang",
+    "fase": 0.07,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__rahang1"
+   },
+   "l3a": {
+    "induk": "root",
+    "pivot": [
+     5.305,
+     -0.849,
+     -3.257
+    ],
+    "tipe": "leher",
+    "fase": 5.01,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l3a"
+   },
+   "l0a": {
+    "induk": "root",
+    "pivot": [
+     14.991,
+     -1.179,
+     -3.303
+    ],
+    "tipe": "leher",
+    "fase": 4.95,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l0a"
+   },
+   "kaki-141_kaki": {
+    "induk": "kaki-141_betis",
+    "pivot": [
+     2.563,
+     -11.213,
+     -0.589
+    ],
+    "tipe": "telapak",
+    "fase": 4.22,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__kaki-141_kaki"
+   },
+   "l0b": {
+    "induk": "l0a",
+    "pivot": [
+     17.956,
+     1.028,
+     -4.423
+    ],
+    "tipe": "leher",
+    "fase": 4.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l0b"
+   },
+   "ekor1": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     -6.029,
+     11.904
+    ],
+    "tipe": "ekor",
+    "fase": 0.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__ekor1"
+   },
+   "kaki-141_paha": {
+    "induk": "root",
+    "pivot": [
+     2.563,
+     -7.479,
+     -0.42
+    ],
+    "tipe": "paha",
+    "fase": 3.32,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__kaki-141_paha"
+   },
+   "l2a": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     -0.84,
+     -3.004
+    ],
+    "tipe": "leher",
+    "fase": 4.99,
+    "model": true,
+    "lim": 1.0,
+    "kode": "hydra__l2a"
+   },
+   "kaki-14-1_paha": {
     "induk": "root",
     "pivot": [
      13.437,
      -7.479,
-     9.729
+     -0.42
     ],
     "tipe": "paha",
-    "fase": 3.21,
+    "fase": 6.18,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__kaki14-1_paha"
+    "kode": "hydra__kaki-14-1_paha"
    },
    "l3b": {
     "induk": "l3a",
@@ -3310,9 +3557,9 @@
    "k1": {
     "induk": "l1c",
     "pivot": [
-     15.882,
-     9.164,
-     -7.266
+     15.613,
+     8.984,
+     -7.187
     ],
     "tipe": "kepala",
     "fase": 2.05,
@@ -3320,291 +3567,44 @@
     "lim": 1.0,
     "kode": "hydra__k1"
    },
-   "kaki-14-1_betis": {
-    "induk": "kaki-14-1_paha",
+   "kaki141_betis": {
+    "induk": "kaki141_paha",
     "pivot": [
-     13.437,
-     -9.606,
-     -0.872
-    ],
-    "tipe": "betis",
-    "fase": 6.21,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__kaki-14-1_betis"
-   },
-   "l0b": {
-    "induk": "l0a",
-    "pivot": [
-     17.956,
-     1.028,
-     -4.423
-    ],
-    "tipe": "leher",
-    "fase": 4.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l0b"
-   },
-   "l1c": {
-    "induk": "l1b",
-    "pivot": [
-     14.829,
-     6.967,
-     -5.042
-    ],
-    "tipe": "leher",
-    "fase": 5.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l1c"
-   },
-   "l4b": {
-    "induk": "l4a",
-    "pivot": [
-     -1.956,
-     1.028,
-     -4.423
-    ],
-    "tipe": "leher",
-    "fase": 5.06,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l4b"
-   },
-   "kaki14-1_betis": {
-    "induk": "kaki14-1_paha",
-    "pivot": [
-     13.437,
+     2.563,
      -9.606,
      9.277
     ],
     "tipe": "betis",
-    "fase": 1.99,
+    "fase": 4.61,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__kaki14-1_betis"
+    "kode": "hydra__kaki141_betis"
    },
-   "l0c": {
-    "induk": "l0b",
-    "pivot": [
-     21.592,
-     3.384,
-     -6.047
-    ],
-    "tipe": "leher",
-    "fase": 5.01,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l0c"
-   },
-   "kaki141_paha": {
+   "kaki14-1_paha": {
     "induk": "root",
     "pivot": [
-     2.563,
+     13.437,
      -7.479,
      9.729
     ],
     "tipe": "paha",
-    "fase": 0.8,
+    "fase": 3.21,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__kaki141_paha"
+    "kode": "hydra__kaki14-1_paha"
    },
-   "k0": {
-    "induk": "l0c",
+   "kaki-14-1_kaki": {
+    "induk": "kaki-14-1_betis",
     "pivot": [
-     22.061,
-     4.676,
-     -7.417
-    ],
-    "tipe": "kepala",
-    "fase": 2.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__k0"
-   },
-   "rahang1": {
-    "induk": "k1",
-    "pivot": [
-     14.457,
-     5.79,
-     -8.495
-    ],
-    "tipe": "rahang",
-    "fase": 0.07,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__rahang1"
-   },
-   "l2b": {
-    "induk": "l2a",
-    "pivot": [
-     8.0,
-     3.648,
-     -3.812
-    ],
-    "tipe": "leher",
-    "fase": 5.02,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l2b"
-   },
-   "l3a": {
-    "induk": "root",
-    "pivot": [
-     5.305,
-     -0.849,
-     -3.257
-    ],
-    "tipe": "leher",
-    "fase": 5.01,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l3a"
-   },
-   "k4": {
-    "induk": "l4c",
-    "pivot": [
-     -6.061,
-     4.676,
-     -7.417
-    ],
-    "tipe": "kepala",
-    "fase": 2.11,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__k4"
-   },
-   "l2c": {
-    "induk": "l2b",
-    "pivot": [
-     8.0,
-     9.806,
-     -3.597
-    ],
-    "tipe": "leher",
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l2c"
-   },
-   "k2": {
-    "induk": "l2c",
-    "pivot": [
-     8.0,
-     13.623,
-     -6.432
-    ],
-    "tipe": "kepala",
-    "fase": 2.07,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__k2"
-   },
-   "l2a": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     -0.84,
-     -3.004
-    ],
-    "tipe": "leher",
-    "fase": 4.99,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l2a"
-   },
-   "rahang3": {
-    "induk": "k3",
-    "pivot": [
-     1.53,
-     5.785,
-     -8.494
-    ],
-    "tipe": "rahang",
-    "fase": 0.21,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__rahang3"
-   },
-   "kaki-141_paha": {
-    "induk": "root",
-    "pivot": [
-     2.563,
-     -7.479,
-     -0.42
-    ],
-    "tipe": "paha",
-    "fase": 3.32,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__kaki-141_paha"
-   },
-   "l1a": {
-    "induk": "root",
-    "pivot": [
-     10.695,
-     -0.849,
-     -3.257
-    ],
-    "tipe": "leher",
-    "fase": 4.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l1a"
-   },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     7.683,
-     -7.521,
-     17.547
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__ekor2"
-   },
-   "rahang4": {
-    "induk": "k4",
-    "pivot": [
-     -3.436,
-     2.462,
-     -8.7
-    ],
-    "tipe": "rahang",
-    "fase": 0.28,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__rahang4"
-   },
-   "kaki141_kaki": {
-    "induk": "kaki141_betis",
-    "pivot": [
-     2.563,
+     13.437,
      -11.213,
-     9.561
+     -0.589
     ],
     "tipe": "telapak",
-    "fase": 1.64,
+    "fase": 0.86,
     "model": true,
     "lim": 1.0,
-    "kode": "hydra__kaki141_kaki"
-   },
-   "l0a": {
-    "induk": "root",
-    "pivot": [
-     14.991,
-     -1.179,
-     -3.303
-    ],
-    "tipe": "leher",
-    "fase": 4.95,
-    "model": true,
-    "lim": 1.0,
-    "kode": "hydra__l0a"
+    "kode": "hydra__kaki-14-1_kaki"
    }
   },
   "elemen": 301,
@@ -3625,57 +3625,18 @@
    "fiK": 1.7
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
+   "lengan_t2": {
+    "induk": "lengan_t",
     "pivot": [
-     10.985,
-     1.941,
-     18.051
+     1.592,
+     13.627,
+     -3.545
     ],
-    "tipe": "paha",
-    "fase": 3.97,
+    "tipe": "lengan",
+    "fase": 4.72,
     "model": true,
     "lim": 1.0,
-    "kode": "kentaur__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
-    "pivot": [
-     4.819,
-     -10.36,
-     19.756
-    ],
-    "tipe": "telapak",
-    "fase": 3.96,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__kb1_kaki"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     7.902,
-     -12.01,
-     10.575
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__root"
-   },
-   "ekor1": {
-    "induk": "root",
-    "pivot": [
-     7.901,
-     8.263,
-     21.883
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__ekor1"
+    "kode": "kentaur__lengan_t2"
    },
    "kd1_kaki": {
     "induk": "kd1_betis",
@@ -3690,6 +3651,58 @@
     "lim": 1.0,
     "kode": "kentaur__kd1_kaki"
    },
+   "root": {
+    "induk": null,
+    "pivot": [
+     7.902,
+     -12.01,
+     10.575
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__root"
+   },
+   "kb1_kaki": {
+    "induk": "kb1_betis",
+    "pivot": [
+     4.819,
+     -10.36,
+     19.756
+    ],
+    "tipe": "telapak",
+    "fase": 3.96,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kb1_kaki"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     7.755,
+     5.996,
+     6.015
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__dada"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     7.902,
+     5.474,
+     23.792
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__ekor2"
+   },
    "leher": {
     "induk": "dada",
     "pivot": [
@@ -3702,6 +3715,58 @@
     "model": true,
     "lim": 1.0,
     "kode": "kentaur__leher"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     4.818,
+     0.684,
+     3.964
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kd1_paha"
+   },
+   "kepala": {
+    "induk": "leher",
+    "pivot": [
+     7.902,
+     23.197,
+     -0.635
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kepala"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     10.986,
+     -10.36,
+     19.756
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kb-1_kaki"
+   },
+   "kb1_betis": {
+    "induk": "kb1_paha",
+    "pivot": [
+     4.818,
+     -3.34,
+     16.569
+    ],
+    "tipe": "betis",
+    "fase": 2.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kb1_betis"
    },
    "kd-1_betis": {
     "induk": "kd-1_paha",
@@ -3729,71 +3794,6 @@
     "lim": 1.0,
     "kode": "kentaur__kd-1_paha"
    },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
-    "pivot": [
-     10.986,
-     -10.36,
-     19.756
-    ],
-    "tipe": "telapak",
-    "fase": 4.63,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__kb-1_kaki"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     7.755,
-     5.996,
-     6.015
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__dada"
-   },
-   "kb1_betis": {
-    "induk": "kb1_paha",
-    "pivot": [
-     4.818,
-     -3.34,
-     16.569
-    ],
-    "tipe": "betis",
-    "fase": 2.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__kb1_betis"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     10.985,
-     -3.34,
-     16.569
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__kb-1_betis"
-   },
-   "kepala": {
-    "induk": "leher",
-    "pivot": [
-     7.902,
-     21.36,
-     0.633
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__kepala"
-   },
    "kd1_betis": {
     "induk": "kd1_paha",
     "pivot": [
@@ -3806,6 +3806,45 @@
     "model": true,
     "lim": 1.0,
     "kode": "kentaur__kd1_betis"
+   },
+   "kb1_paha": {
+    "induk": "root",
+    "pivot": [
+     4.818,
+     1.941,
+     18.051
+    ],
+    "tipe": "paha",
+    "fase": 3.36,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kb1_paha"
+   },
+   "ekor1": {
+    "induk": "root",
+    "pivot": [
+     7.901,
+     8.263,
+     21.883
+    ],
+    "tipe": "ekor",
+    "fase": 0.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__ekor1"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.985,
+     1.941,
+     18.051
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kentaur__kb-1_paha"
    },
    "kd-1_kaki": {
     "induk": "kd-1_betis",
@@ -3833,57 +3872,18 @@
     "lim": 1.0,
     "kode": "kentaur__lengan_t"
    },
-   "kb1_paha": {
-    "induk": "root",
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
     "pivot": [
-     4.818,
-     1.941,
-     18.051
+     10.985,
+     -3.34,
+     16.569
     ],
-    "tipe": "paha",
-    "fase": 3.36,
+    "tipe": "betis",
+    "fase": 4.03,
     "model": true,
     "lim": 1.0,
-    "kode": "kentaur__kb1_paha"
-   },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     7.902,
-     5.474,
-     23.792
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__ekor2"
-   },
-   "lengan_t2": {
-    "induk": "lengan_t",
-    "pivot": [
-     1.592,
-     13.627,
-     -3.545
-    ],
-    "tipe": "lengan",
-    "fase": 4.72,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__lengan_t2"
-   },
-   "kd1_paha": {
-    "induk": "root",
-    "pivot": [
-     4.818,
-     0.684,
-     3.964
-    ],
-    "tipe": "paha",
-    "fase": 3.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kentaur__kd1_paha"
+    "kode": "kentaur__kb-1_betis"
    }
   },
   "elemen": 200,
@@ -3905,18 +3905,44 @@
    "fiK": 1.8
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
-     10.562,
-     -4.263,
-     13.024
+     5.308,
+     -10.385,
+     3.418
     ],
-    "tipe": "paha",
-    "fase": 3.97,
+    "tipe": "telapak",
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "kimera__kb-1_paha"
+    "kode": "kimera__kd1_kaki"
+   },
+   "sayaps1": {
+    "induk": "dada",
+    "pivot": [
+     5.349,
+     3.408,
+     9.823
+    ],
+    "tipe": "sayap",
+    "fase": 1.41,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__sayaps1"
+   },
+   "root": {
+    "induk": null,
+    "pivot": [
+     8.0,
+     -12.04,
+     8.858
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__root"
    },
    "kb1_kaki": {
     "induk": "kb1_betis",
@@ -3944,30 +3970,31 @@
     "lim": 1.0,
     "kode": "kimera__ekor0"
    },
-   "root": {
-    "induk": null,
+   "dada": {
+    "induk": "root",
     "pivot": [
      8.0,
-     -12.04,
-     8.858
+     0.46,
+     7.934
     ],
-    "tipe": null,
-    "fase": 5.05,
+    "tipe": "dada",
+    "fase": 3.54,
     "model": true,
     "lim": 1.0,
-    "kode": "kimera__root"
+    "kode": "kimera__dada"
    },
-   "kepala_b": {
-    "induk": "leher",
+   "ekor2": {
+    "induk": "ekor1",
     "pivot": [
      8.0,
-     2.225,
-     -0.377
+     1.079,
+     21.849
     ],
-    "tipe": "kepala",
-    "fase": 4.64,
-    "model": false,
-    "lim": 1.0
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__ekor2"
    },
    "ekor3": {
     "induk": "ekor2",
@@ -3982,32 +4009,6 @@
     "lim": 1.0,
     "kode": "kimera__ekor3"
    },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
-    "pivot": [
-     5.308,
-     -10.385,
-     3.418
-    ],
-    "tipe": "telapak",
-    "fase": 4.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kd1_kaki"
-   },
-   "ekor1": {
-    "induk": "ekor0",
-    "pivot": [
-     8.0,
-     -0.633,
-     19.109
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__ekor1"
-   },
    "leher": {
     "induk": "dada",
     "pivot": [
@@ -4020,6 +4021,122 @@
     "model": true,
     "lim": 1.0,
     "kode": "kimera__leher"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.308,
+     -5.009,
+     4.873
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kd1_paha"
+   },
+   "kepala_k": {
+    "induk": "leher_k",
+    "pivot": [
+     8.0,
+     5.636,
+     4.942
+    ],
+    "tipe": "kepala",
+    "fase": 5.36,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kepala_k"
+   },
+   "kepala": {
+    "induk": "kepala_b",
+    "pivot": [
+     8.0,
+     1.398,
+     -1.373
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kepala"
+   },
+   "rahang": {
+    "induk": "kepala",
+    "pivot": [
+     8.0,
+     -1.195,
+     -6.799
+    ],
+    "tipe": "rahang",
+    "fase": 2.92,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__rahang"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     10.692,
+     -9.951,
+     12.956
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kb-1_kaki"
+   },
+   "kepala_b": {
+    "induk": "leher",
+    "pivot": [
+     8.0,
+     2.225,
+     -0.377
+    ],
+    "tipe": "kepala",
+    "fase": 4.64,
+    "model": false,
+    "lim": 1.0
+   },
+   "ekor_k": {
+    "induk": "ekor3",
+    "pivot": [
+     8.0,
+     5.937,
+     26.071
+    ],
+    "tipe": "ekor",
+    "fase": 3.37,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__ekor_k"
+   },
+   "leher_k": {
+    "induk": "dada",
+    "pivot": [
+     8.0,
+     3.336,
+     6.081
+    ],
+    "tipe": "leher",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__leher_k"
+   },
+   "kb1_betis": {
+    "induk": "kb1_paha",
+    "pivot": [
+     5.308,
+     -6.643,
+     12.131
+    ],
+    "tipe": "betis",
+    "fase": 2.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kb1_betis"
    },
    "kd-1_betis": {
     "induk": "kd-1_paha",
@@ -4047,96 +4164,18 @@
     "lim": 1.0,
     "kode": "kimera__kd-1_paha"
    },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
+   "sayaps-1": {
+    "induk": "dada",
     "pivot": [
-     10.692,
-     -9.951,
-     12.956
+     11.599,
+     3.412,
+     10.237
     ],
-    "tipe": "telapak",
-    "fase": 4.63,
+    "tipe": "sayap",
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "kimera__kb-1_kaki"
-   },
-   "ekor_k": {
-    "induk": "ekor3",
-    "pivot": [
-     8.0,
-     5.937,
-     26.071
-    ],
-    "tipe": "ekor",
-    "fase": 3.37,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__ekor_k"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     0.46,
-     7.934
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__dada"
-   },
-   "kb1_betis": {
-    "induk": "kb1_paha",
-    "pivot": [
-     5.308,
-     -6.643,
-     12.131
-    ],
-    "tipe": "betis",
-    "fase": 2.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kb1_betis"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     10.692,
-     -6.643,
-     12.131
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kb-1_betis"
-   },
-   "rahang": {
-    "induk": "kepala",
-    "pivot": [
-     8.0,
-     -1.195,
-     -6.799
-    ],
-    "tipe": "rahang",
-    "fase": 2.92,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__rahang"
-   },
-   "kepala": {
-    "induk": "kepala_b",
-    "pivot": [
-     8.0,
-     1.398,
-     -1.373
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kepala"
+    "kode": "kimera__sayaps-1"
    },
    "kd1_betis": {
     "induk": "kd1_paha",
@@ -4151,32 +4190,6 @@
     "lim": 1.0,
     "kode": "kimera__kd1_betis"
    },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
-    "pivot": [
-     10.692,
-     -10.385,
-     3.418
-    ],
-    "tipe": "telapak",
-    "fase": 4.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kd-1_kaki"
-   },
-   "sayaps-1": {
-    "induk": "dada",
-    "pivot": [
-     10.651,
-     3.408,
-     9.823
-    ],
-    "tipe": "sayap",
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__sayaps-1"
-   },
    "kb1_paha": {
     "induk": "root",
     "pivot": [
@@ -4190,70 +4203,57 @@
     "lim": 1.0,
     "kode": "kimera__kb1_paha"
    },
-   "kepala_k": {
-    "induk": "leher_k",
+   "ekor1": {
+    "induk": "ekor0",
     "pivot": [
      8.0,
-     5.636,
-     4.942
-    ],
-    "tipe": "kepala",
-    "fase": 5.36,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kepala_k"
-   },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     8.0,
-     1.079,
-     21.849
+     -0.633,
+     19.109
     ],
     "tipe": "ekor",
-    "fase": 0.98,
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "kimera__ekor2"
+    "kode": "kimera__ekor1"
    },
-   "leher_k": {
-    "induk": "dada",
+   "kb-1_paha": {
+    "induk": "root",
     "pivot": [
-     8.0,
-     3.336,
-     6.081
+     10.562,
+     -4.263,
+     13.024
     ],
-    "tipe": "leher",
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     10.692,
+     -10.385,
+     3.418
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kimera__kd-1_kaki"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     10.692,
+     -6.643,
+     12.131
+    ],
+    "tipe": "betis",
     "fase": 4.03,
     "model": true,
     "lim": 1.0,
-    "kode": "kimera__leher_k"
-   },
-   "sayaps1": {
-    "induk": "dada",
-    "pivot": [
-     5.349,
-     3.408,
-     9.823
-    ],
-    "tipe": "sayap",
-    "fase": 1.41,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__sayaps1"
-   },
-   "kd1_paha": {
-    "induk": "root",
-    "pivot": [
-     5.308,
-     -5.009,
-     4.873
-    ],
-    "tipe": "paha",
-    "fase": 3.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kimera__kd1_paha"
+    "kode": "kimera__kb-1_betis"
    }
   },
   "elemen": 315,
@@ -4268,23 +4268,23 @@
  "kraken": {
   "anim": {
    "mult": {
-    "ujung": 2.6
+    "ujung": 1.2
    },
    "fiK": 1.2
   },
   "tulang": {
-   "t4_4": {
-    "induk": "t4_2",
+   "t6_2": {
+    "induk": "t6_0",
     "pivot": [
-     2.647,
-     -6.926,
-     24.059
+     -0.13,
+     -3.684,
+     7.767
     ],
     "tipe": "ujung",
-    "fase": 0.85,
+    "fase": 0.81,
     "model": true,
     "lim": 1.0,
-    "kode": "kraken__t4_4"
+    "kode": "kraken__t6_2"
    },
    "t1_4": {
     "induk": "t1_2",
@@ -4312,161 +4312,17 @@
     "lim": 1.0,
     "kode": "kraken__root"
    },
-   "t6_0": {
+   "tr1": {
     "induk": "root",
     "pivot": [
-     3.813,
-     -2.663,
-     9.384
+     8.0,
+     -2.128,
+     11.135
     ],
     "tipe": "ujung",
-    "fase": 0.73,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t6_0"
-   },
-   "t7_2": {
-    "induk": "t7_0",
-    "pivot": [
-     4.651,
-     -3.892,
-     3.049
-    ],
-    "tipe": "ujung",
-    "fase": 0.83,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t7_2"
-   },
-   "t3_0": {
-    "induk": "tr3",
-    "pivot": [
-     9.07,
-     -2.408,
-     13.719
-    ],
-    "tipe": "ujung",
-    "fase": 0.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t3_0"
-   },
-   "t5_0": {
-    "induk": "tr5",
-    "pivot": [
-     5.416,
-     -2.408,
-     12.205
-    ],
-    "tipe": "ujung",
-    "fase": 0.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t5_0"
-   },
-   "tp1_0": {
-    "induk": "root",
-    "pivot": [
-     4.007,
-     -1.494,
-     6.962
-    ],
-    "tipe": "ujung",
-    "fase": 4.79,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__tp1_0"
-   },
-   "tp1_2": {
-    "induk": "tp1_0",
-    "pivot": [
-     1.092,
-     -0.406,
-     2.35
-    ],
-    "tipe": "ujung",
-    "fase": 4.89,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__tp1_2"
-   },
-   "t2_2": {
-    "induk": "t2_0",
-    "pivot": [
-     16.13,
-     -3.684,
-     14.503
-    ],
-    "tipe": "ujung",
-    "fase": 0.73,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t2_2"
-   },
-   "t3_4": {
-    "induk": "t3_2",
-    "pivot": [
-     13.383,
-     -6.961,
-     24.131
-    ],
-    "tipe": "ujung",
-    "fase": 0.83,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t3_4"
-   },
-   "t5_2": {
-    "induk": "t5_0",
-    "pivot": [
-     -0.086,
-     -3.892,
-     14.484
-    ],
-    "tipe": "ujung",
-    "fase": 0.79,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t5_2"
-   },
-   "t6_2": {
-    "induk": "t6_0",
-    "pivot": [
-     -0.13,
-     -3.684,
-     7.767
-    ],
-    "tipe": "ujung",
-    "fase": 0.81,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t6_2"
-   },
-   "t1_2": {
-    "induk": "t1_0",
-    "pivot": [
-     16.086,
-     -3.892,
-     7.786
-    ],
-    "tipe": "ujung",
-    "fase": 0.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t1_2"
-   },
-   "t6_4": {
-    "induk": "t6_2",
-    "pivot": [
-     -4.924,
-     -6.926,
-     5.782
-    ],
-    "tipe": "ujung",
-    "fase": 0.89,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t6_4"
+    "fase": 4.91,
+    "model": false,
+    "lim": 1.0
    },
    "t0_4": {
     "induk": "t0_2",
@@ -4481,30 +4337,31 @@
     "lim": 1.0,
     "kode": "kraken__t0_4"
    },
-   "tr5": {
+   "tp1_0": {
     "induk": "root",
     "pivot": [
-     8.0,
-     -2.128,
-     11.135
+     4.007,
+     -1.494,
+     6.962
     ],
     "tipe": "ujung",
-    "fase": 5.03,
-    "model": false,
-    "lim": 1.0
-   },
-   "t1_0": {
-    "induk": "tr1",
-    "pivot": [
-     10.584,
-     -2.408,
-     10.065
-    ],
-    "tipe": "ujung",
-    "fase": 0.63,
+    "fase": 4.79,
     "model": true,
     "lim": 1.0,
-    "kode": "kraken__t1_0"
+    "kode": "kraken__tp1_0"
+   },
+   "t6_0": {
+    "induk": "root",
+    "pivot": [
+     3.813,
+     -2.663,
+     9.384
+    ],
+    "tipe": "ujung",
+    "fase": 0.73,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t6_0"
    },
    "t7_0": {
     "induk": "tr7",
@@ -4519,31 +4376,107 @@
     "lim": 1.0,
     "kode": "kraken__t7_0"
    },
-   "t7_4": {
-    "induk": "t7_2",
+   "tr5": {
+    "induk": "root",
     "pivot": [
-     2.617,
-     -6.961,
-     -1.861
+     8.0,
+     -2.128,
+     11.135
     ],
     "tipe": "ujung",
-    "fase": 0.91,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t7_4"
+    "fase": 5.03,
+    "model": false,
+    "lim": 1.0
    },
-   "t2_4": {
-    "induk": "t2_2",
+   "t5_2": {
+    "induk": "t5_0",
     "pivot": [
-     20.924,
-     -6.926,
-     16.488
+     -0.086,
+     -3.892,
+     14.484
     ],
     "tipe": "ujung",
-    "fase": 0.81,
+    "fase": 0.79,
     "model": true,
     "lim": 1.0,
-    "kode": "kraken__t2_4"
+    "kode": "kraken__t5_2"
+   },
+   "t1_2": {
+    "induk": "t1_0",
+    "pivot": [
+     16.086,
+     -3.892,
+     7.786
+    ],
+    "tipe": "ujung",
+    "fase": 0.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t1_2"
+   },
+   "t1_0": {
+    "induk": "tr1",
+    "pivot": [
+     10.584,
+     -2.408,
+     10.065
+    ],
+    "tipe": "ujung",
+    "fase": 0.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t1_0"
+   },
+   "t4_2": {
+    "induk": "t4_0",
+    "pivot": [
+     4.632,
+     -3.684,
+     19.265
+    ],
+    "tipe": "ujung",
+    "fase": 0.77,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t4_2"
+   },
+   "tp1_2": {
+    "induk": "tp1_0",
+    "pivot": [
+     1.092,
+     -0.406,
+     2.35
+    ],
+    "tipe": "ujung",
+    "fase": 4.89,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__tp1_2"
+   },
+   "tr7": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     -2.128,
+     11.135
+    ],
+    "tipe": "ujung",
+    "fase": 5.09,
+    "model": false,
+    "lim": 1.0
+   },
+   "tp1_6": {
+    "induk": "tp1_4",
+    "pivot": [
+     -5.08,
+     1.096,
+     -9.257
+    ],
+    "tipe": "ujung",
+    "fase": 5.09,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__tp1_6"
    },
    "tr3": {
     "induk": "root",
@@ -4557,17 +4490,148 @@
     "model": false,
     "lim": 1.0
    },
-   "tr7": {
-    "induk": "root",
+   "t2_2": {
+    "induk": "t2_0",
     "pivot": [
-     8.0,
-     -2.128,
-     11.135
+     16.13,
+     -3.684,
+     14.503
     ],
     "tipe": "ujung",
-    "fase": 5.09,
-    "model": false,
-    "lim": 1.0
+    "fase": 0.73,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t2_2"
+   },
+   "t3_2": {
+    "induk": "t3_0",
+    "pivot": [
+     11.349,
+     -3.892,
+     19.221
+    ],
+    "tipe": "ujung",
+    "fase": 0.75,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t3_2"
+   },
+   "t4_4": {
+    "induk": "t4_2",
+    "pivot": [
+     2.647,
+     -6.926,
+     24.059
+    ],
+    "tipe": "ujung",
+    "fase": 0.85,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t4_4"
+   },
+   "t3_4": {
+    "induk": "t3_2",
+    "pivot": [
+     13.383,
+     -6.961,
+     24.131
+    ],
+    "tipe": "ujung",
+    "fase": 0.83,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t3_4"
+   },
+   "t0_2": {
+    "induk": "t0_0",
+    "pivot": [
+     11.368,
+     -3.684,
+     3.005
+    ],
+    "tipe": "ujung",
+    "fase": 0.69,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t0_2"
+   },
+   "t3_0": {
+    "induk": "tr3",
+    "pivot": [
+     9.07,
+     -2.408,
+     13.719
+    ],
+    "tipe": "ujung",
+    "fase": 0.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t3_0"
+   },
+   "t2_0": {
+    "induk": "root",
+    "pivot": [
+     12.187,
+     -2.663,
+     12.886
+    ],
+    "tipe": "ujung",
+    "fase": 0.65,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t2_0"
+   },
+   "t7_4": {
+    "induk": "t7_2",
+    "pivot": [
+     2.617,
+     -6.961,
+     -1.861
+    ],
+    "tipe": "ujung",
+    "fase": 0.91,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t7_4"
+   },
+   "tp1_4": {
+    "induk": "tp1_2",
+    "pivot": [
+     -1.948,
+     1.329,
+     -3.367
+    ],
+    "tipe": "ujung",
+    "fase": 4.99,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__tp1_4"
+   },
+   "t0_0": {
+    "induk": "root",
+    "pivot": [
+     10.092,
+     -2.562,
+     6.522
+    ],
+    "tipe": "ujung",
+    "fase": 0.61,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t0_0"
+   },
+   "t5_0": {
+    "induk": "tr5",
+    "pivot": [
+     5.416,
+     -2.408,
+     12.205
+    ],
+    "tipe": "ujung",
+    "fase": 0.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "kraken__t5_0"
    },
    "t4_0": {
     "induk": "root",
@@ -4595,108 +4659,44 @@
     "lim": 1.0,
     "kode": "kraken__t5_4"
    },
-   "tp1_4": {
-    "induk": "tp1_2",
+   "t2_4": {
+    "induk": "t2_2",
     "pivot": [
-     -1.948,
-     1.329,
-     -3.367
+     20.924,
+     -6.926,
+     16.488
     ],
     "tipe": "ujung",
-    "fase": 4.99,
+    "fase": 0.81,
     "model": true,
     "lim": 1.0,
-    "kode": "kraken__tp1_4"
+    "kode": "kraken__t2_4"
    },
-   "tp1_6": {
-    "induk": "tp1_4",
+   "t6_4": {
+    "induk": "t6_2",
     "pivot": [
-     -5.08,
-     1.096,
-     -9.257
+     -4.924,
+     -6.926,
+     5.782
     ],
     "tipe": "ujung",
-    "fase": 5.09,
+    "fase": 0.89,
     "model": true,
     "lim": 1.0,
-    "kode": "kraken__tp1_6"
+    "kode": "kraken__t6_4"
    },
-   "t0_2": {
-    "induk": "t0_0",
+   "t7_2": {
+    "induk": "t7_0",
     "pivot": [
-     11.368,
-     -3.684,
-     3.005
-    ],
-    "tipe": "ujung",
-    "fase": 0.69,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t0_2"
-   },
-   "t3_2": {
-    "induk": "t3_0",
-    "pivot": [
-     11.349,
+     4.651,
      -3.892,
-     19.221
+     3.049
     ],
     "tipe": "ujung",
-    "fase": 0.75,
+    "fase": 0.83,
     "model": true,
     "lim": 1.0,
-    "kode": "kraken__t3_2"
-   },
-   "tr1": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     -2.128,
-     11.135
-    ],
-    "tipe": "ujung",
-    "fase": 4.91,
-    "model": false,
-    "lim": 1.0
-   },
-   "t0_0": {
-    "induk": "root",
-    "pivot": [
-     10.092,
-     -2.562,
-     6.522
-    ],
-    "tipe": "ujung",
-    "fase": 0.61,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t0_0"
-   },
-   "t2_0": {
-    "induk": "root",
-    "pivot": [
-     12.187,
-     -2.663,
-     12.886
-    ],
-    "tipe": "ujung",
-    "fase": 0.65,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t2_0"
-   },
-   "t4_2": {
-    "induk": "t4_0",
-    "pivot": [
-     4.632,
-     -3.684,
-     19.265
-    ],
-    "tipe": "ujung",
-    "fase": 0.77,
-    "model": true,
-    "lim": 1.0,
-    "kode": "kraken__t4_2"
+    "kode": "kraken__t7_2"
    }
   },
   "elemen": 362,
@@ -4711,90 +4711,38 @@
  "ladon": {
   "anim": {
    "mult": {
-    "leher": 2.6,
-    "kepala": 1.7,
-    "rahang": 1.3
+    "leher": 1.4,
+    "kepala": 1.3,
+    "rahang": 1.1
    },
    "fiK": 1.0
   },
   "tulang": {
-   "n6_2": {
-    "induk": "n6_1",
+   "n3_1": {
+    "induk": "n3_0",
     "pivot": [
-     5.931,
-     10.989,
-     14.514
+     12.071,
+     8.097,
+     8.972
     ],
     "tipe": "leher",
-    "fase": 0.75,
+    "fase": 0.65,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n6_2"
+    "kode": "ladon__n3_1"
    },
-   "h6_k": {
-    "induk": "n6_2",
+   "n4_2": {
+    "induk": "n4_1",
     "pivot": [
-     6.53,
-     12.884,
-     16.981
-    ],
-    "tipe": "kepala",
-    "fase": 2.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h6_k"
-   },
-   "n5_1": {
-    "induk": "n5_0",
-    "pivot": [
-     9.741,
-     7.515,
-     11.816
+     2.437,
+     13.094,
+     9.943
     ],
     "tipe": "leher",
-    "fase": 0.69,
+    "fase": 0.71,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n5_1"
-   },
-   "n2_0": {
-    "induk": "root",
-    "pivot": [
-     6.844,
-     5.882,
-     7.119
-    ],
-    "tipe": "leher",
-    "fase": 0.59,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__n2_0"
-   },
-   "h6_rahang": {
-    "induk": "h6_k",
-    "pivot": [
-     4.741,
-     9.115,
-     17.815
-    ],
-    "tipe": "rahang",
-    "fase": 1.52,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h6_rahang"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     8.315,
-     -12.0,
-     7.965
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__root"
+    "kode": "ladon__n4_2"
    },
    "n5_0": {
     "induk": "root",
@@ -4809,18 +4757,31 @@
     "lim": 1.0,
     "kode": "ladon__n5_0"
    },
-   "n0_2": {
-    "induk": "n0_1",
+   "root": {
+    "induk": null,
     "pivot": [
      8.315,
-     17.369,
-     5.568
+     -12.0,
+     7.965
     ],
-    "tipe": "leher",
-    "fase": 0.63,
+    "tipe": null,
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n0_2"
+    "kode": "ladon__root"
+   },
+   "n1_1": {
+    "induk": "n1_0",
+    "pivot": [
+     10.325,
+     9.153,
+     6.278
+    ],
+    "tipe": "leher",
+    "fase": 0.61,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n1_1"
    },
    "h3_k": {
     "induk": "n3_2",
@@ -4835,44 +4796,44 @@
     "lim": 1.0,
     "kode": "ladon__h3_k"
    },
-   "n4_1": {
-    "induk": "n4_0",
+   "n0_3": {
+    "induk": "n0_2",
     "pivot": [
-     4.558,
-     8.118,
-     8.972
+     8.315,
+     23.938,
+     3.433
     ],
     "tipe": "leher",
     "fase": 0.67,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n4_1"
+    "kode": "ladon__n0_3"
    },
-   "n2_2": {
-    "induk": "n2_1",
+   "h2_k": {
+    "induk": "n2_2",
     "pivot": [
-     3.481,
-     13.87,
-     3.909
+     0.648,
+     18.328,
+     1.612
     ],
-    "tipe": "leher",
-    "fase": 0.67,
+    "tipe": "kepala",
+    "fase": 2.89,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n2_2"
+    "kode": "ladon__h2_k"
    },
-   "n5_2": {
-    "induk": "n5_1",
+   "n0_2": {
+    "induk": "n0_1",
     "pivot": [
-     10.698,
-     10.989,
-     14.514
+     8.315,
+     17.369,
+     5.568
     ],
     "tipe": "leher",
-    "fase": 0.73,
+    "fase": 0.63,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n5_2"
+    "kode": "ladon__n0_2"
    },
    "n3_2": {
     "induk": "n3_1",
@@ -4887,18 +4848,18 @@
     "lim": 1.0,
     "kode": "ladon__n3_2"
    },
-   "n4_0": {
-    "induk": "root",
+   "n5_1": {
+    "induk": "n5_0",
     "pivot": [
-     6.612,
-     5.667,
-     8.212
+     9.535,
+     8.571,
+     11.839
     ],
     "tipe": "leher",
-    "fase": 0.63,
+    "fase": 0.69,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n4_0"
+    "kode": "ladon__n5_1"
    },
    "n1_0": {
     "induk": "root",
@@ -4913,12 +4874,181 @@
     "lim": 1.0,
     "kode": "ladon__n1_0"
    },
+   "h0_k": {
+    "induk": "n0_3",
+    "pivot": [
+     8.314,
+     28.846,
+     -0.867
+    ],
+    "tipe": "kepala",
+    "fase": 2.85,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h0_k"
+   },
+   "h0_rahang": {
+    "induk": "h0_k",
+    "pivot": [
+     8.314,
+     24.476,
+     -1.836
+    ],
+    "tipe": "rahang",
+    "fase": 1.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h0_rahang"
+   },
+   "n0_1": {
+    "induk": "n0_0",
+    "pivot": [
+     8.315,
+     10.612,
+     7.004
+    ],
+    "tipe": "leher",
+    "fase": 0.59,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n0_1"
+   },
+   "n2_0": {
+    "induk": "root",
+    "pivot": [
+     6.844,
+     5.882,
+     7.119
+    ],
+    "tipe": "leher",
+    "fase": 0.59,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n2_0"
+   },
+   "h5_k": {
+    "induk": "n5_2",
+    "pivot": [
+     11.053,
+     13.066,
+     16.942
+    ],
+    "tipe": "kepala",
+    "fase": 2.95,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h5_k"
+   },
+   "h4_k": {
+    "induk": "n4_2",
+    "pivot": [
+     -1.565,
+     15.539,
+     10.866
+    ],
+    "tipe": "kepala",
+    "fase": 2.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h4_k"
+   },
+   "h1_k": {
+    "induk": "n1_2",
+    "pivot": [
+     16.073,
+     18.325,
+     1.416
+    ],
+    "tipe": "kepala",
+    "fase": 2.87,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h1_k"
+   },
+   "n4_1": {
+    "induk": "n4_0",
+    "pivot": [
+     4.558,
+     8.118,
+     8.972
+    ],
+    "tipe": "leher",
+    "fase": 0.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n4_1"
+   },
+   "h6_k": {
+    "induk": "n6_2",
+    "pivot": [
+     6.53,
+     12.884,
+     16.981
+    ],
+    "tipe": "kepala",
+    "fase": 2.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h6_k"
+   },
+   "h3_rahang": {
+    "induk": "h3_k",
+    "pivot": [
+     18.859,
+     11.759,
+     10.781
+    ],
+    "tipe": "rahang",
+    "fase": 1.46,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h3_rahang"
+   },
+   "n4_0": {
+    "induk": "root",
+    "pivot": [
+     6.612,
+     5.667,
+     8.212
+    ],
+    "tipe": "leher",
+    "fase": 0.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n4_0"
+   },
+   "n0_0": {
+    "induk": "root",
+    "pivot": [
+     7.868,
+     5.726,
+     7.24
+    ],
+    "tipe": "leher",
+    "fase": 0.55,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n0_0"
+   },
+   "n2_1": {
+    "induk": "n2_0",
+    "pivot": [
+     5.861,
+     10.394,
+     5.801
+    ],
+    "tipe": "leher",
+    "fase": 0.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n2_1"
+   },
    "h1_rahang": {
     "induk": "h1_k",
     "pivot": [
-     16.401,
-     14.531,
-     1.173
+     16.377,
+     14.501,
+     1.2
     ],
     "tipe": "rahang",
     "fase": 1.42,
@@ -4939,103 +5069,25 @@
     "lim": 1.0,
     "kode": "ladon__h5_rahang"
    },
-   "h2_k": {
-    "induk": "n2_2",
+   "n5_2": {
+    "induk": "n5_1",
     "pivot": [
-     0.648,
-     18.328,
-     1.612
-    ],
-    "tipe": "kepala",
-    "fase": 2.89,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h2_k"
-   },
-   "n4_2": {
-    "induk": "n4_1",
-    "pivot": [
-     2.437,
-     13.094,
-     9.943
+     10.698,
+     10.989,
+     14.514
     ],
     "tipe": "leher",
-    "fase": 0.71,
+    "fase": 0.73,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n4_2"
-   },
-   "n1_1": {
-    "induk": "n1_0",
-    "pivot": [
-     10.325,
-     9.153,
-     6.278
-    ],
-    "tipe": "leher",
-    "fase": 0.61,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__n1_1"
-   },
-   "n3_1": {
-    "induk": "n3_0",
-    "pivot": [
-     12.071,
-     8.097,
-     8.972
-    ],
-    "tipe": "leher",
-    "fase": 0.65,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__n3_1"
-   },
-   "n0_1": {
-    "induk": "n0_0",
-    "pivot": [
-     8.315,
-     10.612,
-     7.004
-    ],
-    "tipe": "leher",
-    "fase": 0.59,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__n0_1"
-   },
-   "h0_k": {
-    "induk": "n0_3",
-    "pivot": [
-     8.314,
-     28.846,
-     -0.867
-    ],
-    "tipe": "kepala",
-    "fase": 2.85,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h0_k"
-   },
-   "n6_0": {
-    "induk": "root",
-    "pivot": [
-     7.77,
-     5.294,
-     9.184
-    ],
-    "tipe": "leher",
-    "fase": 0.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__n6_0"
+    "kode": "ladon__n5_2"
    },
    "h2_rahang": {
     "induk": "h2_k",
     "pivot": [
-     0.228,
-     14.531,
-     1.173
+     0.252,
+     14.501,
+     1.2
     ],
     "tipe": "rahang",
     "fase": 1.44,
@@ -5056,83 +5108,31 @@
     "lim": 1.0,
     "kode": "ladon__n6_1"
    },
-   "h4_rahang": {
-    "induk": "h4_k",
+   "n2_2": {
+    "induk": "n2_1",
     "pivot": [
-     -2.23,
-     11.759,
-     10.781
-    ],
-    "tipe": "rahang",
-    "fase": 1.48,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h4_rahang"
-   },
-   "h4_k": {
-    "induk": "n4_2",
-    "pivot": [
-     -1.548,
-     15.64,
-     10.799
-    ],
-    "tipe": "kepala",
-    "fase": 2.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h4_k"
-   },
-   "h5_k": {
-    "induk": "n5_2",
-    "pivot": [
-     11.053,
-     13.066,
-     16.942
-    ],
-    "tipe": "kepala",
-    "fase": 2.95,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h5_k"
-   },
-   "h1_k": {
-    "induk": "n1_2",
-    "pivot": [
-     16.073,
-     18.325,
-     1.416
-    ],
-    "tipe": "kepala",
-    "fase": 2.87,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h1_k"
-   },
-   "h0_rahang": {
-    "induk": "h0_k",
-    "pivot": [
-     8.314,
-     24.476,
-     -1.836
-    ],
-    "tipe": "rahang",
-    "fase": 1.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h0_rahang"
-   },
-   "n0_3": {
-    "induk": "n0_2",
-    "pivot": [
-     8.315,
-     23.938,
-     3.433
+     3.481,
+     13.87,
+     3.909
     ],
     "tipe": "leher",
     "fase": 0.67,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n0_3"
+    "kode": "ladon__n2_2"
+   },
+   "n6_2": {
+    "induk": "n6_1",
+    "pivot": [
+     5.931,
+     10.989,
+     14.514
+    ],
+    "tipe": "leher",
+    "fase": 0.75,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__n6_2"
    },
    "n3_0": {
     "induk": "root",
@@ -5147,18 +5147,44 @@
     "lim": 1.0,
     "kode": "ladon__n3_0"
    },
-   "n2_1": {
-    "induk": "n2_0",
+   "n6_0": {
+    "induk": "root",
     "pivot": [
-     6.304,
-     9.153,
-     6.278
+     7.77,
+     5.294,
+     9.184
     ],
     "tipe": "leher",
-    "fase": 0.63,
+    "fase": 0.67,
     "model": true,
     "lim": 1.0,
-    "kode": "ladon__n2_1"
+    "kode": "ladon__n6_0"
+   },
+   "h6_rahang": {
+    "induk": "h6_k",
+    "pivot": [
+     4.741,
+     9.115,
+     17.815
+    ],
+    "tipe": "rahang",
+    "fase": 1.52,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h6_rahang"
+   },
+   "h4_rahang": {
+    "induk": "h4_k",
+    "pivot": [
+     -2.23,
+     11.759,
+     10.781
+    ],
+    "tipe": "rahang",
+    "fase": 1.48,
+    "model": true,
+    "lim": 1.0,
+    "kode": "ladon__h4_rahang"
    },
    "n1_2": {
     "induk": "n1_1",
@@ -5172,32 +5198,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "ladon__n1_2"
-   },
-   "h3_rahang": {
-    "induk": "h3_k",
-    "pivot": [
-     18.859,
-     11.759,
-     10.781
-    ],
-    "tipe": "rahang",
-    "fase": 1.46,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__h3_rahang"
-   },
-   "n0_0": {
-    "induk": "root",
-    "pivot": [
-     7.868,
-     5.726,
-     7.24
-    ],
-    "tipe": "leher",
-    "fase": 0.55,
-    "model": true,
-    "lim": 1.0,
-    "kode": "ladon__n0_0"
    }
   },
   "elemen": 574,
@@ -5212,26 +5212,13 @@
  "lamia": {
   "anim": {
    "mult": {
-    "ekor": 2.6,
+    "ekor": 1.6,
     "lengan": 0.6,
     "dada": 1.6
    },
    "fiK": 1.4
   },
   "tulang": {
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     -3.643,
-     5.596,
-     9.766
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "lamia__dada"
-   },
    "ekor5": {
     "induk": "ekor4",
     "pivot": [
@@ -5245,18 +5232,18 @@
     "lim": 1.0,
     "kode": "lamia__ekor5"
    },
-   "lt_b": {
-    "induk": "lt_a",
+   "root": {
+    "induk": null,
     "pivot": [
-     -10.146,
-     13.711,
-     5.151
+     -3.643,
+     -12.0,
+     7.774
     ],
-    "tipe": "lengan",
-    "fase": 3.89,
+    "tipe": null,
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "lamia__lt_b"
+    "kode": "lamia__root"
    },
    "lk_a": {
     "induk": "dada",
@@ -5284,70 +5271,18 @@
     "lim": 1.0,
     "kode": "lamia__ekor0"
    },
-   "root": {
-    "induk": null,
+   "ekor1": {
+    "induk": "ekor0",
     "pivot": [
-     -3.643,
-     -12.0,
-     7.774
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "lamia__root"
-   },
-   "lk_b": {
-    "induk": "lk_a",
-    "pivot": [
-     3.56,
-     10.513,
-     6.833
-    ],
-    "tipe": "lengan",
-    "fase": 3.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "lamia__lk_b"
-   },
-   "ekor6": {
-    "induk": "ekor5",
-    "pivot": [
-     22.969,
-     -6.261,
-     -1.714
-    ],
-    "tipe": "ekor",
-    "fase": 1.18,
-    "model": true,
-    "lim": 1.0,
-    "kode": "lamia__ekor6"
-   },
-   "ekor3": {
-    "induk": "ekor2",
-    "pivot": [
-     16.836,
+     2.971,
      -8.044,
-     20.4
+     15.025
     ],
     "tipe": "ekor",
-    "fase": 1.03,
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "lamia__ekor3"
-   },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     8.347,
-     -8.044,
-     21.593
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "lamia__ekor2"
+    "kode": "lamia__ekor1"
    },
    "ekor8": {
     "induk": "ekor7",
@@ -5362,6 +5297,71 @@
     "lim": 1.0,
     "kode": "lamia__ekor8"
    },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     8.347,
+     -8.044,
+     21.593
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "lamia__ekor2"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     -3.643,
+     5.596,
+     9.766
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "lamia__dada"
+   },
+   "lt_b": {
+    "induk": "lt_a",
+    "pivot": [
+     -10.146,
+     13.711,
+     5.151
+    ],
+    "tipe": "lengan",
+    "fase": 3.89,
+    "model": true,
+    "lim": 1.0,
+    "kode": "lamia__lt_b"
+   },
+   "ekor6": {
+    "induk": "ekor5",
+    "pivot": [
+     22.969,
+     -6.261,
+     -1.714
+    ],
+    "tipe": "ekor",
+    "fase": 1.18,
+    "model": true,
+    "lim": 1.0,
+    "kode": "lamia__ekor6"
+   },
+   "lk_b": {
+    "induk": "lk_a",
+    "pivot": [
+     3.56,
+     10.513,
+     6.833
+    ],
+    "tipe": "lengan",
+    "fase": 3.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "lamia__lk_b"
+   },
    "lt_a": {
     "induk": "dada",
     "pivot": [
@@ -5375,18 +5375,31 @@
     "lim": 1.0,
     "kode": "lamia__lt_a"
    },
-   "kepala": {
-    "induk": "dada",
+   "ekor7": {
+    "induk": "ekor6",
     "pivot": [
-     -3.643,
-     16.383,
-     10.137
+     17.631,
+     -0.908,
+     -5.17
     ],
-    "tipe": "kepala",
-    "fase": 2.71,
+    "tipe": "ekor",
+    "fase": 1.23,
     "model": true,
     "lim": 1.0,
-    "kode": "lamia__kepala"
+    "kode": "lamia__ekor7"
+   },
+   "ekor3": {
+    "induk": "ekor2",
+    "pivot": [
+     16.836,
+     -8.044,
+     20.4
+    ],
+    "tipe": "ekor",
+    "fase": 1.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "lamia__ekor3"
    },
    "ekor4": {
     "induk": "ekor3",
@@ -5401,31 +5414,18 @@
     "lim": 1.0,
     "kode": "lamia__ekor4"
    },
-   "ekor1": {
-    "induk": "ekor0",
+   "kepala": {
+    "induk": "dada",
     "pivot": [
-     2.366,
-     -8.043,
-     14.741
+     -3.643,
+     16.383,
+     10.137
     ],
-    "tipe": "ekor",
-    "fase": 0.93,
+    "tipe": "kepala",
+    "fase": 2.71,
     "model": true,
     "lim": 1.0,
-    "kode": "lamia__ekor1"
-   },
-   "ekor7": {
-    "induk": "ekor6",
-    "pivot": [
-     17.631,
-     -0.908,
-     -5.17
-    ],
-    "tipe": "ekor",
-    "fase": 1.23,
-    "model": true,
-    "lim": 1.0,
-    "kode": "lamia__ekor7"
+    "kode": "lamia__kepala"
    }
   },
   "elemen": 194,
@@ -5440,66 +5440,14 @@
  "medusa": {
   "anim": {
    "mult": {
-    "ekor": 2.3,
-    "ujung": 2.0,
+    "ekor": 1.5,
+    "ujung": 1.3,
     "lengan": 0.6,
     "dada": 1.4
    },
    "fiK": 1.4
   },
   "tulang": {
-   "ekor5": {
-    "induk": "ekor4",
-    "pivot": [
-     24.695,
-     -7.14,
-     3.218
-    ],
-    "tipe": "ekor",
-    "fase": 1.13,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__ekor5"
-   },
-   "u4c": {
-    "induk": "u4a",
-    "pivot": [
-     4.968,
-     28.899,
-     14.145
-    ],
-    "tipe": "ujung",
-    "fase": 5.18,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u4c"
-   },
-   "u0a": {
-    "induk": "kepala",
-    "pivot": [
-     -4.3,
-     25.652,
-     12.474
-    ],
-    "tipe": "ujung",
-    "fase": 5.04,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u0a"
-   },
-   "ekor0": {
-    "induk": "root",
-    "pivot": [
-     2.054,
-     -8.57,
-     12.17
-    ],
-    "tipe": "ekor",
-    "fase": 0.88,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__ekor0"
-   },
    "root": {
     "induk": null,
     "pivot": [
@@ -5512,253 +5460,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "medusa__root"
-   },
-   "u9b": {
-    "induk": "kepala",
-    "pivot": [
-     -4.689,
-     27.108,
-     10.475
-    ],
-    "tipe": "ujung",
-    "fase": 5.25,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u9b"
-   },
-   "u2c": {
-    "induk": "u2a",
-    "pivot": [
-     -1.694,
-     27.209,
-     18.781
-    ],
-    "tipe": "ujung",
-    "fase": 5.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u2c"
-   },
-   "ekor3": {
-    "induk": "ekor2",
-    "pivot": [
-     18.452,
-     -8.57,
-     15.736
-    ],
-    "tipe": "ekor",
-    "fase": 1.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__ekor3"
-   },
-   "u6a": {
-    "induk": "kepala",
-    "pivot": [
-     0.966,
-     26.051,
-     9.011
-    ],
-    "tipe": "ujung",
-    "fase": 5.16,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u6a"
-   },
-   "ekor1": {
-    "induk": "ekor0",
-    "pivot": [
-     4.789,
-     -8.569,
-     13.705
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__ekor1"
-   },
-   "u7b": {
-    "induk": "kepala",
-    "pivot": [
-     -0.852,
-     27.226,
-     7.621
-    ],
-    "tipe": "ujung",
-    "fase": 5.21,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u7b"
-   },
-   "u6c": {
-    "induk": "u6a",
-    "pivot": [
-     2.032,
-     29.881,
-     7.116
-    ],
-    "tipe": "ujung",
-    "fase": 5.22,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u6c"
-   },
-   "ekor6": {
-    "induk": "ekor5",
-    "pivot": [
-     19.989,
-     -3.319,
-     -1.899
-    ],
-    "tipe": "ekor",
-    "fase": 1.18,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__ekor6"
-   },
-   "lk_b": {
-    "induk": "lk_a",
-    "pivot": [
-     6.089,
-     12.408,
-     6.808
-    ],
-    "tipe": "lengan",
-    "fase": 3.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__lk_b"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     -0.911,
-     5.863,
-     8.996
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__dada"
-   },
-   "lt_b": {
-    "induk": "lt_a",
-    "pivot": [
-     -7.911,
-     12.408,
-     6.808
-    ],
-    "tipe": "lengan",
-    "fase": 3.89,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__lt_b"
-   },
-   "u1b": {
-    "induk": "kepala",
-    "pivot": [
-     -3.45,
-     26.47,
-     14.917
-    ],
-    "tipe": "ujung",
-    "fase": 5.09,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u1b"
-   },
-   "u8a": {
-    "induk": "kepala",
-    "pivot": [
-     -2.987,
-     25.578,
-     8.713
-    ],
-    "tipe": "ujung",
-    "fase": 5.2,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u8a"
-   },
-   "u8c": {
-    "induk": "u8a",
-    "pivot": [
-     -5.352,
-     28.247,
-     5.948
-    ],
-    "tipe": "ujung",
-    "fase": 5.26,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u8c"
-   },
-   "u2a": {
-    "induk": "kepala",
-    "pivot": [
-     -1.033,
-     25.205,
-     15.0
-    ],
-    "tipe": "ujung",
-    "fase": 5.08,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u2a"
-   },
-   "u0c": {
-    "induk": "u0a",
-    "pivot": [
-     -7.3,
-     28.359,
-     13.6
-    ],
-    "tipe": "ujung",
-    "fase": 5.1,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u0c"
-   },
-   "kepala": {
-    "induk": "dada",
-    "pivot": [
-     -0.911,
-     18.795,
-     9.784
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__kepala"
-   },
-   "u3b": {
-    "induk": "kepala",
-    "pivot": [
-     1.367,
-     26.665,
-     14.714
-    ],
-    "tipe": "ujung",
-    "fase": 5.13,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u3b"
-   },
-   "u5b": {
-    "induk": "kepala",
-    "pivot": [
-     3.503,
-     26.726,
-     10.312
-    ],
-    "tipe": "ujung",
-    "fase": 5.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "medusa__u5b"
    },
    "lk_a": {
     "induk": "dada",
@@ -5773,6 +5474,32 @@
     "lim": 1.0,
     "kode": "medusa__lk_a"
    },
+   "ekor0": {
+    "induk": "root",
+    "pivot": [
+     2.054,
+     -8.57,
+     12.17
+    ],
+    "tipe": "ekor",
+    "fase": 0.88,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__ekor0"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     -0.911,
+     5.863,
+     8.996
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__dada"
+   },
    "ekor2": {
     "induk": "ekor1",
     "pivot": [
@@ -5785,6 +5512,32 @@
     "model": true,
     "lim": 1.0,
     "kode": "medusa__ekor2"
+   },
+   "lt_b": {
+    "induk": "lt_a",
+    "pivot": [
+     -7.911,
+     12.408,
+     6.808
+    ],
+    "tipe": "lengan",
+    "fase": 3.89,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__lt_b"
+   },
+   "lk_b": {
+    "induk": "lk_a",
+    "pivot": [
+     6.033,
+     12.921,
+     5.591
+    ],
+    "tipe": "lengan",
+    "fase": 3.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__lk_b"
    },
    "lt_a": {
     "induk": "dada",
@@ -5799,18 +5552,44 @@
     "lim": 1.0,
     "kode": "medusa__lt_a"
    },
-   "u4a": {
-    "induk": "kepala",
+   "u8c": {
+    "induk": "u8a",
     "pivot": [
-     2.324,
-     25.397,
-     12.529
+     -5.352,
+     28.247,
+     5.948
     ],
     "tipe": "ujung",
-    "fase": 5.12,
+    "fase": 5.26,
     "model": true,
     "lim": 1.0,
-    "kode": "medusa__u4a"
+    "kode": "medusa__u8c"
+   },
+   "ekor3": {
+    "induk": "ekor2",
+    "pivot": [
+     18.452,
+     -8.57,
+     15.736
+    ],
+    "tipe": "ekor",
+    "fase": 1.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__ekor3"
+   },
+   "u0a": {
+    "induk": "kepala",
+    "pivot": [
+     -4.3,
+     25.652,
+     12.474
+    ],
+    "tipe": "ujung",
+    "fase": 5.04,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u0a"
    },
    "ekor4": {
     "induk": "ekor3",
@@ -5825,6 +5604,123 @@
     "lim": 1.0,
     "kode": "medusa__ekor4"
    },
+   "kepala": {
+    "induk": "dada",
+    "pivot": [
+     -0.911,
+     18.795,
+     9.784
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__kepala"
+   },
+   "u0c": {
+    "induk": "u0a",
+    "pivot": [
+     -7.3,
+     28.359,
+     13.6
+    ],
+    "tipe": "ujung",
+    "fase": 5.1,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u0c"
+   },
+   "ekor6": {
+    "induk": "ekor5",
+    "pivot": [
+     19.989,
+     -3.319,
+     -1.899
+    ],
+    "tipe": "ekor",
+    "fase": 1.18,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__ekor6"
+   },
+   "u8a": {
+    "induk": "kepala",
+    "pivot": [
+     -2.987,
+     25.578,
+     8.713
+    ],
+    "tipe": "ujung",
+    "fase": 5.2,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u8a"
+   },
+   "u2c": {
+    "induk": "u2a",
+    "pivot": [
+     -1.694,
+     27.209,
+     18.781
+    ],
+    "tipe": "ujung",
+    "fase": 5.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u2c"
+   },
+   "u6c": {
+    "induk": "u6a",
+    "pivot": [
+     2.032,
+     29.881,
+     7.116
+    ],
+    "tipe": "ujung",
+    "fase": 5.22,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u6c"
+   },
+   "u5b": {
+    "induk": "kepala",
+    "pivot": [
+     3.503,
+     26.726,
+     10.312
+    ],
+    "tipe": "ujung",
+    "fase": 5.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u5b"
+   },
+   "u4c": {
+    "induk": "u4a",
+    "pivot": [
+     4.968,
+     28.899,
+     14.145
+    ],
+    "tipe": "ujung",
+    "fase": 5.18,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u4c"
+   },
+   "u1b": {
+    "induk": "kepala",
+    "pivot": [
+     -3.45,
+     26.47,
+     14.917
+    ],
+    "tipe": "ujung",
+    "fase": 5.09,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u1b"
+   },
    "ekor7": {
     "induk": "ekor6",
     "pivot": [
@@ -5837,6 +5733,110 @@
     "model": true,
     "lim": 1.0,
     "kode": "medusa__ekor7"
+   },
+   "u6a": {
+    "induk": "kepala",
+    "pivot": [
+     0.966,
+     26.051,
+     9.011
+    ],
+    "tipe": "ujung",
+    "fase": 5.16,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u6a"
+   },
+   "u7b": {
+    "induk": "kepala",
+    "pivot": [
+     -0.852,
+     27.226,
+     7.621
+    ],
+    "tipe": "ujung",
+    "fase": 5.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u7b"
+   },
+   "u9b": {
+    "induk": "kepala",
+    "pivot": [
+     -4.689,
+     27.108,
+     10.475
+    ],
+    "tipe": "ujung",
+    "fase": 5.25,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u9b"
+   },
+   "ekor5": {
+    "induk": "ekor4",
+    "pivot": [
+     24.695,
+     -7.14,
+     3.218
+    ],
+    "tipe": "ekor",
+    "fase": 1.13,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__ekor5"
+   },
+   "ekor1": {
+    "induk": "ekor0",
+    "pivot": [
+     4.789,
+     -8.569,
+     13.705
+    ],
+    "tipe": "ekor",
+    "fase": 0.93,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__ekor1"
+   },
+   "u2a": {
+    "induk": "kepala",
+    "pivot": [
+     -1.033,
+     25.205,
+     15.0
+    ],
+    "tipe": "ujung",
+    "fase": 5.08,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u2a"
+   },
+   "u4a": {
+    "induk": "kepala",
+    "pivot": [
+     2.324,
+     25.397,
+     12.529
+    ],
+    "tipe": "ujung",
+    "fase": 5.12,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u4a"
+   },
+   "u3b": {
+    "induk": "kepala",
+    "pivot": [
+     1.367,
+     26.665,
+     14.714
+    ],
+    "tipe": "ujung",
+    "fase": 5.13,
+    "model": true,
+    "lim": 1.0,
+    "kode": "medusa__u3b"
    }
   },
   "elemen": 284,
@@ -5859,70 +5859,18 @@
    "lajuRef": 0.08
   },
   "tulang": {
-   "dada": {
-    "induk": "root",
+   "lengan_t2": {
+    "induk": "lengan_t",
     "pivot": [
-     4.848,
-     5.975,
-     19.16
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "minotaur__dada"
-   },
-   "lengan_k": {
-    "induk": "dada",
-    "pivot": [
-     12.45,
-     10.741,
-     12.027
+     -4.897,
+     6.645,
+     12.928
     ],
     "tipe": "lengan",
-    "fase": 5.78,
+    "fase": 4.72,
     "model": true,
     "lim": 1.0,
-    "kode": "minotaur__lengan_k"
-   },
-   "leher": {
-    "induk": "dada",
-    "pivot": [
-     4.848,
-     18.651,
-     12.793
-    ],
-    "tipe": "leher",
-    "fase": 3.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "minotaur__leher"
-   },
-   "lengan_t": {
-    "induk": "dada",
-    "pivot": [
-     -3.312,
-     10.87,
-     12.452
-    ],
-    "tipe": "lengan",
-    "fase": 0.22,
-    "model": true,
-    "lim": 1.0,
-    "kode": "minotaur__lengan_t"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     4.848,
-     -12.618,
-     16.364
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "minotaur__root"
+    "kode": "minotaur__lengan_t2"
    },
    "rahang": {
     "induk": "kepala",
@@ -5937,6 +5885,58 @@
     "lim": 1.0,
     "kode": "minotaur__rahang"
    },
+   "root": {
+    "induk": null,
+    "pivot": [
+     4.848,
+     -12.618,
+     16.364
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "minotaur__root"
+   },
+   "lengan_k": {
+    "induk": "dada",
+    "pivot": [
+     12.45,
+     10.741,
+     12.027
+    ],
+    "tipe": "lengan",
+    "fase": 5.78,
+    "model": true,
+    "lim": 0.3,
+    "kode": "minotaur__lengan_k"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     4.848,
+     5.975,
+     19.16
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "minotaur__dada"
+   },
+   "leher": {
+    "induk": "dada",
+    "pivot": [
+     4.848,
+     18.651,
+     12.793
+    ],
+    "tipe": "leher",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "minotaur__leher"
+   },
    "kepala": {
     "induk": "leher",
     "pivot": [
@@ -5950,31 +5950,31 @@
     "lim": 1.0,
     "kode": "minotaur__kepala"
    },
+   "lengan_t": {
+    "induk": "dada",
+    "pivot": [
+     -3.312,
+     10.87,
+     12.452
+    ],
+    "tipe": "lengan",
+    "fase": 0.22,
+    "model": true,
+    "lim": 0.2,
+    "kode": "minotaur__lengan_t"
+   },
    "lengan_k2": {
     "induk": "lengan_k",
     "pivot": [
-     14.676,
-     9.748,
-     10.497
+     14.313,
+     9.72,
+     10.09
     ],
     "tipe": "lengan",
     "fase": 4.0,
     "model": true,
-    "lim": 1.0,
+    "lim": 0.65,
     "kode": "minotaur__lengan_k2"
-   },
-   "lengan_t2": {
-    "induk": "lengan_t",
-    "pivot": [
-     -4.897,
-     6.645,
-     12.928
-    ],
-    "tipe": "lengan",
-    "fase": 4.72,
-    "model": true,
-    "lim": 1.0,
-    "kode": "minotaur__lengan_t2"
    }
   },
   "elemen": 263,
@@ -5992,31 +5992,18 @@
    "fiK": 1.9
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
-    "pivot": [
-     10.647,
-     -0.292,
-     14.782
-    ],
-    "tipe": "paha",
-    "fase": 3.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
      5.353,
-     -10.644,
-     16.48
+     -11.098,
+     2.191
     ],
     "tipe": "telapak",
-    "fase": 3.96,
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "pegasus__kb1_kaki"
+    "kode": "pegasus__kd1_kaki"
    },
    "root": {
     "induk": null,
@@ -6031,57 +6018,57 @@
     "lim": 1.0,
     "kode": "pegasus__root"
    },
-   "sayap_s-1": {
-    "induk": "dada",
+   "kb1_kaki": {
+    "induk": "kb1_betis",
     "pivot": [
-     12.293,
-     7.62,
-     3.947
+     5.353,
+     -10.644,
+     16.48
     ],
-    "tipe": "sayap",
-    "fase": 0.28,
+    "tipe": "telapak",
+    "fase": 3.96,
     "model": true,
     "lim": 1.0,
-    "kode": "pegasus__sayap_s-1"
+    "kode": "pegasus__kb1_kaki"
    },
-   "sayap_s1": {
-    "induk": "dada",
-    "pivot": [
-     3.707,
-     7.62,
-     3.947
-    ],
-    "tipe": "sayap",
-    "fase": 2.47,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__sayap_s1"
-   },
-   "ekor1": {
+   "dada": {
     "induk": "root",
     "pivot": [
      8.0,
-     6.282,
-     18.03
+     3.224,
+     5.927
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__dada"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     8.0,
+     3.188,
+     20.373
     ],
     "tipe": "ekor",
-    "fase": 0.93,
+    "fase": 0.98,
     "model": true,
     "lim": 1.0,
-    "kode": "pegasus__ekor1"
+    "kode": "pegasus__ekor2"
    },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
+   "sayap2_s1": {
+    "induk": "sayap_s1",
     "pivot": [
-     5.353,
-     -11.098,
-     2.191
+     -4.932,
+     12.792,
+     11.562
     ],
-    "tipe": "telapak",
-    "fase": 4.0,
+    "tipe": "sayap",
+    "fase": 1.78,
     "model": true,
     "lim": 1.0,
-    "kode": "pegasus__kd1_kaki"
+    "kode": "pegasus__sayap2_s1"
    },
    "leher": {
     "induk": "dada",
@@ -6095,6 +6082,84 @@
     "model": true,
     "lim": 1.0,
     "kode": "pegasus__leher"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.353,
+     -0.898,
+     4.658
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kd1_paha"
+   },
+   "kepala": {
+    "induk": "leher",
+    "pivot": [
+     8.0,
+     11.447,
+     -0.741
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kepala"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     10.647,
+     -10.644,
+     16.48
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kb-1_kaki"
+   },
+   "sayap2_s-1": {
+    "induk": "sayap_s-1",
+    "pivot": [
+     20.932,
+     12.792,
+     11.562
+    ],
+    "tipe": "sayap",
+    "fase": 0.04,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__sayap2_s-1"
+   },
+   "sayap_s1": {
+    "induk": "dada",
+    "pivot": [
+     3.527,
+     7.664,
+     4.898
+    ],
+    "tipe": "sayap",
+    "fase": 2.47,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__sayap_s1"
+   },
+   "kb1_betis": {
+    "induk": "kb1_paha",
+    "pivot": [
+     5.353,
+     -4.617,
+     13.745
+    ],
+    "tipe": "betis",
+    "fase": 2.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kb1_betis"
    },
    "kd-1_betis": {
     "induk": "kd-1_paha",
@@ -6122,83 +6187,18 @@
     "lim": 1.0,
     "kode": "pegasus__kd-1_paha"
    },
-   "sayap2_s1": {
-    "induk": "sayap_s1",
+   "sayap_s-1": {
+    "induk": "dada",
     "pivot": [
-     -4.932,
-     12.792,
-     11.562
+     12.473,
+     7.664,
+     4.898
     ],
     "tipe": "sayap",
-    "fase": 1.78,
+    "fase": 0.28,
     "model": true,
     "lim": 1.0,
-    "kode": "pegasus__sayap2_s1"
-   },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
-    "pivot": [
-     10.647,
-     -10.644,
-     16.48
-    ],
-    "tipe": "telapak",
-    "fase": 4.63,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__kb-1_kaki"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     3.224,
-     5.927
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__dada"
-   },
-   "kb1_betis": {
-    "induk": "kb1_paha",
-    "pivot": [
-     5.353,
-     -4.617,
-     13.745
-    ],
-    "tipe": "betis",
-    "fase": 2.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__kb1_betis"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     10.647,
-     -4.617,
-     13.745
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__kb-1_betis"
-   },
-   "kepala": {
-    "induk": "leher",
-    "pivot": [
-     8.0,
-     11.604,
-     -0.055
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__kepala"
+    "kode": "pegasus__sayap_s-1"
    },
    "kd1_betis": {
     "induk": "kd1_paha",
@@ -6213,19 +6213,6 @@
     "lim": 1.0,
     "kode": "pegasus__kd1_betis"
    },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
-    "pivot": [
-     10.647,
-     -11.098,
-     2.191
-    ],
-    "tipe": "telapak",
-    "fase": 4.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__kd-1_kaki"
-   },
    "kb1_paha": {
     "induk": "root",
     "pivot": [
@@ -6239,44 +6226,57 @@
     "lim": 1.0,
     "kode": "pegasus__kb1_paha"
    },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     8.0,
-     3.188,
-     20.373
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__ekor2"
-   },
-   "sayap2_s-1": {
-    "induk": "sayap_s-1",
-    "pivot": [
-     20.932,
-     12.792,
-     11.562
-    ],
-    "tipe": "sayap",
-    "fase": 0.04,
-    "model": true,
-    "lim": 1.0,
-    "kode": "pegasus__sayap2_s-1"
-   },
-   "kd1_paha": {
+   "ekor1": {
     "induk": "root",
     "pivot": [
-     5.353,
-     -0.898,
-     4.658
+     8.0,
+     6.282,
+     18.03
     ],
-    "tipe": "paha",
-    "fase": 3.4,
+    "tipe": "ekor",
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "pegasus__kd1_paha"
+    "kode": "pegasus__ekor1"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.647,
+     -0.292,
+     14.782
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     10.647,
+     -11.098,
+     2.191
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kd-1_kaki"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     10.647,
+     -4.617,
+     13.745
+    ],
+    "tipe": "betis",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "pegasus__kb-1_betis"
    }
   },
   "elemen": 298,
@@ -6291,52 +6291,13 @@
  "python": {
   "anim": {
    "mult": {
-    "leher": 2.6,
-    "kepala": 1.6,
-    "rahang": 1.2
+    "leher": 1.5,
+    "kepala": 1.3,
+    "rahang": 1.1
    },
    "fiK": 1.0
   },
   "tulang": {
-   "leher0": {
-    "induk": "root",
-    "pivot": [
-     8.404,
-     3.252,
-     9.654
-    ],
-    "tipe": "leher",
-    "fase": 0.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "python__leher0"
-   },
-   "leher4": {
-    "induk": "leher3",
-    "pivot": [
-     8.472,
-     18.398,
-     13.732
-    ],
-    "tipe": "leher",
-    "fase": 0.24,
-    "model": true,
-    "lim": 1.0,
-    "kode": "python__leher4"
-   },
-   "py_rahang": {
-    "induk": "leher5",
-    "pivot": [
-     8.45,
-     25.375,
-     4.25
-    ],
-    "tipe": "rahang",
-    "fase": 2.94,
-    "model": true,
-    "lim": 1.0,
-    "kode": "python__py_rahang"
-   },
    "leher3": {
     "induk": "leher2",
     "pivot": [
@@ -6363,19 +6324,6 @@
     "lim": 1.0,
     "kode": "python__root"
    },
-   "leher2": {
-    "induk": "leher1",
-    "pivot": [
-     8.472,
-     10.664,
-     8.33
-    ],
-    "tipe": "leher",
-    "fase": 0.12,
-    "model": true,
-    "lim": 1.0,
-    "kode": "python__leher2"
-   },
    "leher5": {
     "induk": "leher4",
     "pivot": [
@@ -6389,18 +6337,70 @@
     "lim": 1.0,
     "kode": "python__leher5"
    },
+   "leher4": {
+    "induk": "leher3",
+    "pivot": [
+     8.472,
+     18.398,
+     13.732
+    ],
+    "tipe": "leher",
+    "fase": 0.24,
+    "model": true,
+    "lim": 1.0,
+    "kode": "python__leher4"
+   },
+   "leher0": {
+    "induk": "root",
+    "pivot": [
+     8.404,
+     3.252,
+     9.654
+    ],
+    "tipe": "leher",
+    "fase": 0.0,
+    "model": true,
+    "lim": 1.0,
+    "kode": "python__leher0"
+   },
+   "py_rahang": {
+    "induk": "leher5",
+    "pivot": [
+     8.45,
+     25.375,
+     4.25
+    ],
+    "tipe": "rahang",
+    "fase": 2.94,
+    "model": true,
+    "lim": 0.5,
+    "kode": "python__py_rahang"
+   },
    "leher1": {
     "induk": "leher0",
     "pivot": [
      8.472,
-     6.56,
-     6.413
+     7.577,
+     6.488
     ],
     "tipe": "leher",
     "fase": 0.06,
     "model": true,
     "lim": 1.0,
     "kode": "python__leher1"
+   },
+   "leher2": {
+    "induk": "leher1",
+    "pivot": [
+     8.472,
+     10.664,
+     8.33
+    ],
+    "tipe": "leher",
+    "fase": 0.12,
+    "model": true,
+    "lim": 1.0,
+    "kode": "python__leher2"
    }
   },
   "elemen": 333,
@@ -6457,7 +6457,7 @@
     "tipe": "rahang",
     "fase": 2.92,
     "model": true,
-    "lim": 1.0,
+    "lim": 0.2,
     "kode": "python_kepala__rahang"
    },
    "root": {
@@ -6521,135 +6521,18 @@
    "fiK": 2.0
   },
   "tulang": {
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     5.656,
-     10.114
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__dada"
-   },
-   "kb-1_paha": {
-    "induk": "root",
-    "pivot": [
-     10.633,
-     4.734,
-     22.146
-    ],
-    "tipe": "paha",
-    "fase": 3.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
-    "pivot": [
-     5.367,
-     -8.392,
-     24.34
-    ],
-    "tipe": "telapak",
-    "fase": 3.96,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__kb1_kaki"
-   },
-   "kd-1_betis": {
-    "induk": "kd-1_paha",
-    "pivot": [
-     10.457,
-     -0.888,
-     5.642
-    ],
-    "tipe": "betis",
-    "fase": 4.07,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__kd-1_betis"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     8.0,
-     -12.053,
-     14.75
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__root"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     10.633,
-     -0.16,
-     21.117
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__kb-1_betis"
-   },
-   "leher2": {
-    "induk": "leher1",
-    "pivot": [
-     8.0,
-     13.0,
-     1.215
-    ],
-    "tipe": "leher",
-    "fase": 0.12,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__leher2"
-   },
-   "kd-1_paha": {
-    "induk": "root",
-    "pivot": [
-     10.457,
-     4.087,
-     7.439
-    ],
-    "tipe": "paha",
-    "fase": 4.01,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__kd-1_paha"
-   },
-   "kb1_paha": {
-    "induk": "root",
-    "pivot": [
-     5.367,
-     4.734,
-     22.146
-    ],
-    "tipe": "paha",
-    "fase": 3.36,
-    "model": true,
-    "lim": 1.0,
-    "kode": "rusa_kerynea__kb1_paha"
-   },
-   "kd1_betis": {
-    "induk": "kd1_paha",
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
      5.543,
-     -0.888,
-     5.642
+     -8.768,
+     6.193
     ],
-    "tipe": "betis",
-    "fase": 2.21,
+    "tipe": "telapak",
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "rusa_kerynea__kd1_betis"
+    "kode": "rusa_kerynea__kd1_kaki"
    },
    "kb1_betis": {
     "induk": "kb1_paha",
@@ -6664,18 +6547,18 @@
     "lim": 1.0,
     "kode": "rusa_kerynea__kb1_betis"
    },
-   "ekor": {
-    "induk": "root",
+   "root": {
+    "induk": null,
     "pivot": [
      8.0,
-     8.42,
-     25.5
+     -12.053,
+     14.75
     ],
-    "tipe": "ekor",
-    "fase": 4.76,
+    "tipe": null,
+    "fase": 5.05,
     "model": true,
     "lim": 1.0,
-    "kode": "rusa_kerynea__ekor"
+    "kode": "rusa_kerynea__root"
    },
    "kb-1_kaki": {
     "induk": "kb-1_betis",
@@ -6690,18 +6573,83 @@
     "lim": 1.0,
     "kode": "rusa_kerynea__kb-1_kaki"
    },
-   "kepala": {
-    "induk": "leher2",
+   "kb1_kaki": {
+    "induk": "kb1_betis",
     "pivot": [
-     8.0,
-     17.165,
-     -1.056
+     5.367,
+     -8.392,
+     24.34
     ],
-    "tipe": "kepala",
-    "fase": 2.71,
+    "tipe": "telapak",
+    "fase": 3.96,
     "model": true,
     "lim": 1.0,
-    "kode": "rusa_kerynea__kepala"
+    "kode": "rusa_kerynea__kb1_kaki"
+   },
+   "kd1_betis": {
+    "induk": "kd1_paha",
+    "pivot": [
+     5.543,
+     -0.888,
+     5.642
+    ],
+    "tipe": "betis",
+    "fase": 2.21,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kd1_betis"
+   },
+   "dada": {
+    "induk": "root",
+    "pivot": [
+     8.0,
+     5.656,
+     10.114
+    ],
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__dada"
+   },
+   "kb1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.367,
+     4.734,
+     22.146
+    ],
+    "tipe": "paha",
+    "fase": 3.36,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kb1_paha"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.633,
+     4.734,
+     22.146
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     10.457,
+     -8.768,
+     6.193
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kd-1_kaki"
    },
    "leher1": {
     "induk": "dada",
@@ -6716,6 +6664,19 @@
     "lim": 1.0,
     "kode": "rusa_kerynea__leher1"
    },
+   "leher2": {
+    "induk": "leher1",
+    "pivot": [
+     8.0,
+     13.0,
+     1.215
+    ],
+    "tipe": "leher",
+    "fase": 0.12,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__leher2"
+   },
    "kd1_paha": {
     "induk": "root",
     "pivot": [
@@ -6729,31 +6690,70 @@
     "lim": 1.0,
     "kode": "rusa_kerynea__kd1_paha"
    },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
+   "ekor": {
+    "induk": "root",
     "pivot": [
-     5.543,
-     -8.768,
-     6.193
+     8.0,
+     8.42,
+     25.5
     ],
-    "tipe": "telapak",
-    "fase": 4.0,
+    "tipe": "ekor",
+    "fase": 4.76,
     "model": true,
     "lim": 1.0,
-    "kode": "rusa_kerynea__kd1_kaki"
+    "kode": "rusa_kerynea__ekor"
    },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
+   "kd-1_betis": {
+    "induk": "kd-1_paha",
     "pivot": [
      10.457,
-     -8.768,
-     6.193
+     -0.888,
+     5.642
     ],
-    "tipe": "telapak",
-    "fase": 4.67,
+    "tipe": "betis",
+    "fase": 4.07,
     "model": true,
     "lim": 1.0,
-    "kode": "rusa_kerynea__kd-1_kaki"
+    "kode": "rusa_kerynea__kd-1_betis"
+   },
+   "kepala": {
+    "induk": "leher2",
+    "pivot": [
+     8.0,
+     17.165,
+     -1.056
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kepala"
+   },
+   "kd-1_paha": {
+    "induk": "root",
+    "pivot": [
+     10.457,
+     4.087,
+     7.439
+    ],
+    "tipe": "paha",
+    "fase": 4.01,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kd-1_paha"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     10.633,
+     -0.16,
+     21.117
+    ],
+    "tipe": "betis",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "rusa_kerynea__kb-1_betis"
    }
   },
   "elemen": 153,
@@ -6774,6 +6774,32 @@
    "fiK": 1.6
   },
   "tulang": {
+   "root": {
+    "induk": null,
+    "pivot": [
+     8.439,
+     -12.857,
+     9.659
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__root"
+   },
+   "lk_a": {
+    "induk": "dada",
+    "pivot": [
+     14.81,
+     15.092,
+     9.441
+    ],
+    "tipe": "lengan",
+    "fase": 3.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__lk_a"
+   },
    "dada": {
     "induk": "root",
     "pivot": [
@@ -6800,97 +6826,6 @@
     "lim": 1.0,
     "kode": "satir__lt_b"
    },
-   "k1_betis": {
-    "induk": "k1_paha",
-    "pivot": [
-     5.534,
-     -3.893,
-     6.551
-    ],
-    "tipe": "betis",
-    "fase": 5.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__k1_betis"
-   },
-   "lk_a": {
-    "induk": "dada",
-    "pivot": [
-     14.81,
-     15.092,
-     9.441
-    ],
-    "tipe": "lengan",
-    "fase": 3.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__lk_a"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     8.439,
-     -12.857,
-     9.659
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__root"
-   },
-   "k1_paha": {
-    "induk": "root",
-    "pivot": [
-     5.534,
-     3.369,
-     8.853
-    ],
-    "tipe": "paha",
-    "fase": 2.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__k1_paha"
-   },
-   "lt_a": {
-    "induk": "dada",
-    "pivot": [
-     2.255,
-     15.573,
-     8.381
-    ],
-    "tipe": "lengan",
-    "fase": 3.85,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__lt_a"
-   },
-   "k-1_kaki": {
-    "induk": "k-1_betis",
-    "pivot": [
-     11.345,
-     -10.978,
-     11.841
-    ],
-    "tipe": "telapak",
-    "fase": 2.9,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__k-1_kaki"
-   },
-   "kepala": {
-    "induk": "dada",
-    "pivot": [
-     8.439,
-     20.211,
-     8.396
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__kepala"
-   },
    "k-1_paha": {
     "induk": "root",
     "pivot": [
@@ -6903,19 +6838,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "satir__k-1_paha"
-   },
-   "k1_kaki": {
-    "induk": "k1_betis",
-    "pivot": [
-     5.534,
-     -10.978,
-     11.841
-    ],
-    "tipe": "telapak",
-    "fase": 2.68,
-    "model": true,
-    "lim": 1.0,
-    "kode": "satir__k1_kaki"
    },
    "lk_b": {
     "induk": "lk_a",
@@ -6930,6 +6852,19 @@
     "lim": 1.0,
     "kode": "satir__lk_b"
    },
+   "lt_a": {
+    "induk": "dada",
+    "pivot": [
+     2.255,
+     15.573,
+     8.381
+    ],
+    "tipe": "lengan",
+    "fase": 3.85,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__lt_a"
+   },
    "k-1_betis": {
     "induk": "k-1_paha",
     "pivot": [
@@ -6942,6 +6877,71 @@
     "model": true,
     "lim": 1.0,
     "kode": "satir__k-1_betis"
+   },
+   "k1_kaki": {
+    "induk": "k1_betis",
+    "pivot": [
+     5.534,
+     -10.978,
+     11.841
+    ],
+    "tipe": "telapak",
+    "fase": 2.68,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__k1_kaki"
+   },
+   "k1_betis": {
+    "induk": "k1_paha",
+    "pivot": [
+     5.534,
+     -3.893,
+     6.551
+    ],
+    "tipe": "betis",
+    "fase": 5.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__k1_betis"
+   },
+   "k1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.534,
+     3.369,
+     8.853
+    ],
+    "tipe": "paha",
+    "fase": 2.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__k1_paha"
+   },
+   "kepala": {
+    "induk": "dada",
+    "pivot": [
+     8.439,
+     20.211,
+     8.396
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__kepala"
+   },
+   "k-1_kaki": {
+    "induk": "k-1_betis",
+    "pivot": [
+     11.345,
+     -10.978,
+     11.841
+    ],
+    "tipe": "telapak",
+    "fase": 2.9,
+    "model": true,
+    "lim": 1.0,
+    "kode": "satir__k-1_kaki"
    }
   },
   "elemen": 107,
@@ -6956,76 +6956,25 @@
  "scylla": {
   "anim": {
    "mult": {
-    "ujung": 1.5,
-    "ekor": 1.5,
-    "rahang": 1.5
+    "ujung": 1.1,
+    "ekor": 1.2,
+    "rahang": 1.2
    },
    "fiK": 1.3
   },
   "tulang": {
-   "anj4_2": {
-    "induk": "anj4_0",
+   "rah4": {
+    "induk": "ak4",
     "pivot": [
-     18.314,
-     -0.902,
-     5.165
-    ],
-    "tipe": "ujung",
-    "fase": 3.62,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__anj4_2"
-   },
-   "rah1": {
-    "induk": "anj1_1",
-    "pivot": [
-     -9.361,
-     -5.074,
-     6.198
+     25.618,
+     -4.082,
+     6.771
     ],
     "tipe": "rahang",
-    "fase": 1.88,
+    "fase": 2.0,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__rah1"
-   },
-   "ekor0": {
-    "induk": "root",
-    "pivot": [
-     7.994,
-     -8.833,
-     8.888
-    ],
-    "tipe": "ekor",
-    "fase": 0.88,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__ekor0"
-   },
-   "kr4": {
-    "induk": "root",
-    "pivot": [
-     7.994,
-     -3.291,
-     3.346
-    ],
-    "tipe": "ujung",
-    "fase": 4.91,
-    "model": false,
-    "lim": 1.0
-   },
-   "anj3_1": {
-    "induk": "root",
-    "pivot": [
-     12.958,
-     -1.637,
-     -1.618
-    ],
-    "tipe": "ujung",
-    "fase": 3.52,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__anj3_1"
+    "kode": "scylla__rah4"
    },
    "root": {
     "induk": null,
@@ -7040,18 +6989,57 @@
     "lim": 1.0,
     "kode": "scylla__root"
    },
-   "ekor4": {
-    "induk": "ekor3",
+   "anj1_1": {
+    "induk": "root",
     "pivot": [
-     7.994,
-     -5.405,
-     21.682
+     1.081,
+     -1.637,
+     4.565
     ],
-    "tipe": "ekor",
-    "fase": 1.08,
+    "tipe": "ujung",
+    "fase": 3.44,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__ekor4"
+    "kode": "scylla__anj1_1"
+   },
+   "ekor0": {
+    "induk": "root",
+    "pivot": [
+     7.994,
+     -8.833,
+     8.888
+    ],
+    "tipe": "ekor",
+    "fase": 0.88,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__ekor0"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     7.994,
+     -3.426,
+     14.295
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__ekor2"
+   },
+   "anj4_2": {
+    "induk": "anj4_0",
+    "pivot": [
+     18.314,
+     -0.902,
+     5.165
+    ],
+    "tipe": "ujung",
+    "fase": 3.62,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__anj4_2"
    },
    "kr2": {
     "induk": "root",
@@ -7078,57 +7066,70 @@
     "lim": 1.0,
     "kode": "scylla__ekor3"
    },
-   "rah2": {
-    "induk": "ak2",
+   "rah1": {
+    "induk": "anj1_1",
     "pivot": [
-     -4.509,
-     -4.064,
-     -9.755
+     -9.361,
+     -5.074,
+     6.198
     ],
     "tipe": "rahang",
-    "fase": 1.92,
+    "fase": 1.88,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__rah2"
+    "kode": "scylla__rah1"
    },
-   "anj0_2": {
-    "induk": "anj0_0",
-    "pivot": [
-     3.566,
-     -0.902,
-     12.843
-    ],
-    "tipe": "ujung",
-    "fase": 3.46,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__anj0_2"
-   },
-   "ekor1": {
-    "induk": "ekor0",
+   "ekor4": {
+    "induk": "ekor3",
     "pivot": [
      7.994,
-     -5.343,
-     11.912
+     -5.405,
+     21.682
     ],
     "tipe": "ekor",
-    "fase": 0.93,
+    "fase": 1.08,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__ekor1"
+    "kode": "scylla__ekor4"
    },
-   "anj0_0": {
-    "induk": "kr0",
+   "ak2": {
+    "induk": "anj2_2",
     "pivot": [
-     6.489,
-     -2.499,
-     6.575
+     -2.937,
+     -0.717,
+     -6.777
     ],
     "tipe": "ujung",
-    "fase": 3.34,
+    "fase": 4.61,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__anj0_0"
+    "kode": "scylla__ak2"
+   },
+   "rah0": {
+    "induk": "ak0",
+    "pivot": [
+     0.13,
+     -4.082,
+     19.481
+    ],
+    "tipe": "rahang",
+    "fase": 1.84,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__rah0"
+   },
+   "anj2_0": {
+    "induk": "kr2",
+    "pivot": [
+     5.475,
+     -2.499,
+     0.826
+    ],
+    "tipe": "ujung",
+    "fase": 3.42,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__anj2_0"
    },
    "rah3": {
     "induk": "anj3_1",
@@ -7156,44 +7157,18 @@
     "lim": 1.0,
     "kode": "scylla__ak0"
    },
-   "anj4_0": {
-    "induk": "kr4",
+   "anj0_2": {
+    "induk": "anj0_0",
     "pivot": [
-     11.503,
-     -2.499,
-     3.964
+     3.566,
+     -0.902,
+     12.843
     ],
     "tipe": "ujung",
-    "fase": 3.5,
+    "fase": 3.46,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__anj4_0"
-   },
-   "ak2": {
-    "induk": "anj2_2",
-    "pivot": [
-     -2.937,
-     -0.717,
-     -6.777
-    ],
-    "tipe": "ujung",
-    "fase": 4.61,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__ak2"
-   },
-   "anj1_1": {
-    "induk": "root",
-    "pivot": [
-     1.081,
-     -1.637,
-     4.565
-    ],
-    "tipe": "ujung",
-    "fase": 3.44,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__anj1_1"
+    "kode": "scylla__anj0_2"
    },
    "kr0": {
     "induk": "root",
@@ -7207,44 +7182,18 @@
     "model": false,
     "lim": 1.0
    },
-   "rah5": {
-    "induk": "anj5_1",
+   "anj3_1": {
+    "induk": "root",
     "pivot": [
-     15.234,
-     -5.074,
-     19.37
+     12.958,
+     -1.637,
+     -1.618
     ],
-    "tipe": "rahang",
-    "fase": 2.04,
+    "tipe": "ujung",
+    "fase": 3.52,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__rah5"
-   },
-   "rah4": {
-    "induk": "ak4",
-    "pivot": [
-     25.618,
-     -4.082,
-     6.771
-    ],
-    "tipe": "rahang",
-    "fase": 2.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__rah4"
-   },
-   "rah0": {
-    "induk": "ak0",
-    "pivot": [
-     0.13,
-     -4.082,
-     19.481
-    ],
-    "tipe": "rahang",
-    "fase": 1.84,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__rah0"
+    "kode": "scylla__anj3_1"
    },
    "anj5_1": {
     "induk": "root",
@@ -7259,19 +7208,6 @@
     "lim": 1.0,
     "kode": "scylla__anj5_1"
    },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     7.994,
-     -3.426,
-     14.295
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "scylla__ekor2"
-   },
    "ak4": {
     "induk": "anj4_2",
     "pivot": [
@@ -7284,6 +7220,31 @@
     "model": true,
     "lim": 1.0,
     "kode": "scylla__ak4"
+   },
+   "rah5": {
+    "induk": "anj5_1",
+    "pivot": [
+     15.234,
+     -5.074,
+     19.37
+    ],
+    "tipe": "rahang",
+    "fase": 2.04,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__rah5"
+   },
+   "kr4": {
+    "induk": "root",
+    "pivot": [
+     7.994,
+     -3.291,
+     3.346
+    ],
+    "tipe": "ujung",
+    "fase": 4.91,
+    "model": false,
+    "lim": 1.0
    },
    "anj2_2": {
     "induk": "anj2_0",
@@ -7298,18 +7259,57 @@
     "lim": 1.0,
     "kode": "scylla__anj2_2"
    },
-   "anj2_0": {
-    "induk": "kr2",
+   "ekor1": {
+    "induk": "ekor0",
     "pivot": [
-     5.475,
-     -2.499,
-     0.826
+     7.994,
+     -5.343,
+     11.912
     ],
-    "tipe": "ujung",
-    "fase": 3.42,
+    "tipe": "ekor",
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "scylla__anj2_0"
+    "kode": "scylla__ekor1"
+   },
+   "anj0_0": {
+    "induk": "kr0",
+    "pivot": [
+     6.489,
+     -2.499,
+     6.575
+    ],
+    "tipe": "ujung",
+    "fase": 3.34,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__anj0_0"
+   },
+   "anj4_0": {
+    "induk": "kr4",
+    "pivot": [
+     11.503,
+     -2.499,
+     3.964
+    ],
+    "tipe": "ujung",
+    "fase": 3.5,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__anj4_0"
+   },
+   "rah2": {
+    "induk": "ak2",
+    "pivot": [
+     -4.509,
+     -4.064,
+     -9.755
+    ],
+    "tipe": "rahang",
+    "fase": 1.92,
+    "model": true,
+    "lim": 1.0,
+    "kode": "scylla__rah2"
    }
   },
   "elemen": 273,
@@ -7330,31 +7330,18 @@
    "fiK": 1.8
   },
   "tulang": {
-   "kb-1_paha": {
-    "induk": "root",
-    "pivot": [
-     9.521,
-     -3.183,
-     13.251
-    ],
-    "tipe": "paha",
-    "fase": 3.97,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kb-1_paha"
-   },
-   "kb1_kaki": {
-    "induk": "kb1_betis",
+   "kd1_kaki": {
+    "induk": "kd1_betis",
     "pivot": [
      4.915,
-     -10.578,
-     14.988
+     -11.075,
+     3.849
     ],
     "tipe": "telapak",
-    "fase": 3.96,
+    "fase": 4.0,
     "model": true,
     "lim": 1.0,
-    "kode": "singa_nemea__kb1_kaki"
+    "kode": "singa_nemea__kd1_kaki"
    },
    "root": {
     "induk": null,
@@ -7369,17 +7356,44 @@
     "lim": 1.0,
     "kode": "singa_nemea__root"
    },
-   "kepala_b": {
-    "induk": "leher",
+   "kb1_kaki": {
+    "induk": "kb1_betis",
+    "pivot": [
+     4.915,
+     -10.578,
+     14.988
+    ],
+    "tipe": "telapak",
+    "fase": 3.96,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kb1_kaki"
+   },
+   "dada": {
+    "induk": "root",
     "pivot": [
      8.0,
-     4.494,
-     -2.865
+     0.983,
+     5.811
     ],
-    "tipe": "kepala",
-    "fase": 4.64,
-    "model": false,
-    "lim": 1.0
+    "tipe": "dada",
+    "fase": 3.54,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__dada"
+   },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     8.0,
+     2.228,
+     20.3
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__ekor2"
    },
    "ekor3": {
     "induk": "ekor2",
@@ -7394,32 +7408,6 @@
     "lim": 1.0,
     "kode": "singa_nemea__ekor3"
    },
-   "ekor1": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     0.296,
-     16.667
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__ekor1"
-   },
-   "kd1_kaki": {
-    "induk": "kd1_betis",
-    "pivot": [
-     4.915,
-     -11.075,
-     3.849
-    ],
-    "tipe": "telapak",
-    "fase": 4.0,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kd1_kaki"
-   },
    "leher": {
     "induk": "dada",
     "pivot": [
@@ -7432,6 +7420,83 @@
     "model": true,
     "lim": 1.0,
     "kode": "singa_nemea__leher"
+   },
+   "kd1_paha": {
+    "induk": "root",
+    "pivot": [
+     5.079,
+     -3.801,
+     3.89
+    ],
+    "tipe": "paha",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kd1_paha"
+   },
+   "kepala": {
+    "induk": "kepala_b",
+    "pivot": [
+     8.0,
+     3.547,
+     -4.007
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kepala"
+   },
+   "rahang": {
+    "induk": "kepala",
+    "pivot": [
+     8.0,
+     0.592,
+     -9.75
+    ],
+    "tipe": "rahang",
+    "fase": 2.92,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__rahang"
+   },
+   "kb-1_kaki": {
+    "induk": "kb-1_betis",
+    "pivot": [
+     11.085,
+     -10.578,
+     14.988
+    ],
+    "tipe": "telapak",
+    "fase": 4.63,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kb-1_kaki"
+   },
+   "kepala_b": {
+    "induk": "leher",
+    "pivot": [
+     8.0,
+     4.494,
+     -2.865
+    ],
+    "tipe": "kepala",
+    "fase": 4.64,
+    "model": false,
+    "lim": 1.0
+   },
+   "kb1_betis": {
+    "induk": "kb1_paha",
+    "pivot": [
+     4.914,
+     -5.86,
+     12.191
+    ],
+    "tipe": "betis",
+    "fase": 2.17,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kb1_betis"
    },
    "kd-1_betis": {
     "induk": "kd-1_paha",
@@ -7459,84 +7524,6 @@
     "lim": 1.0,
     "kode": "singa_nemea__kd-1_paha"
    },
-   "kb-1_kaki": {
-    "induk": "kb-1_betis",
-    "pivot": [
-     11.085,
-     -10.578,
-     14.988
-    ],
-    "tipe": "telapak",
-    "fase": 4.63,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kb-1_kaki"
-   },
-   "dada": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     0.983,
-     5.811
-    ],
-    "tipe": "dada",
-    "fase": 3.54,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__dada"
-   },
-   "kb1_betis": {
-    "induk": "kb1_paha",
-    "pivot": [
-     4.914,
-     -5.86,
-     12.191
-    ],
-    "tipe": "betis",
-    "fase": 2.17,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kb1_betis"
-   },
-   "kb-1_betis": {
-    "induk": "kb-1_paha",
-    "pivot": [
-     11.086,
-     -5.86,
-     12.191
-    ],
-    "tipe": "betis",
-    "fase": 4.03,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kb-1_betis"
-   },
-   "rahang": {
-    "induk": "kepala",
-    "pivot": [
-     8.0,
-     0.592,
-     -9.75
-    ],
-    "tipe": "rahang",
-    "fase": 2.92,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__rahang"
-   },
-   "kepala": {
-    "induk": "kepala_b",
-    "pivot": [
-     8.0,
-     3.547,
-     -4.007
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kepala"
-   },
    "kd1_betis": {
     "induk": "kd1_paha",
     "pivot": [
@@ -7549,19 +7536,6 @@
     "model": true,
     "lim": 1.0,
     "kode": "singa_nemea__kd1_betis"
-   },
-   "kd-1_kaki": {
-    "induk": "kd-1_betis",
-    "pivot": [
-     11.085,
-     -11.075,
-     3.849
-    ],
-    "tipe": "telapak",
-    "fase": 4.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__kd-1_kaki"
    },
    "kb1_paha": {
     "induk": "root",
@@ -7576,31 +7550,57 @@
     "lim": 1.0,
     "kode": "singa_nemea__kb1_paha"
    },
-   "ekor2": {
-    "induk": "ekor1",
-    "pivot": [
-     8.0,
-     2.228,
-     20.3
-    ],
-    "tipe": "ekor",
-    "fase": 0.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "singa_nemea__ekor2"
-   },
-   "kd1_paha": {
+   "ekor1": {
     "induk": "root",
     "pivot": [
-     5.079,
-     -3.801,
-     3.89
+     8.0,
+     0.296,
+     16.667
     ],
-    "tipe": "paha",
-    "fase": 3.4,
+    "tipe": "ekor",
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "singa_nemea__kd1_paha"
+    "kode": "singa_nemea__ekor1"
+   },
+   "kb-1_paha": {
+    "induk": "root",
+    "pivot": [
+     9.521,
+     -3.183,
+     13.251
+    ],
+    "tipe": "paha",
+    "fase": 3.97,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kb-1_paha"
+   },
+   "kd-1_kaki": {
+    "induk": "kd-1_betis",
+    "pivot": [
+     11.086,
+     -10.149,
+     2.203
+    ],
+    "tipe": "telapak",
+    "fase": 4.67,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kd-1_kaki"
+   },
+   "kb-1_betis": {
+    "induk": "kb-1_paha",
+    "pivot": [
+     11.085,
+     -7.106,
+     12.517
+    ],
+    "tipe": "betis",
+    "fase": 4.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "singa_nemea__kb-1_betis"
    }
   },
   "elemen": 207,
@@ -7621,31 +7621,18 @@
    "fiK": 1.5
   },
   "tulang": {
-   "dada": {
+   "sayap_s-1": {
     "induk": "root",
     "pivot": [
-     8.0,
-     -7.738,
-     4.025
+     11.96,
+     -5.263,
+     11.722
     ],
-    "tipe": "dada",
-    "fase": 3.54,
+    "tipe": "sayap",
+    "fase": 0.28,
     "model": true,
     "lim": 1.0,
-    "kode": "sphinx__dada"
-   },
-   "leher": {
-    "induk": "dada",
-    "pivot": [
-     8.0,
-     -4.451,
-     3.139
-    ],
-    "tipe": "leher",
-    "fase": 3.4,
-    "model": true,
-    "lim": 1.0,
-    "kode": "sphinx__leher"
+    "kode": "sphinx__sayap_s-1"
    },
    "root": {
     "induk": null,
@@ -7660,44 +7647,31 @@
     "lim": 1.0,
     "kode": "sphinx__root"
    },
-   "sayap_s-1": {
+   "ekor1": {
     "induk": "root",
     "pivot": [
-     11.96,
-     -5.263,
-     11.722
-    ],
-    "tipe": "sayap",
-    "fase": 0.28,
-    "model": true,
-    "lim": 1.0,
-    "kode": "sphinx__sayap_s-1"
-   },
-   "ekor3": {
-    "induk": "ekor2",
-    "pivot": [
-     6.688,
-     -11.148,
-     25.53
+     8.0,
+     -11.062,
+     17.664
     ],
     "tipe": "ekor",
-    "fase": 1.03,
+    "fase": 0.93,
     "model": true,
     "lim": 1.0,
-    "kode": "sphinx__ekor3"
+    "kode": "sphinx__ekor1"
    },
-   "ekor2": {
-    "induk": "ekor1",
+   "dada": {
+    "induk": "root",
     "pivot": [
      8.0,
-     -11.148,
-     21.926
+     -7.738,
+     4.025
     ],
-    "tipe": "ekor",
-    "fase": 0.98,
+    "tipe": "dada",
+    "fase": 3.54,
     "model": true,
     "lim": 1.0,
-    "kode": "sphinx__ekor2"
+    "kode": "sphinx__dada"
    },
    "sayap_s1": {
     "induk": "root",
@@ -7712,31 +7686,57 @@
     "lim": 1.0,
     "kode": "sphinx__sayap_s1"
    },
+   "ekor2": {
+    "induk": "ekor1",
+    "pivot": [
+     8.0,
+     -11.148,
+     21.926
+    ],
+    "tipe": "ekor",
+    "fase": 0.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "sphinx__ekor2"
+   },
+   "ekor3": {
+    "induk": "ekor2",
+    "pivot": [
+     6.688,
+     -11.148,
+     25.53
+    ],
+    "tipe": "ekor",
+    "fase": 1.03,
+    "model": true,
+    "lim": 1.0,
+    "kode": "sphinx__ekor3"
+   },
+   "leher": {
+    "induk": "dada",
+    "pivot": [
+     8.0,
+     -4.451,
+     3.139
+    ],
+    "tipe": "leher",
+    "fase": 3.4,
+    "model": true,
+    "lim": 1.0,
+    "kode": "sphinx__leher"
+   },
    "kepala": {
     "induk": "leher",
     "pivot": [
      8.0,
-     -1.886,
-     1.581
+     -2.486,
+     1.298
     ],
     "tipe": "kepala",
     "fase": 2.71,
     "model": true,
     "lim": 1.0,
     "kode": "sphinx__kepala"
-   },
-   "ekor1": {
-    "induk": "root",
-    "pivot": [
-     8.0,
-     -11.062,
-     17.664
-    ],
-    "tipe": "ekor",
-    "fase": 0.93,
-    "model": true,
-    "lim": 1.0,
-    "kode": "sphinx__ekor1"
    }
   },
   "elemen": 259,
@@ -7760,6 +7760,32 @@
    "lajuRef": 0.07
   },
   "tulang": {
+   "root": {
+    "induk": null,
+    "pivot": [
+     7.827,
+     -12.022,
+     13.153
+    ],
+    "tipe": null,
+    "fase": 5.05,
+    "model": true,
+    "lim": 1.0,
+    "kode": "talos__root"
+   },
+   "lk_a": {
+    "induk": "dada",
+    "pivot": [
+     17.029,
+     17.076,
+     11.752
+    ],
+    "tipe": "lengan",
+    "fase": 3.67,
+    "model": true,
+    "lim": 0.3,
+    "kode": "talos__lk_a"
+   },
    "dada": {
     "induk": "root",
     "pivot": [
@@ -7783,99 +7809,8 @@
     "tipe": "lengan",
     "fase": 3.89,
     "model": true,
-    "lim": 1.0,
+    "lim": 0.3,
     "kode": "talos__lt_b"
-   },
-   "k1_betis": {
-    "induk": "k1_paha",
-    "pivot": [
-     3.833,
-     -2.584,
-     11.927
-    ],
-    "tipe": "betis",
-    "fase": 5.98,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__k1_betis"
-   },
-   "lk_a": {
-    "induk": "dada",
-    "pivot": [
-     17.029,
-     17.076,
-     11.752
-    ],
-    "tipe": "lengan",
-    "fase": 3.67,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__lk_a"
-   },
-   "root": {
-    "induk": null,
-    "pivot": [
-     7.827,
-     -12.022,
-     13.153
-    ],
-    "tipe": null,
-    "fase": 5.05,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__root"
-   },
-   "k1_paha": {
-    "induk": "root",
-    "pivot": [
-     3.857,
-     2.68,
-     11.478
-    ],
-    "tipe": "paha",
-    "fase": 2.14,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__k1_paha"
-   },
-   "lt_a": {
-    "induk": "dada",
-    "pivot": [
-     -1.315,
-     17.058,
-     10.982
-    ],
-    "tipe": "lengan",
-    "fase": 3.85,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__lt_a"
-   },
-   "k-1_kaki": {
-    "induk": "k-1_betis",
-    "pivot": [
-     11.821,
-     -9.29,
-     15.237
-    ],
-    "tipe": "telapak",
-    "fase": 2.9,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__k-1_kaki"
-   },
-   "kepala": {
-    "induk": "dada",
-    "pivot": [
-     7.827,
-     23.385,
-     8.875
-    ],
-    "tipe": "kepala",
-    "fase": 2.71,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__kepala"
    },
    "k-1_paha": {
     "induk": "root",
@@ -7890,19 +7825,6 @@
     "lim": 1.0,
     "kode": "talos__k-1_paha"
    },
-   "k1_kaki": {
-    "induk": "k1_betis",
-    "pivot": [
-     3.833,
-     -9.29,
-     15.237
-    ],
-    "tipe": "telapak",
-    "fase": 2.68,
-    "model": true,
-    "lim": 1.0,
-    "kode": "talos__k1_kaki"
-   },
    "lk_b": {
     "induk": "lk_a",
     "pivot": [
@@ -7913,8 +7835,21 @@
     "tipe": "lengan",
     "fase": 3.71,
     "model": true,
-    "lim": 1.0,
+    "lim": 0.3,
     "kode": "talos__lk_b"
+   },
+   "lt_a": {
+    "induk": "dada",
+    "pivot": [
+     -1.315,
+     17.058,
+     10.982
+    ],
+    "tipe": "lengan",
+    "fase": 3.85,
+    "model": true,
+    "lim": 0.3,
+    "kode": "talos__lt_a"
    },
    "k-1_betis": {
     "induk": "k-1_paha",
@@ -7928,6 +7863,71 @@
     "model": true,
     "lim": 1.0,
     "kode": "talos__k-1_betis"
+   },
+   "k1_kaki": {
+    "induk": "k1_betis",
+    "pivot": [
+     3.833,
+     -9.29,
+     15.237
+    ],
+    "tipe": "telapak",
+    "fase": 2.68,
+    "model": true,
+    "lim": 1.0,
+    "kode": "talos__k1_kaki"
+   },
+   "k1_betis": {
+    "induk": "k1_paha",
+    "pivot": [
+     3.833,
+     -2.584,
+     11.927
+    ],
+    "tipe": "betis",
+    "fase": 5.98,
+    "model": true,
+    "lim": 1.0,
+    "kode": "talos__k1_betis"
+   },
+   "k1_paha": {
+    "induk": "root",
+    "pivot": [
+     3.857,
+     2.68,
+     11.478
+    ],
+    "tipe": "paha",
+    "fase": 2.14,
+    "model": true,
+    "lim": 1.0,
+    "kode": "talos__k1_paha"
+   },
+   "kepala": {
+    "induk": "dada",
+    "pivot": [
+     7.827,
+     23.385,
+     8.875
+    ],
+    "tipe": "kepala",
+    "fase": 2.71,
+    "model": true,
+    "lim": 1.0,
+    "kode": "talos__kepala"
+   },
+   "k-1_kaki": {
+    "induk": "k-1_betis",
+    "pivot": [
+     11.821,
+     -9.29,
+     15.237
+    ],
+    "tipe": "telapak",
+    "fase": 2.9,
+    "model": true,
+    "lim": 1.0,
+    "kode": "talos__k-1_kaki"
    }
   },
   "elemen": 420,

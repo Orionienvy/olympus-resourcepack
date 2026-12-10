@@ -107,26 +107,26 @@ def rect_sisi(fl, u, v, w, h, d, a, i, n):
 PROFIL_ANIM = {
     "banteng_kreta": {"mult": {"paha": 1.2, "betis": 1.1, "ekor": 1.2}, "fiK": 1.8},
     "burung_stymphalia": {"mult": {"paha": 1.4, "betis": 1.2, "sayap": 1.1}, "fiK": 2.4},
-    "cerberus": {"mult": {"kepala": 1.3, "ekor": 1.5, "rahang": 1.1}, "fiK": 1.8},
+    "cerberus": {"mult": {"kepala": 1.2, "ekor": 1.3, "rahang": 1.1}, "fiK": 1.8},
     "charybdis": {"mult": {"ujung": 1.5}, "fiK": 1.0},
     "cyclops": {"mult": {"paha": 0.75, "betis": 0.7, "lengan": 0.8, "dada": 0.7}, "fiK": 1.0, "lajuRef": 0.07},
     "feniks": {"mult": {"sayap": 1.25, "ekor": 1.5, "paha": 0.7}, "fiK": 2.2},
     "griffin": {"mult": {"sayap": 1.1, "ekor": 1.3}, "fiK": 1.8},
     "harpi": {"mult": {"sayap": 1.25, "ujung": 1.5, "paha": 0.8}, "fiK": 2.0},
-    "hippocampus": {"mult": {"ekor": 2.4, "sayap": 1.6, "paha": 0.6}, "fiK": 1.5},
-    "hydra": {"mult": {"leher": 2.4, "kepala": 1.9, "paha": 0.7, "betis": 0.7}, "fiK": 1.2, "lajuRef": 0.07},
+    "hippocampus": {"mult": {"ekor": 1.6, "sayap": 1.3, "paha": 0.6}, "fiK": 1.5},
+    "hydra": {"mult": {"leher": 1.5, "kepala": 1.4, "paha": 0.7, "betis": 0.7}, "fiK": 1.2, "lajuRef": 0.07},
     "kentaur": {"mult": {"lengan": 0.5, "paha": 1.0}, "fiK": 1.7},
     "kimera": {"mult": {"ekor": 1.9, "rahang": 1.0, "sayap": 1.2}, "fiK": 1.8},
-    "kraken": {"mult": {"ujung": 2.6}, "fiK": 1.2},
-    "ladon": {"mult": {"leher": 2.6, "kepala": 1.7, "rahang": 1.3}, "fiK": 1.0},
-    "lamia": {"mult": {"ekor": 2.6, "lengan": 0.6, "dada": 1.6}, "fiK": 1.4},
-    "medusa": {"mult": {"ekor": 2.3, "ujung": 2.0, "lengan": 0.6, "dada": 1.4}, "fiK": 1.4},
+    "kraken": {"mult": {"ujung": 1.2}, "fiK": 1.2},
+    "ladon": {"mult": {"leher": 1.4, "kepala": 1.3, "rahang": 1.1}, "fiK": 1.0},
+    "lamia": {"mult": {"ekor": 1.6, "lengan": 0.6, "dada": 1.6}, "fiK": 1.4},
+    "medusa": {"mult": {"ekor": 1.5, "ujung": 1.3, "lengan": 0.6, "dada": 1.4}, "fiK": 1.4},
     "minotaur": {"mult": {"paha": 0.8, "betis": 0.8, "lengan": 0.7}, "fiK": 1.3, "lajuRef": 0.08},
     "pegasus": {"mult": {}, "fiK": 1.9},
-    "python": {"mult": {"leher": 2.6, "kepala": 1.6, "rahang": 1.2}, "fiK": 1.0},
+    "python": {"mult": {"leher": 1.5, "kepala": 1.3, "rahang": 1.1}, "fiK": 1.0},
     "rusa_kerynea": {"mult": {"paha": 1.15, "kepala": 1.2}, "fiK": 2.0},
     "satir": {"mult": {"paha": 0.9, "lengan": 0.8}, "fiK": 1.6},
-    "scylla": {"mult": {"ujung": 1.5, "ekor": 1.5, "rahang": 1.5}, "fiK": 1.3},
+    "scylla": {"mult": {"ujung": 1.1, "ekor": 1.2, "rahang": 1.2}, "fiK": 1.3},
     "singa_nemea": {"mult": {"ekor": 1.3, "kepala": 1.1}, "fiK": 1.8},
     "sphinx": {"mult": {"ekor": 1.2, "sayap": 0.5}, "fiK": 1.5},
     "talos": {"mult": {"paha": 0.7, "betis": 0.6, "lengan": 0.6, "dada": 0.6}, "fiK": 0.9, "lajuRef": 0.07},
@@ -199,7 +199,9 @@ def gabung_tulang(per_tulang, meta, maks=40):
 BASE_AMP = {"paha": (20, 0, 0), "betis": (12, 0, 0), "telapak": (26, 0, 0), "lengan": (20, 0, 0), "dada": (3, 3, 0), "kepala": (18, 7, 0),
             "leher": (3, 6, 0), "rahang": (24, 0, 0), "ekor": (3, 21, 0), "sayap": (0, 0, 30), "ujung": (0, 13, 8)}
 ATK_AMP = {"lengan": (105, 0, 0), "dada": (11, 0, 0), "kepala": (24, 0, 0), "leher": (14, 0, 0), "rahang": (38, 0, 0), "sayap": (0, 0, 30), "ujung": (0, 0, 30)}
+DCAP = 2.4           # tebal tutup sendi (unit model Java) pada antarmuka anak-induk
 TOL = 0.9            # toleransi celah (unit model Java, 1/16 blok sebelum skala)
+TOL_TIPE = {"paha": 1.5, "lengan": 1.5, "sayap": 1.5, "kepala": 1.4, "betis": 1.2, "telapak": 1.2, "rahang": 1.2, "leher": 1.0, "ekor": 1.0, "ujung": 1.0, "dada": 1.0}
 
 
 def _rotm(rx, ry, rz):
@@ -268,9 +270,10 @@ def periksa_sambungan(gab, kel, mult):
         A = base + atk
         if t == "telapak":
             A = np.array([abs(26 * m), 0, 0])
-        rest = _celah(Bc, Bp, p, np.eye(3))
+        TOLB = TOL_TIPE.get(t, 1.0) + DCAP * 0.8                       # sendi bertutup menutupi celah sedalam DCAP
+        antar = Vc[dv <= dmin + 1.2]                                   # titik antarmuka anak-induk (sudut bidang sambung)
         lim = 0.0
-        for f in (1.0, 0.8, 0.6, 0.45, 0.3, 0.2, 0.1):
+        for f in (1.0, 0.8, 0.65, 0.5, 0.4, 0.3, 0.2, 0.12):
             ok = True
             for sx in (-1, 0, 1):
                 for sy in (-1, 0, 1):
@@ -278,7 +281,8 @@ def periksa_sambungan(gab, kel, mult):
                         if sx == sy == sz == 0:
                             continue
                         R = _rotm(sx * A[0] * f, sy * A[1] * f, sz * A[2] * f)
-                        if _celah(Bc, Bp, p, R) > rest + TOL:
+                        V2 = p + (antar - p) @ R.T
+                        if _jarak_titik_kotak(V2, Bp).max() > dmin + TOLB:
                             ok = False
                             break
                     if not ok: break
@@ -287,6 +291,19 @@ def periksa_sambungan(gab, kel, mult):
                 lim = f
                 break
         o["lim"] = lim if lim > 0 else 0.1
+        # tutup sendi: kotak tipis di bidang sambung menjorok DCAP ke kedua sisi (bagian dari anak), supaya tak ada celah saat berputar
+        if dmin < 2.5 and len(antar) >= 3:
+            lo_, hi_ = antar.min(0), antar.max(0)
+            ext = hi_ - lo_
+            ax = int(np.argmin(ext))
+            lo2, hi2 = lo_.copy(), hi_.copy()
+            lo2[ax] -= DCAP; hi2[ax] += DCAP
+            for k in range(3):
+                if k != ax and ext[k] < 0.8:
+                    lo2[k] -= 0.4; hi2[k] += 0.4
+            ref = gab[b][0]
+            fc = {"uv": ref["faces"]["north"]["uv"], "texture": "#0"}
+            gab[b].append({"from": [round(float(x), 3) for x in lo2], "to": [round(float(x), 3) for x in hi2], "faces": {d: dict(fc) for d in ("north", "south", "east", "west", "up", "down")}})
         if o["lim"] < 1.0:
             laporan.append((b, o["lim"]))
     return laporan
