@@ -195,6 +195,103 @@ def gabung_tulang(per_tulang, meta, maks=40):
 
 
 
+# ---- Pemeriksa sambungan: letakkan sendi di titik sambung & batasi sudut agar bagian tidak terpisah saat bergerak
+BASE_AMP = {"paha": (20, 0, 0), "betis": (12, 0, 0), "telapak": (26, 0, 0), "lengan": (20, 0, 0), "dada": (3, 3, 0), "kepala": (18, 7, 0),
+            "leher": (3, 6, 0), "rahang": (24, 0, 0), "ekor": (3, 21, 0), "sayap": (0, 0, 30), "ujung": (0, 13, 8)}
+ATK_AMP = {"lengan": (105, 0, 0), "dada": (11, 0, 0), "kepala": (24, 0, 0), "leher": (14, 0, 0), "rahang": (38, 0, 0), "sayap": (0, 0, 30), "ujung": (0, 0, 30)}
+TOL = 0.9            # toleransi celah (unit model Java, 1/16 blok sebelum skala)
+
+
+def _rotm(rx, ry, rz):
+    a, b, c = map(math.radians, (rx, ry, rz))
+    Rx = np.array([[1, 0, 0], [0, math.cos(a), -math.sin(a)], [0, math.sin(a), math.cos(a)]])
+    Ry = np.array([[math.cos(b), 0, math.sin(b)], [0, 1, 0], [-math.sin(b), 0, math.cos(b)]])
+    Rz = np.array([[math.cos(c), -math.sin(c), 0], [math.sin(c), math.cos(c), 0], [0, 0, 1]])
+    return Rz @ Ry @ Rx
+
+
+def _kotak(els):
+    return np.array([[e["from"], e["to"]] for e in els], float)
+
+
+def _verts(B):
+    lo, hi = B[:, 0, :], B[:, 1, :]
+    out = []
+    for sx in (0, 1):
+        for sy in (0, 1):
+            for sz in (0, 1):
+                out.append(np.stack([[lo, hi][sx][:, 0], [lo, hi][sy][:, 1], [lo, hi][sz][:, 2]], 1))
+    return np.concatenate(out, 0)
+
+
+def _jarak_titik_kotak(V, B):
+    """jarak minimum dari tiap titik V (n,3) ke himpunan kotak B (m,2,3): kembalikan array (n,)"""
+    lo, hi = B[:, 0, :][None, :, :], B[:, 1, :][None, :, :]
+    d = np.maximum(0, np.maximum(lo - V[:, None, :], V[:, None, :] - hi))
+    return np.sqrt((d ** 2).sum(2)).min(1)
+
+
+def _celah(Bc, Bp, p, R):
+    """celah minimum antara kotak anak (diputar R di pusat p) dan kotak induk (diam)."""
+    Vc = _verts(Bc)
+    Vc2 = p + (Vc - p) @ R.T
+    d1 = _jarak_titik_kotak(Vc2, Bp).min()
+    Vp = _verts(Bp)
+    Vp2 = p + (Vp - p) @ R                                           # induk dalam kerangka anak
+    d2 = _jarak_titik_kotak(Vp2, Bc).min()
+    return min(d1, d2)
+
+
+def periksa_sambungan(gab, kel, mult):
+    """Perbarui kel[b]['pivot'] ke titik sambung & tambahkan kel[b]['lim'] (0..1). Mengembalikan daftar (bone, lim) < 1."""
+    laporan = []
+    for b, o in kel.items():
+        ind = o.get("induk")
+        if not ind or not o.get("tipe") or o["tipe"].startswith("putar") or b not in gab or ind not in gab:
+            o["lim"] = 1.0
+            continue
+        Bc, Bp = _kotak(gab[b]), _kotak(gab[ind])
+        # titik sambung: pusat titik anak yang paling dekat ke induk
+        Vc = _verts(Bc)
+        dv = _jarak_titik_kotak(Vc, Bp)
+        dmin = dv.min()
+        dekat = Vc[dv <= dmin + 1.2]
+        J = dekat.mean(0)
+        p0 = np.array(o["pivot"], float)
+        if dmin < 2.5 and np.linalg.norm(J - p0) > 1.0:
+            o["pivot"] = [round(float(x), 3) for x in J]
+        p = np.array(o["pivot"], float)
+        t = o["tipe"]
+        m = mult.get(t, 1.0)
+        base = np.array(BASE_AMP.get(t, (0, 0, 0)), float) * m
+        atk = np.array(ATK_AMP.get(t, (0, 0, 0)), float)
+        A = base + atk
+        if t == "telapak":
+            A = np.array([abs(26 * m), 0, 0])
+        rest = _celah(Bc, Bp, p, np.eye(3))
+        lim = 0.0
+        for f in (1.0, 0.8, 0.6, 0.45, 0.3, 0.2, 0.1):
+            ok = True
+            for sx in (-1, 0, 1):
+                for sy in (-1, 0, 1):
+                    for sz in (-1, 0, 1):
+                        if sx == sy == sz == 0:
+                            continue
+                        R = _rotm(sx * A[0] * f, sy * A[1] * f, sz * A[2] * f)
+                        if _celah(Bc, Bp, p, R) > rest + TOL:
+                            ok = False
+                            break
+                    if not ok: break
+                if not ok: break
+            if ok:
+                lim = f
+                break
+        o["lim"] = lim if lim > 0 else 0.1
+        if o["lim"] < 1.0:
+            laporan.append((b, o["lim"]))
+    return laporan
+
+
 def bangun(nama):
     dr = os.path.join(SUMBER, nama)
     geo = json.load(open(os.path.join(dr, f"{nama}.geo.json")))["minecraft:geometry"][0]
@@ -267,6 +364,8 @@ def tulis(nama, tujuan):
             per_tulang[nm_] = els
             meta[nm_] = {"induk": "root", "pivot": [float(pusat[0]), float(pusat[1]), float(pusat[2])], "model": True}
     gab, kel = gabung_tulang(per_tulang, meta)
+    lap = periksa_sambungan(gab, kel, PROFIL_ANIM.get(nama, {}).get('mult', {}))
+    if lap: print('  ', nama, 'dibatasi:', ', '.join(f'{b}={l}' for b, l in lap[:12]), '...' if len(lap) > 12 else '')
     for bn, els in gab.items():
         kode = re.sub(r"[^a-z0-9._-]", "_", f"{nama}__{bn}".lower())
         kel[bn]["kode"] = kode
