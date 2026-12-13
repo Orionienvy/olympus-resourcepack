@@ -303,7 +303,7 @@ def periksa_sambungan(gab, kel, mult):
                     lo2[k] -= 0.4; hi2[k] += 0.4
             ref = gab[b][0]
             fc = {"uv": ref["faces"]["north"]["uv"], "texture": "#0"}
-            gab[b].append({"from": [round(float(x), 3) for x in lo2], "to": [round(float(x), 3) for x in hi2], "faces": {d: dict(fc) for d in ("north", "south", "east", "west", "up", "down")}})
+            gab[b].append({"from": [round(float(min(32.0, max(-16.0, x))), 3) for x in lo2], "to": [round(float(min(32.0, max(-16.0, x))), 3) for x in hi2], "faces": {d: dict(fc) for d in ("north", "south", "east", "west", "up", "down")}})
         if o["lim"] < 1.0:
             laporan.append((b, o["lim"]))
     return laporan
@@ -343,7 +343,7 @@ def bangun(nama):
             if fj in ("up", "down"):
                 r = [r[2], r[1], r[0], r[3]]                  # cermin sumbu x
             faces[fj] = {"uv": uvj(r, TEX), "texture": "#0"}
-        el = {"from": [round(x0, 3), round(y0, 3), round(z0, 3)], "to": [round(x1, 3), round(y1, 3), round(z1, 3)], "faces": faces}
+        el = {"from": [round(min(32.0, max(-16.0, x0)), 3), round(min(32.0, max(-16.0, y0)), 3), round(min(32.0, max(-16.0, z0)), 3)], "to": [round(min(32.0, max(-16.0, x1)), 3), round(min(32.0, max(-16.0, y1)), 3), round(min(32.0, max(-16.0, z1)), 3)], "faces": faces}
         elems.append(el)
         per_tulang.setdefault(bn, []).append(el)
     # metadata tulang: induk + pivot (unit model Java) pada pose istirahat
