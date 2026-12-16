@@ -21,7 +21,7 @@ REPO = lama.REPO
 SUMBER = lama.SUMBER
 NS = lama.NS
 SENDI = {"paha", "betis", "telapak", "lengan", "kepala", "leher", "ekor", "sayap", "rahang", "dada"}
-MAKS_DISPLAY = 56
+MAKS_DISPLAY = int(os.environ.get("MAKS_DISPLAY", "56"))   # makhluk raksasa (charybdis dst.) dirilis dengan MAKS_DISPLAY=120
 
 
 def mat_ke_quat(R):
